@@ -1,0 +1,40 @@
+{
+  "name": "jichangzhuzhu-world",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "机场猪猪 Piggy Network Blog（jichangzhuzhu.world）：原创文章与网络知识专题门户，独立国内机场推荐中心 /recommend/。Astro 静态站点。",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "import:providers": "node scripts/import-providers.mjs",
+    "images": "node scripts/build-images.mjs",
+    "keywords": "node scripts/build-keywords.mjs",
+    "build": "node scripts/import-providers.mjs && astro build && node scripts/postbuild.mjs",
+    "preview": "astro preview --port 4330",
+    "audit": "node scripts/audit-all.mjs",
+    "audit:seo": "node scripts/audit-seo.mjs",
+    "audit:keywords": "node scripts/audit-keywords.mjs",
+    "audit:anchors": "node scripts/audit-anchors.mjs",
+    "audit:articles": "node scripts/audit-articles.mjs",
+    "audit:providers": "node scripts/audit-providers.mjs",
+    "audit:links": "node scripts/audit-links.mjs",
+    "audit:http": "node scripts/audit-links.mjs --http",
+    "audit:uniqueness": "node scripts/audit-uniqueness.mjs",
+    "test:mobile": "node scripts/test-mobile.mjs",
+    "test:perf": "node scripts/test-perf.mjs",
+    "reports": "node scripts/gen-reports.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
+  },
+  "dependencies": {
+    "astro": "7.5.1"
+  },
+  "devDependencies": {
+    "lighthouse": "^13.8.0",
+    "playwright-core": "1.66.0",
+    "sharp": "0.34.5",
+    "typescript": "^5.9.3"
+  }
+}

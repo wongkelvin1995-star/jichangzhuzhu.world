@@ -1,0 +1,40 @@
+{
+ "name": "audit-anchors",
+ "generatedAt": "2026-12-14T04:08:07.253Z",
+ "stats": {
+  "规定锚文本": 26,
+  "Markdown 站内链接": 304,
+  "模板中使用规定锚文本的链接": 463,
+  "各规定 URL 的入链（Markdown）": {
+   "/": 0,
+   "/recommend/": 9,
+   "/recommend/#ranking": 0,
+   "/providers/": 3,
+   "/assessment/": 1,
+   "/knowledge/": 1,
+   "/knowledge/internet/": 2,
+   "/knowledge/overseas/": 1,
+   "/knowledge/magic/": 3,
+   "/network/stable-nodes/": 8,
+   "/clients/clash/": 13,
+   "/clients/v2rayn/": 7,
+   "/clients/shadowrocket/": 4,
+   "/clients/": 4,
+   "/subscription/": 10,
+   "/pricing/": 4,
+   "/topics/value/": 2,
+   "/network/dedicated-lines/": 10,
+   "/network/ip/": 6,
+   "/ai/": 7,
+   "/ai/chatgpt/": 5,
+   "/ai/claude/": 4,
+   "/security/provider-risk/": 8,
+   "/security/free-nodes/": 6,
+   "/security/fake-websites/": 12,
+   "/articles/": 0
+  }
+ },
+ "errors": 0,
+ "warnings": 0,
+ "items": []
+}

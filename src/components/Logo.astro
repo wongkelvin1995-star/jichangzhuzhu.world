@@ -1,0 +1,10 @@
+---
+interface Props { brand: { logo: string | null; name: string }; size?: 'sm' | 'lg' }
+const { brand, size = 'sm' } = Astro.props;
+const px = size === 'lg' ? 72 : 36;
+---
+{brand.logo ? (
+  <img class={`logo ${size === 'lg' ? 'logo--lg' : ''}`} src={brand.logo} alt={`${brand.name} 品牌标识`} width={px} height={px} loading="lazy" decoding="async" />
+) : (
+  <span class={`logo logo--mono ${size === 'lg' ? 'logo--lg' : ''}`} aria-hidden="true">{brand.name.slice(0, 1)}</span>
+)}

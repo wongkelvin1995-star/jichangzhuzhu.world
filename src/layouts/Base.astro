@@ -1,0 +1,69 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE, AUTHOR, abs, isoDate } from '../lib/site';
+
+interface Props {
+  title: string; // 完整 <title>（首页与推荐页按指令原文给出；其他页面传入时会自动加站名后缀）
+  description: string;
+  path: string; // 规范路径，例如 /recommend/
+  rawTitle?: boolean;
+  noindex?: boolean;
+  ogType?: 'website' | 'article' | 'profile';
+  ogImage?: string;
+  ogImageAlt?: string;
+  jsonld?: Record<string, unknown>[];
+  lastmod?: Date | string;
+  published?: Date | string;
+  author?: boolean;
+}
+// Bing Webmaster 的 meta 验证码：在构建环境设置 PUBLIC_BING_SITE_VERIFICATION 后才会输出（也可改用 public/BingSiteAuth.xml 文件验证）
+const bingVerify = import.meta.env.PUBLIC_BING_SITE_VERIFICATION as string | undefined;
+const { title, description, path, rawTitle = false, noindex = false, ogType = 'website', ogImage = '/images/og/og-default.png', ogImageAlt = '机场猪猪：粉色小猪吉祥物与站名', jsonld = [], lastmod, published, author = false } = Astro.props;
+const fullTitle = rawTitle ? title : `${title} - ${SITE.name}`;
+const canonical = abs(path);
+const lm = lastmod ? isoDate(lastmod) : SITE.launch;
+---
+<!doctype html>
+<html lang="zh-CN" data-lastmod={lm}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'} />
+    {author && <meta name="author" content={AUTHOR.name} />}
+    <meta name="theme-color" content="#F9DCE5" />
+    {bingVerify && path === '/' && <meta name="msvalidate.01" content={bingVerify} />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- 正文解析完再首次绘制，避免只画出页头、随后整篇重新排版（不支持的浏览器会忽略） -->
+    <link rel="expect" href="#main-end" blocking="render" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={abs(ogImage)} />
+    <meta property="og:image:alt" content={ogImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {ogType === 'article' && published && <meta property="article:published_time" content={`${isoDate(published)}T09:00:00+08:00`} />}
+    {ogType === 'article' && lastmod && <meta property="article:modified_time" content={`${isoDate(lastmod)}T09:00:00+08:00`} />}
+    {ogType === 'article' && <meta property="article:author" content={abs(AUTHOR.url)} />}
+    {ogType === 'profile' && <meta property="profile:username" content="kelvin" />}
+    {jsonld.length > 0 && <script type="application/ld+json" set:html={JSON.stringify(jsonld.length === 1 ? jsonld[0] : { '@context': 'https://schema.org', '@graph': jsonld.map((x) => { const { ['@context']: _c, ...rest } = x as Record<string, unknown>; return rest; }) })} />}
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到正文</a>
+    <Header path={path} />
+    <main id="main">
+      <slot />
+      <span id="main-end" hidden></span>
+    </main>
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,96 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Crumbs from '../../../components/Crumbs.astro';
+import Mascot from '../../../components/Mascot.astro';
+import FaqList from '../../../components/FaqList.astro';
+import AuthorCard from '../../../components/AuthorCard.astro';
+import { BRANDS, DATA_DATE, yuan, perGB } from '../../../lib/providers';
+import { fmtDate } from '../../../lib/site';
+import pageFaq from '../../../data/page-faq.json';
+import { websiteNode, orgNode, breadcrumbNode, webPageNode, faqNode } from '../../../lib/schema';
+
+const path = '/topics/value/';
+const title = '性价比机场怎么选：按流量档位比较每GB成本';
+const h1 = '性价比机场怎么选｜按每月流量档位比较 34 家机场的年付每 GB 成本';
+const description = '性价比机场专题按每月流量把34家机场的周期套餐分成五个档位，比较同档位的年付折月价与每GB成本，并说明按实际用量折算、流量包打平点与优惠码限制，资料时间2026-12-14。';
+const updated = '2026-12-14';
+type B = (typeof BRANDS)[number];
+type P = B['plans'][number];
+const rows = BRANDS.flatMap((b) => b.plans.filter((p) => p.metrics.kind === 'periodic' && (p.prices as Record<string, number>).year != null).map((p) => ({ b, p })));
+const yp = (p: P) => (p.metrics.perGB as Record<string, number>).year;
+const TIERS = [
+  { id: 'light', name: '轻度：每月 60 GB 及以下', fit: '日常查资料、聊天、偶尔看视频', test: (g: number) => g <= 60 },
+  { id: 'regular', name: '常规：61–150 GB', fit: '每天都用、看高清视频、使用 AI 工具', test: (g: number) => g > 60 && g <= 150 },
+  { id: 'heavy', name: '较重：151–400 GB', fit: '多设备、长时间视频或较多下载', test: (g: number) => g > 150 && g <= 400 },
+  { id: 'large', name: '大流量：401–1000 GB', fit: '家庭多人共用、大量下载', test: (g: number) => g > 400 && g <= 1000 },
+  { id: 'xl', name: '超大流量：1000 GB 以上', fit: '工作室或多人共用', test: (g: number) => g > 1000 },
+].map((t) => {
+  const list = rows.filter(({ p }) => t.test(p.trafficGB as number)).sort((x, y) => yp(x.p) - yp(y.p));
+  return { ...t, count: list.length, brands: new Set(list.map((r) => r.b.slug)).size, top: list.slice(0, 6) };
+}).filter((t) => t.count > 0);
+const bigTiers = TIERS.filter((t) => t.id === 'large' || t.id === 'xl');
+const packs = BRANDS.flatMap((b) => b.plans.filter((p) => p.metrics.kind === 'pack').map((p) => ({ b, p }))).sort((x, y) => (x.p.metrics.perGB as Record<string, number>).once - (y.p.metrics.perGB as Record<string, number>).once).slice(0, 6);
+const faq = pageFaq.value;
+const crumbs = [{ name: '首页', href: '/' }, { name: '性价比机场', href: path }];
+const jsonld = [websiteNode(), orgNode(), webPageNode(path, `${title} - 机场猪猪`, description, 'WebPage', { dateModified: updated }), breadcrumbNode(path, crumbs), faqNode(path, faq)];
+---
+<Base title={title} description={description} path={path} jsonld={jsonld} lastmod={updated}>
+  <div class="pagehead">
+    <div class="wrap pagehead__grid">
+      <div>
+        <Crumbs items={crumbs} />
+        <h1>{h1}</h1>
+        <p class="lede">想找高性价比机场，先别急着看最低单价。“性价比”取决于用量：同样标价 ¥0.06/GB 的大流量套餐，对每月只用 30 GB 的人来说并不便宜。本页按每月流量把 {rows.length} 个有年付价的周期套餐分成档位，只在同档位里比较。</p>
+        <p class="byline"><span>整理：<a href="/author/kelvin/" rel="author">凯文</a></span><span>资料时间：{DATA_DATE}</span><span>更新：<time datetime={updated}>{fmtDate(updated)}</time></span></p>
+      </div>
+      <Mascot pose="spark" decorative />
+    </div>
+  </div>
+  <div class="wrap" style="padding-top:24px;padding-bottom:56px">
+    <section id="how" class="anchor-target">
+      <h2>先估用量，再比单价</h2>
+      <div class="prose" style="max-width:none">
+        <p>每 GB 成本 = 对应周期金额 ÷ 对应周期流量。这个公式默认你会把流量用完；如果每月只用一部分，实际单价 = 实付金额 ÷ 实际用掉的流量。比如一个年付 ¥99、每 30 天 69 GB 的套餐，标价约 ¥0.120/GB，但每 30 天只用 10 GB 时，实际约 ¥0.825/GB。</p>
+        <p>用量偏低又不稳定的人，可以把一次性流量包放进比较：流量包每 GB 单价更高（本站收录的流量包在 ¥0.595–¥1.46/GB 之间），但不会因为周期重置而浪费。两者的“打平点”= 周期套餐每期价格 ÷ 流量包每 GB 单价，月用量低于这个值时，流量包更划算。</p>
+        {bigTiers.length > 0 && <p>需要大流量机场的读者，可以直接跳到{bigTiers.map((t, i) => <>{i > 0 && '和'}<a href={`#${t.id}`}>{t.name.split('：')[0]}</a></>)}{bigTiers.length > 1 ? '两档' : '这一档'}：比较的是每月 400 GB 以上的周期套餐。流量越大，标价单价往往越低，但只有每月真的用得完才划算。</p>}
+        <p>下表价格为品牌标价，不含优惠码；优惠码多数不适用年付小包和流量包，详细条件见各品牌档案。完整价格表见<a href="/pricing/">机场价格</a>。</p>
+      </div>
+    </section>
+
+    {TIERS.map((t) => (
+      <section id={t.id} class="anchor-target" style="padding-top:28px">
+        <h2>{t.name}</h2>
+        <p>适合：{t.fit}。本档共 {t.count} 个套餐、来自 {t.brands} 家品牌，下表列出年付每 GB 最低的 {t.top.length} 个。</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label={`${t.name}年付每 GB 最低的套餐`}>
+          <table class="data">
+            <thead><tr><th>品牌</th><th>套餐</th><th class="num">每期流量</th><th class="num">年付</th><th class="num">年付折月</th><th class="num">年付每 GB</th><th class="num">月付</th></tr></thead>
+            <tbody>{t.top.map(({ b, p }) => <tr><td class="nowrap"><a href={`/providers/${b.slug}/`}>{b.name}</a></td><td>{p.name}{p.group !== '周期套餐' && <span class="tag" style="margin-left:4px">{p.group}</span>}</td><td class="num">{p.trafficGB} GB</td><td class="num">{yuan((p.prices as Record<string, number>).year)}</td><td class="num">{yuan(p.metrics.yearMonthly)}</td><td class="num">{perGB(yp(p))}</td><td class="num">{yuan((p.prices as Record<string, number>).month)}</td></tr>)}</tbody>
+          </table>
+        </div>
+      </section>
+    ))}
+
+    <section id="packs" class="anchor-target" style="padding-top:28px">
+      <h2>每 GB 单价最低的一次性流量包</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="每 GB 单价最低的流量包">
+        <table class="data">
+          <thead><tr><th>品牌</th><th>流量包</th><th class="num">总流量</th><th class="num">价格</th><th class="num">每 GB</th></tr></thead>
+          <tbody>{packs.map(({ b, p }) => <tr><td class="nowrap"><a href={`/providers/${b.slug}/`}>{b.name}</a></td><td>{p.name}{p.note ? `（${p.note}）` : ''}</td><td class="num">{p.trafficGB} GB</td><td class="num">{yuan((p.prices as Record<string, number>).once)}</td><td class="num">{perGB((p.metrics.perGB as Record<string, number>).once)}</td></tr>)}</tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="beyond" class="anchor-target" style="padding-top:28px">
+      <h2>单价之外还要看什么</h2>
+      <ul class="list-check">
+        <li>线路与节点地区是否覆盖你常用的服务：见<a href="/network/stable-nodes/">稳定节点研究</a>相关研究。</li>
+        <li>倍率：资料中部分品牌只在某些套餐写明 1x，节点倍率会直接改变实际可用流量，见<a href="/articles/node-multiplier/">节点倍率是什么</a>。</li>
+        <li>退款、试用与设备数：首次购买的检查项见<a href="/articles/first-purchase-checklist/">第一次买机场的检查清单</a>。</li>
+        <li>编辑推荐与分维度评分：见<a href="/recommend/">国内机场推荐</a>。请遵守所在地法律法规及相关服务条款。</li>
+      </ul>
+    </section>
+
+    <div style="padding-top:28px"><FaqList items={faq} title="性价比相关问题" /></div>
+    <AuthorCard />
+  </div>
+</Base>

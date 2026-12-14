@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.astro/
+.cache/
+.env
+.env.*
+
+# 本机工具配置
+.claude/
+
+# 第三方内容：带其他网站标识的测速整理图与第三方站点文字，本站不转载（只发布 4.webp，构建只用到这一张）
+source-data/speedtests/user-2026-12-12/1.webp
+source-data/speedtests/user-2026-12-12/2.webp
+source-data/speedtests/user-2026-12-12/3.webp
+source-data/speedtests/user-2026-12-12/5.webp
+source-data/speedtests/user-2026-12-12/6.webp
+source-data/speedtests/全时段宽带节点实测与购买人群指南.md
+
+# 列出本机其他博客项目域名的报告（公开仓库不上传，保留在本地）
+JICHANGZHUZHU-SEO-REPAIR-REPORT.md
+reports/audit-uniqueness.json

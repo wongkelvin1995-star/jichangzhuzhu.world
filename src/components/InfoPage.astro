@@ -1,0 +1,46 @@
+---
+// 关于、政策、披露等说明类页面的共用骨架：一个 H1、面包屑、署名与更新时间、正文。
+import Base from '../layouts/Base.astro';
+import Crumbs from './Crumbs.astro';
+import Mascot from './Mascot.astro';
+import { fmtDate } from '../lib/site';
+import { websiteNode, orgNode, breadcrumbNode, webPageNode } from '../lib/schema';
+
+interface Props {
+  title: string;
+  h1: string;
+  description: string;
+  path: string;
+  crumb: string;
+  lede?: string;
+  pose?: 'wave' | 'book' | 'signal' | 'shield' | 'chart' | 'spark' | 'plane';
+  type?: string;
+  updated?: string;
+  noindex?: boolean;
+  extraJsonld?: Record<string, unknown>[];
+  ogType?: 'website' | 'article' | 'profile';
+  author?: boolean;
+}
+const { title, h1, description, path, crumb, lede, pose = 'book', type = 'WebPage', updated = '2026-12-12', noindex = false, extraJsonld = [], ogType = 'website', author = false } = Astro.props;
+const crumbs = [{ name: '首页', href: '/' }, { name: crumb, href: path }];
+const jsonld = noindex ? [] : [websiteNode(), orgNode(), webPageNode(path, `${title} - 机场猪猪`, description, type, { dateModified: updated }), breadcrumbNode(path, crumbs), ...extraJsonld];
+---
+<Base title={title} description={description} path={path} jsonld={jsonld} lastmod={updated} noindex={noindex} ogType={ogType} author={author}>
+  <div class="pagehead">
+    <div class="wrap pagehead__grid">
+      <div>
+        <Crumbs items={crumbs} />
+        <h1>{h1}</h1>
+        {lede && <p class="lede">{lede}</p>}
+        <p class="byline"><span>最后更新：<time datetime={updated}>{fmtDate(updated)}</time></span></p>
+      </div>
+      <Mascot pose={pose} decorative />
+    </div>
+  </div>
+  <div class="wrap" style="padding-top:28px;padding-bottom:56px">
+    <div class="prose">
+      <slot />
+    </div>
+    <slot name="after" />
+  </div>
+</Base>

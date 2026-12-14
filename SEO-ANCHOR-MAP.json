@@ -1,0 +1,39 @@
+{
+  "site": "https://jichangzhuzhu.world",
+  "updated": "2026-12-12",
+  "rules": [
+    "每个规定锚文本只能指向它对应的 URL；同一页面正文中同一目标只链接一次。",
+    "不对关键词的每次出现自动加链接；只在需要引导读者时加一次。",
+    "导航与页脚的链接文字与本表一致。",
+    "推广链接（rel=\"sponsored nofollow noopener\"）只出现在 /recommend/ 与 /providers/{slug}/，不使用本表中的锚文本。"
+  ],
+  "anchors": [
+    { "keyword": "机场猪猪", "anchor": "机场猪猪", "url": "/" },
+    { "keyword": "国内机场推荐", "anchor": "国内机场推荐", "url": "/recommend/" },
+    { "keyword": "年度机场排行榜", "anchor": "年度机场排行榜", "url": "/recommend/#ranking" },
+    { "keyword": "机场品牌大全", "anchor": "全部机场品牌", "url": "/providers/" },
+    { "keyword": "机场综合评分", "anchor": "机场综合评分", "url": "/assessment/" },
+    { "keyword": "网络知识", "anchor": "网络知识百科", "url": "/knowledge/" },
+    { "keyword": "科学上网", "anchor": "科学上网知识", "url": "/knowledge/internet/" },
+    { "keyword": "翻墙出海", "anchor": "翻墙出海", "url": "/knowledge/overseas/" },
+    { "keyword": "魔法梯子", "anchor": "魔法梯子", "url": "/knowledge/magic/" },
+    { "keyword": "稳定节点", "anchor": "稳定节点研究", "url": "/network/stable-nodes/" },
+    { "keyword": "Clash节点", "anchor": "Clash客户端知识", "url": "/clients/clash/" },
+    { "keyword": "v2rayN", "anchor": "v2rayN", "url": "/clients/v2rayn/" },
+    { "keyword": "Shadowrocket / 小火箭", "anchor": "Shadowrocket（小火箭）", "url": "/clients/shadowrocket/" },
+    { "keyword": "代理客户端", "anchor": "代理客户端知识", "url": "/clients/" },
+    { "keyword": "第三方订阅链接", "anchor": "第三方订阅链接", "url": "/subscription/" },
+    { "keyword": "机场价格", "anchor": "机场价格", "url": "/pricing/" },
+    { "keyword": "性价比机场", "anchor": "性价比机场", "url": "/topics/value/" },
+    { "keyword": "IPLC / IEPL", "anchor": "IPLC / IEPL 专线", "url": "/network/dedicated-lines/" },
+    { "keyword": "原生IP", "anchor": "原生 IP", "url": "/network/ip/" },
+    { "keyword": "AI工具", "anchor": "AI工具百科", "url": "/ai/" },
+    { "keyword": "ChatGPT", "anchor": "ChatGPT", "url": "/ai/chatgpt/" },
+    { "keyword": "Claude", "anchor": "Claude", "url": "/ai/claude/" },
+    { "keyword": "跑路机场", "anchor": "跑路机场", "url": "/security/provider-risk/" },
+    { "keyword": "永久免费节点", "anchor": "永久免费节点", "url": "/security/free-nodes/" },
+    { "keyword": "假机场官网", "anchor": "假机场官网", "url": "/security/fake-websites/" },
+    { "keyword": "全部原创文章", "anchor": "全部原创文章", "url": "/articles/" }
+  ],
+  "brandAnchors": "品牌名（如「灵动云」）只链接到 /providers/{slug}/，每篇文章最多链接 4 个品牌。"
+}

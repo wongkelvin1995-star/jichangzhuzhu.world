@@ -1,0 +1,17 @@
+﻿mobile   /                            {"performance":99,"accessibility":100,"best-practices":100,"seo":100} {"FCP":"1.5 s","LCP":"1.5 s","TBT":"100 ms","CLS":"0","SI":"1.9 s"}
+mobile   /recommend/                  {"performance":92,"accessibility":100,"best-practices":100,"seo":100} {"FCP":"2.0 s","LCP":"2.0 s","TBT":"270 ms","CLS":"0","SI":"2.0 s"}
+mobile   /providers/lingdongyun/      {"performance":99,"accessibility":100,"best-practices":100,"seo":100} {"FCP":"1.5 s","LCP":"1.5 s","TBT":"100 ms","CLS":"0","SI":"1.5 s"}
+mobile   /articles/cost-per-gb/       {"performance":90,"accessibility":100,"best-practices":100,"seo":100} {"FCP":"0.9 s","LCP":"1.2 s","TBT":"410 ms","CLS":"0","SI":"1.0 s"}
+mobile   /knowledge/dns/              {"performance":85,"accessibility":100,"best-practices":100,"seo":100} {"FCP":"0.9 s","LCP":"1.1 s","TBT":"610 ms","CLS":"0","SI":"1.2 s"}
+mobile   /pricing/                    {"performance":97,"accessibility":100,"best-practices":100,"seo":100} {"FCP":"1.6 s","LCP":"1.6 s","TBT":"150 ms","CLS":"0","SI":"1.6 s"}
+desktop  /                            {"performance":100,"accessibility":100,"best-practices":100,"seo":100} {"FCP":"0.4 s","LCP":"0.4 s","TBT":"0 ms","CLS":"0","SI":"0.4 s"}
+desktop  /recommend/                  {"performance":100,"accessibility":100,"best-practices":100,"seo":100} {"FCP":"0.5 s","LCP":"0.5 s","TBT":"0 ms","CLS":"0","SI":"0.5 s"}
+desktop  /providers/lingdongyun/      {"performance":100,"accessibility":100,"best-practices":100,"seo":100} {"FCP":"0.4 s","LCP":"0.4 s","TBT":"0 ms","CLS":"0","SI":"0.4 s"}
+desktop  /articles/cost-per-gb/       {"performance":100,"accessibility":100,"best-practices":100,"seo":100} {"FCP":"0.3 s","LCP":"0.3 s","TBT":"0 ms","CLS":"0","SI":"0.4 s"}
+desktop  /knowledge/dns/              {"performance":100,"accessibility":100,"best-practices":100,"seo":100} {"FCP":"0.4 s","LCP":"0.4 s","TBT":"0 ms","CLS":"0","SI":"0.4 s"}
+desktop  /pricing/                    {"performance":100,"accessibility":100,"best-practices":100,"seo":100} {"FCP":"0.4 s","LCP":"0.4 s","TBT":"0 ms","CLS":"0","SI":"0.4 s"}
+
+[perf] 错误 0 · 警告 1
+  mobile 平均: {"performance":94,"seo":100,"accessibility":100,"best-practices":100}
+  desktop 平均: {"performance":100,"seo":100,"accessibility":100,"best-practices":100}
+  ! mobile /knowledge/dns/ — performance 85（目标 ≥90）：total-blocking-time、max-potential-fid、unused-css-rules、bf-cache

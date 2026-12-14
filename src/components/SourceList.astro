@@ -1,0 +1,14 @@
+---
+interface Props { items: { label: string; url?: string }[]; title?: string }
+const { items, title = '参考资料与资料时间' } = Astro.props;
+---
+{items.length > 0 && (
+  <section class="sources" aria-labelledby="sources-h" id="sources">
+    <h2 id="sources-h" style="font-size:20px">{title}</h2>
+    <ol>
+      {items.map((s) => (
+        <li>{s.url ? <a href={s.url} rel="noopener" target="_blank">{s.label}</a> : s.label}</li>
+      ))}
+    </ol>
+  </section>
+)}

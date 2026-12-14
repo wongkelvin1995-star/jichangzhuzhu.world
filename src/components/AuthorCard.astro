@@ -1,0 +1,11 @@
+---
+import { AUTHOR } from '../lib/site';
+---
+<aside class="author-card" aria-label="作者介绍">
+  <a href={AUTHOR.url}><img src={AUTHOR.avatar96} alt="作者凯文的头像" width="96" height="96" loading="lazy" decoding="async" /></a>
+  <div>
+    <p class="author-card__name">作者：<a href={AUTHOR.url} rel="author">凯文</a></p>
+    <p>{AUTHOR.bioShort}</p>
+    <p class="small"><a href={AUTHOR.url}>查看凯文的全部文章</a> · <a href="/editorial-policy/">编辑政策</a> · <a href="/contact/">报告错误</a></p>
+  </div>
+</aside>

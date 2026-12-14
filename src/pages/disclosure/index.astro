@@ -1,0 +1,52 @@
+---
+import InfoPage from '../../components/InfoPage.astro';
+import { BRANDS, AFF_REL } from '../../lib/providers';
+import { DISCLOSURE_TEXT } from '../../lib/site';
+const all = [...BRANDS].sort((a, b) => a.order - b.order);
+const host = (u: string) => { try { return new URL(u).host; } catch { return '—'; } };
+const hasParam = (u: string) => /[?#&](code|aff|ref|invite)=|\/aff|\/ref/i.test(u);
+const withAff = all.filter((b) => b.affLink);
+const withParam = withAff.filter((b) => hasParam(b.affLink));
+---
+<InfoPage
+  title="商业关系披露：推广链接与返利说明"
+  h1="商业关系披露｜机场猪猪的推广链接、返利关系与评分独立性说明"
+  description="机场猪猪商业关系披露：说明本站哪些品牌链接带有返利参数、读者通过链接购买时本站可能获得返利，推广关系如何与资料记录、分维度评分和编辑推荐顺序分开处理。"
+  path="/disclosure/"
+  crumb="商业关系披露"
+  lede="先说结论：本站部分品牌链接是推广链接，你通过它们注册或购买时，本站可能获得返利。"
+  pose="shield"
+>
+  <div class="notice notice--disclosure" role="note"><p><strong>{DISCLOSURE_TEXT}</strong></p></div>
+  <h2>本站有哪些商业关系</h2>
+  <ul>
+    <li><strong>推广返利</strong>：品牌档案与国内机场推荐页上的“访问官网”按钮是推广链接，链接中带有返利参数（例如邀请码）。读者通过这些链接注册或购买时，本站可能获得返利。</li>
+    <li><strong>自有品牌</strong>：没有。作者凯文是网络爱好者，不是任何机场品牌的运营者。</li>
+    <li><strong>其他合作形式</strong>（赞助、付费发布等）：目前没有登记。今后如有，会先在本页登记，再在相关页面披露。</li>
+  </ul>
+  <p>在逐一登记完成之前，本站不会把任何页面称为“无利益关系”或“独立评测”。</p>
+
+  <h2>推广关系不影响什么</h2>
+  <ul>
+    <li><strong>资料记录</strong>：每家品牌都按同一格式整理，缺失字段标“未公开”，不因推广关系补写或删减。</li>
+    <li><strong>分维度评分</strong>：按<a href="/assessment/">机场综合评分</a>公开的公式计算，所有品牌同一规则。</li>
+    <li><strong>风险记录</strong>：已核实的风险记录照常展示，不因推荐顺序或推广关系隐藏。</li>
+  </ul>
+  <p>需要说明的是，<a href="/recommend/">国内机场推荐</a>中的年度 TOP 12 是编辑推荐顺序，属于编辑意见，不是测评成绩；页面上与分维度评分分开展示，读者可以对照资料自行判断。</p>
+
+  <h2>链接怎么标注</h2>
+  <ul>
+    <li>推广链接一律使用 <code>rel="{AFF_REL}"</code>，并在新窗口打开；按钮文字写明“推广链接”。</li>
+    <li>含推广链接的页面在第一个推广链接之前显示披露说明。</li>
+    <li>知识类文章正文不放推广链接；文中提到品牌时只链接到本站的品牌档案。</li>
+  </ul>
+
+  <h2>链接登记表</h2>
+  <p>共 {withAff.length} 家品牌的档案带有“访问官网”链接，其中 {withParam.length} 家的链接可以直接看出返利参数；其余链接的参数形式不同，本站同样按推广返利处理。</p>
+  <div slot="after" class="table-wrap" tabindex="0" role="region" aria-label="推广链接登记表" style="margin-top:8px">
+    <table class="data">
+      <thead><tr><th>品牌</th><th>链接域名</th><th>关系类型</th><th>出现位置</th></tr></thead>
+      <tbody>{withAff.map((b) => <tr><td class="nowrap"><a href={`/providers/${b.slug}/`}>{b.displayName}</a></td><td>{host(b.affLink)}</td><td>推广返利</td><td>{b.editorRank ? '品牌档案、国内机场推荐' : '品牌档案'}</td></tr>)}</tbody>
+    </table>
+  </div>
+</InfoPage>

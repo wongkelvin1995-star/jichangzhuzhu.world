@@ -1,0 +1,3 @@
+# 作者资料库登记的作者页路径为 /author/kevin/，本站按总指令使用 /author/kelvin/；旧路径永久跳转，避免两个作者页。
+/author/kevin /author/kelvin/ 301
+/author/kevin/ /author/kelvin/ 301

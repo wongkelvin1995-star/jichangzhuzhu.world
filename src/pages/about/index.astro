@@ -1,0 +1,47 @@
+---
+import InfoPage from '../../components/InfoPage.astro';
+import { SITE } from '../../lib/site';
+import { BRANDS, DATA_DATE } from '../../lib/providers';
+import { allArticles, allTopics } from '../../lib/content';
+const articles = await allArticles();
+const topics = await allTopics();
+---
+<InfoPage
+  title="关于机场猪猪：原创网络知识与机场资料博客"
+  h1="关于机场猪猪｜一个把网络知识讲清楚、把机场资料摆明白的原创博客"
+  description="机场猪猪是凯文编辑的中文原创博客，整理网络基础知识、代理客户端、AI工具入口与机场品牌资料，所有数据注明来源与时间，推广链接明确披露。本站不是任何机场服务商的官方网站。"
+  path="/about/"
+  crumb="关于机场猪猪"
+  lede={SITE.slogan}
+  pose="wave"
+>
+  <p><strong>{SITE.disclaimer}</strong></p>
+  <h2>机场猪猪在做什么</h2>
+  <p>机场猪猪（Piggy Network Blog）是一个中文原创研究与编辑博客，主题分成两部分：一部分是网络知识，包括科学上网的基本原理、DNS、延迟与丢包、代理协议、客户端与订阅、AI 工具的官方入口与地区政策；另一部分是机场品牌资料，包括套餐价格、线路与节点、客户端支持、退款政策与公开风险记录。</p>
+  <p>首页与<a href="/articles/">全部原创文章</a>以知识内容为主；与选购直接相关的比较集中放在<a href="/recommend/">国内机场推荐</a>一页，品牌资料放在<a href="/providers/">机场品牌大全</a>，两类内容分开，方便读者按需要阅读。</p>
+
+  <h2>目前的内容规模</h2>
+  <ul>
+    <li>原创文章 {articles.length} 篇，知识专题页 {topics.length} 个。</li>
+    <li>品牌档案 {BRANDS.length} 家，资料时间 {DATA_DATE}，来自用户提供的品牌资料库，价格与原文逐项核对。</li>
+    <li>上线时间：2026 年 12 月 12 日。之后的每次实质更新都记录在<a href="/changelog/">更新日志</a>。</li>
+  </ul>
+
+  <h2>我们怎样处理资料</h2>
+  <ul>
+    <li>品牌资料只写资料里有的内容，缺失字段标“未公开”，不推测、不补写。</li>
+    <li>测速与延迟记录都是品牌方提供或资料库登记，页面上一律注明“本站未核实”，不使用“实测”一类说法。</li>
+    <li>评分按<a href="/assessment/">机场综合评分</a>公开的规则计算，资料不足的维度显示“待评价”，总分在七个维度齐全之前不显示。</li>
+    <li>风险记录只引用有来源的公开资料，临时故障不等于停运，单一社区报告不下“跑路”结论。</li>
+  </ul>
+  <p>完整的写作与审核规则见<a href="/editorial-policy/">编辑政策</a>，资料出处见<a href="/sources/">资料来源</a>。</p>
+
+  <h2>商业关系</h2>
+  <p>本站部分品牌链接带有返利参数，读者通过这些链接注册或购买时，本站可能获得返利。推广关系不影响资料记录与评分；编辑推荐顺序属于编辑意见。其他合作形式尚待逐一登记，登记之前本站不会宣称“无利益关系”或“独立评测”。详见<a href="/disclosure/">商业关系披露</a>。</p>
+
+  <h2>关于吉祥物与插图</h2>
+  <p>机场猪猪的小猪吉祥物、页面插画与文章封面都是本站自行绘制的原创矢量图形，不使用他人的角色形象或受版权保护的图片。品牌标识仅用于识别对应品牌的资料档案，版权归各品牌所有。</p>
+
+  <h2>作者与联系</h2>
+  <p>本站由<a href="/author/kelvin/">凯文</a>撰写与编辑。发现错误、资料过期或有其他问题，请到<a href="/contact/">联系与纠错</a>。请遵守所在地法律法规及相关服务条款。</p>
+</InfoPage>

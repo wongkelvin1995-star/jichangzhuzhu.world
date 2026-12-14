@@ -1,0 +1,23 @@
+---
+import { BRANDS, DATA_DATE } from '../../lib/providers';
+const rows = [...BRANDS].sort((a, b) => a.order - b.order);
+const pick = (b: (typeof rows)[number], re: RegExp) => b.clientNotes.find((n) => re.test(n))?.replace(/^[^：]+：/, '') ?? null;
+---
+<section class="anchor-target" id="provider-subscription" aria-labelledby="ps-h">
+  <h2 id="ps-h">各品牌第三方订阅链接的获取条件（品牌公开资料）</h2>
+  <p>资料时间 {DATA_DATE}。以下照录品牌资料中关于“订阅链接获取”和“第三方客户端”的说明；实际条件以品牌官网与客服答复为准。</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="订阅链接获取条件表">
+    <table class="data">
+      <thead><tr><th>品牌</th><th>订阅链接获取</th><th>第三方客户端</th></tr></thead>
+      <tbody>
+        {rows.map((b) => (
+          <tr>
+            <td class="nowrap"><a href={`/providers/${b.slug}/`}>{b.displayName}</a></td>
+            <td>{pick(b, /^订阅链接获取/) ?? <span class="pending">未说明</span>}</td>
+            <td>{pick(b, /^第三方客户端/) ?? <span class="pending">未说明</span>}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</section>

@@ -1,0 +1,49 @@
+---
+import InfoPage from '../../components/InfoPage.astro';
+import { DATA_DATE, RISK } from '../../lib/providers';
+import { getCollection } from 'astro:content';
+const articles = await getCollection('articles');
+const topics = (await getCollection('topics')).sort((a, b) => (a.data.plan ?? 0) - (b.data.plan ?? 0));
+const pages = [
+  ...topics.map((t) => ({ url: t.data.url, title: t.data.title, sources: t.data.sources })),
+  ...articles.map((a) => ({ url: `/articles/${a.id}/`, title: a.data.title, sources: a.data.sources })),
+].filter((p) => p.sources.length > 0);
+const total = pages.reduce((s, p) => s + p.sources.length, 0);
+const hosts = new Set(pages.flatMap((p) => p.sources.map((s) => { try { return s.url ? new URL(s.url).host : ''; } catch { return ''; } }).filter(Boolean)));
+---
+<InfoPage
+  title="资料来源：品牌资料、测速记录与官方文档"
+  h1="资料来源｜机场猪猪使用的品牌资料、测速记录、风险资料与官方文档清单"
+  description="机场猪猪资料来源清单：品牌资料库与资料时间、测速与延迟记录的来源和局限、风险记录的整理方法与证据等级，以及每个知识页面引用的RFC、官方文档与帮助中心链接。"
+  path="/sources/"
+  crumb="资料来源"
+  lede="每个数字都应该能找到出处。这里列出本站使用的全部资料类型，以及每个页面引用的外部来源。"
+  pose="book"
+>
+  <h2>品牌资料</h2>
+  <ul>
+    <li>来源：用户提供的《机场资料库（34 家）》Markdown 原文及其结构化版本，资料时间 {DATA_DATE}。</li>
+    <li>处理：价格逐项与原文核对（差异 0 条）；缺失字段标“未公开”；品牌自述内容标为“品牌宣称”。</li>
+    <li>品牌标识：来自同一资料包，仅用于识别对应品牌档案。</li>
+  </ul>
+
+  <h2>测速与延迟记录</h2>
+  <ul>
+    <li>6 份分地区延迟整理图：品牌方提供，客户端显示的节点延迟，不含下载速度；除一份外，日期只写到“2026-11-30 至 2026-12-02 之间”。</li>
+    <li>1 张四节点 Cloudflare 测速整理图：用户 2026-12-12 提供，图中只标注时段，未标注日期、地区、运营商与设备。</li>
+    <li>资料库登记的测速记录：没有原始截图与测试环境说明。</li>
+    <li>以上记录本站均未核实；带有其他网站标识的图片不转载，只转录数字。读法见<a href="/network/stable-nodes/">稳定节点研究</a>。</li>
+  </ul>
+
+  <h2>风险资料</h2>
+  <p>整理日期 {RISK.researchedAt}，共 {RISK.records.length} 条记录，每条附原始链接与证据等级（E1 官方公告原文可访问、E2 他人转述的官方公告、E3 多个相互独立的社区报告、E4 单一社区报告）。汇总与判断方法见<a href="/security/provider-risk/">跑路机场</a>。</p>
+
+  <h2>各页面引用的外部来源</h2>
+  <p>{pages.length} 个页面共引用 {total} 条外部来源，涉及 {hosts.size} 个网站，以 RFC、软件官方文档、GitHub 仓库与各 AI 服务的官方帮助页面为主，核对日期写在每条来源后面。</p>
+  {pages.map((p) => (
+    <>
+      <h3><a href={p.url}>{p.title}</a></h3>
+      <ul>{p.sources.map((s) => <li>{s.url ? <a href={s.url} rel="nofollow noopener" target="_blank">{s.label}</a> : s.label}</li>)}</ul>
+    </>
+  ))}
+</InfoPage>

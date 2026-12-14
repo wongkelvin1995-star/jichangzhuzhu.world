@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import ArticleArchive from '../../components/ArticleArchive.astro';
+import { archiveData, PAGE_SIZE } from '../../lib/archive';
+import { websiteNode, orgNode, breadcrumbNode, webPageNode, itemListNode } from '../../lib/schema';
+const { all, pages, categories } = await archiveData();
+const items = all.slice(0, PAGE_SIZE);
+const path = '/articles/';
+const crumbs = [{ name: '首页', href: '/' }, { name: '全部原创文章', href: path }];
+const title = '全部原创文章：网络知识与机场研究文章索引';
+const description = `机场猪猪全部原创文章的完整索引，共 ${all.length} 篇，按发布时间排列，涵盖网络基础知识、节点与线路、客户端与订阅、套餐选购和网络安全，支持搜索与分类筛选。`;
+const jsonld = [websiteNode(), orgNode(), webPageNode(path, title, description, 'CollectionPage'), breadcrumbNode(path, crumbs), itemListNode(path, '机场猪猪原创文章（第 1 页）', items.map((c) => ({ name: c.title, url: c.url })))];
+---
+<Base title={title} description={description} path={path} jsonld={jsonld} lastmod={all[0]?.updated}>
+  <ArticleArchive page={1} pages={pages} items={items} total={all.length} categories={categories} />
+</Base>

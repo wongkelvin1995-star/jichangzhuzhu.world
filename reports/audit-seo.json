@@ -1,0 +1,21 @@
+{
+ "name": "audit-seo",
+ "generatedAt": "2026-12-14T04:08:06.336Z",
+ "stats": {
+  "首页介绍正文": "6 段，477 个汉字",
+  "首页“机场推荐”出现次数 / 字符占比": "9 / 0.81%",
+  "X-Robots-Tag 规则": [
+   "/search-index.json → noindex",
+   "/95128223941b44101d9729c80167403b.txt → noindex"
+  ],
+  "带 noreferrer 的链接": 0,
+  "禁用表述（非引用、非否定）": 0,
+  "页面总数": 93,
+  "可索引页面": 92,
+  "sitemap 收录": 92,
+  "推广链接数量": 47
+ },
+ "errors": 0,
+ "warnings": 0,
+ "items": []
+}

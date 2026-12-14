@@ -1,0 +1,80 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import Mascot from '../../components/Mascot.astro';
+import Logo from '../../components/Logo.astro';
+import { BRANDS, DATA_DATE, factLine, yuan, perGB } from '../../lib/providers';
+import { fmtDate } from '../../lib/site';
+import { websiteNode, orgNode, breadcrumbNode, webPageNode, itemListNode } from '../../lib/schema';
+
+const path = '/providers/';
+const title = '机场品牌大全：34 家机场资料档案';
+const h1 = '机场品牌大全｜34 家机场品牌资料档案与价格速查';
+const description = '机场品牌大全收录 34 家机场品牌的资料档案：成立时间、线路类型、节点与地区、套餐价格、每GB成本、客户端支持、退款政策与公开风险记录，资料时间2026-12-14，可按线路筛选。';
+const updated = '2026-12-14';
+const all = [...BRANDS].sort((a, b) => a.order - b.order);
+const tagSet = ['IEPL', 'IPLC', 'BGP', '中转', '直连', '家宽/原生', 'CN2'].filter((t) => all.some((b) => b.lineTags.includes(t)));
+const crumbs = [{ name: '首页', href: '/' }, { name: '机场品牌大全', href: path }];
+const jsonld = [
+  websiteNode(),
+  orgNode(),
+  webPageNode(path, `${title} - 机场猪猪`, description, 'CollectionPage', { dateModified: updated }),
+  breadcrumbNode(path, crumbs),
+  itemListNode(path, '机场猪猪收录的机场品牌（按资料库顺序）', all.map((b) => ({ name: b.displayName, url: `/providers/${b.slug}/` }))),
+];
+---
+<Base title={title} description={description} path={path} jsonld={jsonld} lastmod={updated}>
+  <div class="pagehead">
+    <div class="wrap pagehead__grid">
+      <div>
+        <Crumbs items={crumbs} />
+        <h1>{h1}</h1>
+        <p class="lede">这里按用户提供的资料库顺序列出全部 {all.length} 家品牌，每家都有独立档案，是本站机场品牌研究的基础资料。档案只整理资料里写明的内容，缺失字段直接标注“未公开”，不补写、不推测。资料时间 {DATA_DATE}，本页更新于 {fmtDate(updated)}。</p>
+      </div>
+      <Mascot pose="book" decorative />
+    </div>
+  </div>
+  <div class="wrap" style="padding-top:24px;padding-bottom:56px">
+    <div class="notice notice--soft" role="note"><p>想看编辑推荐顺序、分维度评分和价格横向比较，请到<a href="/recommend/">国内机场推荐</a>；评分规则见<a href="/assessment/">机场综合评分</a>，逐套餐价格见<a href="/pricing/">机场价格</a>。档案页中的“访问官网”是推广链接，详见<a href="/disclosure/">商业关系披露</a>。</p></div>
+
+    <div class="filterbar" role="group" aria-label="按线路类型筛选（品牌宣称）" data-brand-filter hidden>
+      <button type="button" class="chip" aria-pressed="true" data-tag="">全部</button>
+      {tagSet.map((t) => <button type="button" class="chip" aria-pressed="false" data-tag={t}>{t}</button>)}
+    </div>
+
+    <ul class="brandgrid" role="list">
+      {all.map((b) => (
+        <li class="brandcard" data-tags={b.lineTags.join(',')}>
+          <div class="brandcard__head">
+            <Logo brand={b} />
+            <div>
+              <h2 class="brandcard__name"><a href={`/providers/${b.slug}/`}>{b.displayName}</a></h2>
+              <p class="small muted" style="margin:0">{b.founded ? `成立：${b.founded}` : '成立时间未公开'}{b.editorRank ? ` · 编辑推荐第 ${b.editorRank} 位` : ''}</p>
+            </div>
+          </div>
+          <p class="brandcard__facts">{factLine(b) || '资料较少，详见档案'}</p>
+          <dl class="brandcard__kv">
+            <div><dt>年付每 GB 最低</dt><dd>{perGB(b.summary.minPerGBYear?.value)}</dd></div>
+            <div><dt>最低单次支付</dt><dd>{yuan(b.summary.entry?.price)}</dd></div>
+          </dl>
+          <p class="small" style="margin:0">{b.missingFields.length ? <span class="pending">缺 {b.missingFields.length} 项字段</span> : <span class="tag tag--mint">字段齐全</span>}{b.riskRecords.length > 0 && <span class="tag tag--warn" style="margin-left:6px">有公开风险记录</span>}</p>
+        </li>
+      ))}
+    </ul>
+    <p class="small muted" style="margin-top:16px">线路标签由资料中的“线路类型”字段提取，属于品牌宣称；“字段齐全”只表示资料库没有缺项，不代表本站向品牌方核实过。</p>
+  </div>
+  <script>
+    const bar = document.querySelector<HTMLElement>('[data-brand-filter]');
+    if (bar) {
+      bar.hidden = false;
+      const cards = Array.from(document.querySelectorAll<HTMLElement>('.brandcard'));
+      bar.addEventListener('click', (e) => {
+        const btn = (e.target as HTMLElement).closest<HTMLButtonElement>('button[data-tag]');
+        if (!btn) return;
+        const tag = btn.dataset.tag || '';
+        bar.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        cards.forEach((c) => { c.hidden = !!tag && !(c.dataset.tags || '').split(',').includes(tag); });
+      });
+    }
+  </script>
+</Base>

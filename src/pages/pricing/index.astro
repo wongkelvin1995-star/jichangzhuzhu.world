@@ -1,0 +1,120 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import Mascot from '../../components/Mascot.astro';
+import AuthorCard from '../../components/AuthorCard.astro';
+import { BRANDS, DATA_DATE, yuan, perGB, unitLabel } from '../../lib/providers';
+import { fmtDate } from '../../lib/site';
+import { websiteNode, orgNode, breadcrumbNode, webPageNode } from '../../lib/schema';
+
+const path = '/pricing/';
+const title = '机场价格：34 家机场套餐价格与每GB成本对照';
+const h1 = '机场价格｜34 家机场套餐价格、年付折月价与每 GB 成本对照表';
+const description = '机场价格对照表逐套餐列出34家机场的月付、年付、年付折月价与每GB成本，周期套餐与一次性流量包分开计算，并说明计算公式、流量重置规则与优惠码条件，资料时间2026-12-14。';
+const updated = '2026-12-14';
+const all = [...BRANDS].sort((a, b) => a.order - b.order);
+type Row = { b: (typeof all)[number]; p: (typeof all)[number]['plans'][number] };
+const periodicRows: Row[] = all.flatMap((b) => b.plans.filter((p) => p.metrics.kind === 'periodic').map((p) => ({ b, p })));
+const packRows: Row[] = all.flatMap((b) => b.plans.filter((p) => p.metrics.kind === 'pack').map((p) => ({ b, p })));
+const customCount = all.reduce((s, b) => s + b.plans.filter((p) => p.metrics.kind === 'custom').length, 0);
+const pr = (p: Row['p'], k: string) => (p.prices as Record<string, number | undefined>)[k];
+const pg = (p: Row['p'], k: string) => (p.metrics.perGB as Record<string, number | undefined>)[k];
+
+const vals = all.map((b) => b.summary.minPerGBYear?.value).filter((x): x is number => x != null).sort((a, b) => a - b);
+const median = (a: number[]) => (a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2);
+const packVals = packRows.map((r) => pg(r.p, 'once')).filter((x): x is number => x != null).sort((a, b) => a - b);
+const monthVals = all.map((b) => b.summary.minMonthly?.price).filter((x): x is number => x != null).sort((a, b) => a - b);
+const buckets = [
+  ['低于 ¥0.080', (x: number) => x < 0.08],
+  ['¥0.080–0.099', (x: number) => x >= 0.08 && x < 0.1],
+  ['¥0.100–0.119', (x: number) => x >= 0.1 && x < 0.12],
+  ['¥0.120–0.139', (x: number) => x >= 0.12 && x < 0.14],
+  ['¥0.140 及以上', (x: number) => x >= 0.14],
+] as const;
+const crumbs = [{ name: '首页', href: '/' }, { name: '机场价格', href: path }];
+const jsonld = [websiteNode(), orgNode(), webPageNode(path, `${title} - 机场猪猪`, description, 'WebPage', { dateModified: updated }), breadcrumbNode(path, crumbs)];
+---
+<Base title={title} description={description} path={path} jsonld={jsonld} lastmod={updated}>
+  <div class="pagehead">
+    <div class="wrap pagehead__grid">
+      <div>
+        <Crumbs items={crumbs} />
+        <h1>{h1}</h1>
+        <p class="lede">共 {periodicRows.length} 个周期套餐、{packRows.length} 个一次性流量包，另有 {customCount} 个独享/定制方案不参与比较。全部为品牌标价（不含优惠码），资料时间 {DATA_DATE}，与资料库原文逐项核对。</p>
+        <p class="byline"><span>整理：<a href="/author/kelvin/" rel="author">凯文</a></span><span>更新：<time datetime={updated}>{fmtDate(updated)}</time></span></p>
+      </div>
+      <Mascot pose="chart" decorative />
+    </div>
+  </div>
+  <div class="wrap" style="padding-top:24px;padding-bottom:56px">
+    <section id="method" class="anchor-target">
+      <h2>计算口径</h2>
+      <ul class="list-check">
+        <li><strong>年付折月价</strong> = 实际年付金额 ÷ 12。</li>
+        <li><strong>每 GB 成本</strong> = 对应付款周期的实际金额 ÷ 对应周期可用流量。周期套餐按每月（或每 30 天）一个周期计算，例如年付每 GB = 年付价 ÷（每月流量 × 12）。</li>
+        <li><strong>周期套餐与流量包分开</strong>：周期套餐的流量按周期重置，未用完一般作废；流量包是一次性总量，用完为止，两者每 GB 成本不能直接比较。</li>
+        <li><strong>优惠码</strong>：表中不含优惠码。各家优惠码大多只适用部分套餐（常见排除年付小包、流量包），请在品牌档案里查看适用范围。</li>
+        <li>计算例子与“按实际用量折算”的方法，见<a href="/articles/cost-per-gb/">每 GB 成本怎么算</a>和<a href="/articles/how-to-read-plans/">机场套餐怎么选</a>。</li>
+      </ul>
+    </section>
+
+    <section id="overview" class="anchor-target" style="padding-top:28px">
+      <h2>价格分布概览</h2>
+      <dl class="kv">
+        <div><dt>年付每 GB 最低值（每家取最低一档）</dt><dd>{perGB(vals[0])} – {perGB(vals[vals.length - 1])}，中位数 {perGB(median(vals))}</dd></div>
+        <div><dt>最低月付（每家取最低一档）</dt><dd>{yuan(monthVals[0])} – {yuan(monthVals[monthVals.length - 1])}</dd></div>
+        <div><dt>流量包每 GB</dt><dd>{perGB(packVals[0])} – {perGB(packVals[packVals.length - 1])}，中位数 {perGB(median(packVals))}</dd></div>
+      </dl>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="年付每 GB 最低值分布">
+        <table class="data">
+          <caption>每家品牌“周期套餐年付每 GB 最低值”所在区间（{vals.length} 家）。</caption>
+          <thead><tr><th>区间（元/GB）</th><th class="num">品牌数</th><th>品牌</th></tr></thead>
+          <tbody>{buckets.map(([label, fn]) => { const list = all.filter((b) => b.summary.minPerGBYear && fn(b.summary.minPerGBYear.value)); return <tr><td class="nowrap">{label}</td><td class="num">{list.length}</td><td>{list.map((b, i) => <>{i > 0 && '、'}<a href={`/providers/${b.slug}/`}>{b.name}</a></>)}</td></tr>; })}</tbody>
+        </table>
+      </div>
+      <p class="small muted" style="margin-top:10px">年付每 GB 低，往往来自大流量档位；如果每月实际用量远低于套餐流量，真实单价会高很多。按用量选档位的分析见<a href="/topics/value/">性价比机场</a>。</p>
+    </section>
+
+    <section id="periodic" class="anchor-target" style="padding-top:28px">
+      <h2>周期套餐价格（{periodicRows.length} 个）</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="全部周期套餐价格">
+        <table class="data">
+          <thead><tr><th>品牌</th><th>套餐</th><th class="num">流量</th><th>重置</th><th class="num">月付</th><th class="num">季付</th><th class="num">年付</th><th class="num">年付折月</th><th class="num">月付每 GB</th><th class="num">年付每 GB</th></tr></thead>
+          <tbody>
+            {periodicRows.map(({ b, p }) => (
+              <tr>
+                <td class="nowrap"><a href={`/providers/${b.slug}/`}>{b.name}</a></td>
+                <td>{p.name}{p.group !== '周期套餐' && <span class="tag" style="margin-left:4px">{p.group}</span>}</td>
+                <td class="num">{p.trafficGB} GB</td>
+                <td class="nowrap">{unitLabel(p.trafficUnit)}</td>
+                <td class="num">{yuan(pr(p, 'month'))}</td>
+                <td class="num">{yuan(pr(p, 'quarter'))}</td>
+                <td class="num">{yuan(pr(p, 'year'))}</td>
+                <td class="num">{yuan(p.metrics.yearMonthly)}</td>
+                <td class="num">{perGB(pg(p, 'month'))}</td>
+                <td class="num">{perGB(pg(p, 'year'))}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="small muted" style="margin-top:10px">半年付、两年付、三年付等其他周期的价格见各品牌档案。“—”表示资料中没有该周期的价格。</p>
+    </section>
+
+    <section id="packs" class="anchor-target" style="padding-top:28px">
+      <h2>一次性流量包（{packRows.length} 个）</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="全部流量包价格">
+        <table class="data">
+          <thead><tr><th>品牌</th><th>流量包</th><th class="num">总流量</th><th class="num">价格</th><th class="num">每 GB</th><th>说明</th></tr></thead>
+          <tbody>{packRows.map(({ b, p }) => <tr><td class="nowrap"><a href={`/providers/${b.slug}/`}>{b.name}</a></td><td>{p.name}</td><td class="num">{p.trafficGB} GB</td><td class="num">{yuan(pr(p, 'once'))}</td><td class="num">{perGB(pg(p, 'once'))}</td><td>{p.note ?? (p.group !== '不限时流量包' ? p.group : '不限时')}</td></tr>)}</tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="next" class="anchor-target" style="padding-top:28px">
+      <h2>看完价格之后</h2>
+      <p>价格只是选购的一部分。线路、客户端、退款条款与运营记录同样重要：编辑推荐与分维度评分见<a href="/recommend/">国内机场推荐</a>，首次购买的检查项见<a href="/articles/first-purchase-checklist/">第一次买机场的检查清单</a>。请遵守所在地法律法规及相关服务条款。</p>
+    </section>
+    <AuthorCard />
+  </div>
+</Base>

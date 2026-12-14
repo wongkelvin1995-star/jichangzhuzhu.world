@@ -1,0 +1,28 @@
+---
+import { RISK } from '../../lib/providers';
+const recs = [...RISK.records].sort((a, b) => String(b.eventDate).localeCompare(String(a.eventDate)));
+const lvl = (s: string | null) => (s || '').slice(0, 2);
+---
+<section class="anchor-target" id="risk-records" aria-labelledby="rr-h">
+  <h2 id="rr-h">有来源的停运、失联与异常记录（整理于 {RISK.researchedAt}）</h2>
+  <div class="notice notice--soft">
+    <p>以下记录来自公开渠道，每条都附原始来源链接与证据等级：<strong>E1</strong> 官方公告原文可访问；<strong>E2</strong> 他人转述的官方公告；<strong>E3</strong> 多个相互独立的社区报告；<strong>E4</strong> 单一社区报告。E3、E4 只代表“有人报告”，不等于事实认定；“运营异常”“临时维护”不等于跑路。另有 {RISK.leadsCount} 条线索因证据不足未列出。如果你掌握更正资料，请通过<a href="/contact/">联系与纠错</a>页面告诉我们。</p>
+  </div>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="机场停运与异常记录表">
+    <table class="data">
+      <thead><tr><th>名称</th><th>事件时间</th><th>类型</th><th>证据</th><th>后续状态</th><th>来源</th></tr></thead>
+      <tbody>
+        {recs.map((r) => (
+          <tr>
+            <td style="min-width:120px"><strong>{r.name}</strong></td>
+            <td class="nowrap">{r.eventDate}</td>
+            <td><span class={`tag ${/停运|失联|终止/.test(r.eventType || '') ? 'tag--warn' : 'tag--sun'}`}>{r.eventType}</span></td>
+            <td class="nowrap" title={r.evidenceLevel || ''}>{lvl(r.evidenceLevel)}</td>
+            <td style="min-width:260px">{r.laterStatus}</td>
+            <td style="min-width:160px">{r.sources.slice(0, 3).map((s, i) => <span>{i > 0 && '；'}<a href={s.url} rel="nofollow noopener" target="_blank">{s.type === 'official_announcement' ? '官方公告' : s.type === 'github_issue' ? 'GitHub 反馈' : '来源'}{s.date ? `（${s.date}）` : ''}</a></span>)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</section>

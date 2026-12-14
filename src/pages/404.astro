@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import Mascot from '../components/Mascot.astro';
+---
+<Base title="页面没有找到" description="你访问的页面不存在或已经移动。可以回到机场猪猪首页，或从全部原创文章、网络知识百科与国内机场推荐继续浏览。" path="/404/" noindex>
+  <div class="wrap" style="padding-top:56px;padding-bottom:72px;text-align:center">
+    <Mascot pose="signal" decorative />
+    <h1>这个页面没有找到</h1>
+    <p class="lede" style="margin:0 auto 24px;max-width:560px">地址可能输错了，或者页面已经移动。猪猪帮你准备了几个入口：</p>
+    <p style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+      <a class="btn btn--primary" href="/">回到首页</a>
+      <a class="btn btn--ghost" href="/articles/">全部原创文章</a>
+      <a class="btn btn--ghost" href="/knowledge/">网络知识百科</a>
+      <a class="btn btn--ghost" href="/recommend/">国内机场推荐</a>
+    </p>
+  </div>
+</Base>

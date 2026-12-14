@@ -1,0 +1,242 @@
+---
+import Base from '../layouts/Base.astro';
+import Mascot from '../components/Mascot.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import { SITE, AUTHOR, fmtDate } from '../lib/site';
+import { allArticles, allTopics, HOME_MODULES } from '../lib/content';
+import { BRANDS } from '../lib/providers';
+import { websiteNode, orgNode, webPageNode, itemListNode } from '../lib/schema';
+import changelog from '../data/changelog.json';
+import recommendFaq from '../data/recommend-faq.json';
+import pageFaq from '../data/page-faq.json';
+import { getCollection } from 'astro:content';
+
+const articles = await allArticles();
+const topics = await allTopics();
+const topicMap = new Map(topics.map((t) => [t.url, t]));
+const featured = articles.filter((a) => a.featured).slice(0, 4);
+const latest = articles.filter((a) => !featured.includes(a)).slice(0, 6);
+const faqCount = [...(await getCollection('topics')), ...(await getCollection('articles'))].reduce((s, e) => s + e.data.faq.length, 0) + recommendFaq.length + pageFaq.assessment.length + pageFaq.value.length;
+
+// 热门知识专题 Bento：只展示真实存在的专题
+const BENTO = [
+  { url: '/knowledge/internet/', title: '科学上网知识', desc: '原理、常见方式与合规边界，第一次接触先读这里。', tone: 'pink', pose: 'book', wide: true },
+  { url: '/knowledge/magic/', title: '魔法梯子', desc: '魔法、梯子、机场、节点这些说法的来龙去脉。', tone: 'lilac' },
+  { url: '/network/stable-nodes/', title: '稳定节点研究', desc: '稳定该怎么看？为什么一张截图证明不了稳定。', tone: 'sky' },
+  { url: '/network/dedicated-lines/', title: 'IPLC / IEPL 专线', desc: '专线、中转与直连的区别，以及“专线”宣称怎么核对。', tone: 'mint' },
+  { url: '/clients/clash/', title: 'Clash客户端知识', desc: 'Clash 生态现状、配置结构与“Clash 节点”的含义。', tone: 'lilac' },
+  { url: '/subscription/', title: '第三方订阅链接', desc: '订阅格式、获取条件与保管方法。', tone: 'sun' },
+  { url: '/ai/', title: 'AI工具百科', desc: 'ChatGPT、Claude、Gemini、DeepSeek 的官方入口与网络问题。', tone: 'mint', pose: 'spark', wide: true },
+  { url: '/security/provider-risk/', title: '跑路机场与运营风险', desc: '临时故障、停运与失联的区别，附有来源的记录。', tone: 'pink' },
+].filter((b) => topicMap.has(b.url));
+
+const modules = HOME_MODULES.map((m) => {
+  const items = [
+    ...topics.filter((t) => t.tags.includes(m.tag) && t.url !== m.more.href).slice(0, 2),
+    ...articles.filter((a) => a.tags.includes(m.tag)).slice(0, 3),
+  ];
+  const hub = topicMap.get(m.more.href);
+  return { ...m, items: hub ? [hub, ...items].slice(0, 4) : items.slice(0, 4) };
+}).filter((m) => m.items.length > 0);
+
+const byCat = new Map<string, number>();
+for (const a of articles) byCat.set(a.category, (byCat.get(a.category) || 0) + 1);
+const pages = Math.ceil(articles.length / 9);
+
+const title = '机场推荐｜机场猪猪 - 好用的机场、性价比机场与原创网络知识分享';
+const description = SITE.description;
+
+// 首页介绍正文里点名的品牌：顺序与编辑推荐一致，名称按首页文案；链接到真实存在的品牌档案（不存在就让构建失败，避免死链）
+const INTRO_BRANDS: [string, string][] = [
+  ['lingdongyun', '灵动云'], ['muguang', '暮光加速'], ['weifeng', '微风网络'], ['feimaoyun', '飞猫云'], ['dalaoyun', '大佬云'], ['flyv', 'FLYV'],
+  ['langwang', '浪网'], ['yinxingren', '隐形人'], ['tiziyun', '梯子云'], ['wuyou', '无忧'], ['firefly', 'Firefly'], ['quanqiuyun', '全球云'],
+];
+for (const [slug] of INTRO_BRANDS) if (!BRANDS.some((b) => b.slug === slug)) throw new Error(`首页介绍正文引用了不存在的品牌档案：${slug}`);
+const jsonld = [
+  websiteNode(),
+  orgNode(),
+  { ...webPageNode('/', title, description, 'WebPage', { about: { '@id': `${SITE.url}/#website` } }), breadcrumb: undefined },
+  itemListNode('/', '机场猪猪精选与最新原创文章', [...featured, ...latest].map((c) => ({ name: c.title, url: c.url })), 'articles'),
+];
+---
+<Base title={title} rawTitle description={description} path="/" jsonld={jsonld} lastmod={articles[0]?.updated}>
+  <!-- 2–5：落地页式品牌首屏 / H1 与介绍 / 吉祥物 / 全站搜索 -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <span class="eyebrow">机场猪猪 · Piggy Network Blog</span>
+        <h1>机场猪猪｜机场推荐、网络知识与优质机场选购指南</h1>
+        <p class="hero__sub">从读者的实际网络需求出发，探索好用的机场、发现高性价比套餐，分享值得了解的网络知识与上网工具。</p>
+        <p class="hero__lede" data-intro>机场猪猪是一份专注于<strong>机场推荐</strong>、机场品牌研究、科学上网工具及网络技术知识的原创内容博客。本站以轻松、易懂的分享方式，围绕机场套餐价格、节点线路、网络稳定性、流量规格、客户端兼容性及服务政策等内容，为不同预算与使用需求的读者提供具有参考价值的机场选购资讯。</p>
+        <form class="searchbox" action="/articles/" method="get" role="search">
+          <label class="visually-hidden" for="home-q">搜索全站文章</label>
+          <input id="home-q" name="q" type="search" placeholder="搜一搜：Clash、晚高峰、原生 IP、每 GB 成本…" autocomplete="off" />
+          <button class="btn btn--primary btn--sm" type="submit">搜索</button>
+        </form>
+        <ul class="chips" aria-label="热门搜索">
+          <li><a href="/knowledge/internet/">科学上网</a></li>
+          <li><a href="/clients/clash/">Clash</a></li>
+          <li><a href="/network/stable-nodes/">稳定节点研究</a></li>
+          <li><a href="/network/ip/">原生 IP</a></li>
+          <li><a href="/ai/chatgpt/">ChatGPT</a></li>
+          <li><a href="/security/fake-websites/">假官网识别</a></li>
+        </ul>
+      </div>
+      <div class="hero__art">
+        <span class="hero__bubble hero__bubble--a">猪猪懂网络</span>
+        <Mascot pose="plane" title="机场猪猪原创吉祥物：戴飞行帽、放飞小纸飞机的粉色小猪" />
+        <span class="hero__bubble hero__bubble--b">选购有依据</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3（续）：首页介绍正文 -->
+  <section class="section section--soft" aria-labelledby="about-h">
+    <div class="wrap split">
+      <div class="intro">
+        <span class="eyebrow">关于本站</span>
+        <h2 id="about-h">机场猪猪在研究什么</h2>
+        <p data-intro>在众多机场品牌中，机场猪猪重点关注{INTRO_BRANDS.map(([slug, label], i) => <>{i > 0 && (i === INTRO_BRANDS.length - 1 ? '及' : '、')}<a href={`/providers/${slug}/`}>{label}</a></>)}等品牌，通过整理品牌资料、入门套餐价格、线路特点及服务定位，帮助读者了解不同机场之间的实际差异。</p>
+        <p data-intro>无论您正在寻找便宜机场、<a href="/topics/value/"><strong>高性价比机场</strong></a>、<strong>好用的机场</strong>、大流量机场，还是关注<a href="/network/dedicated-lines/">IEPL、IPLC专线网络</a>与<a href="/articles/coupon-and-long-term/">长期订阅成本</a>，都可以通过本站的原创文章、<a href="/providers/">品牌介绍</a>及<a href="/pricing/">套餐分析</a>，进一步了解适合自己的网络服务。</p>
+        <p data-intro>除了机场推荐，机场猪猪也持续分享<a href="/clients/clash/">Clash</a>、<a href="/clients/shadowrocket/">小火箭</a>、<a href="/articles/official-vs-third-party-client/">Nextin</a>、<a href="/subscription/">第三方订阅导入</a>、<a href="/articles/read-latency-screenshots/">网络测速</a>、<a href="/network/ip/">IP质量</a>及<a href="/knowledge/internet/">科学上网工具</a>等相关知识，帮助新手用户逐步认识网络连接工具，同时为有经验的用户提供更多选购与使用参考。</p>
+        <p data-intro>机场猪猪不局限于特定年份，也不单纯以价格或品牌排名判断机场的优劣。本站希望通过持续更新的原创文章、<a href="/sources/">可追溯的品牌资料</a>及网络知识分享，让每一位读者更加轻松地了解机场、比较机场，并找到符合自身需求的机场服务。</p>
+        <p class="intro__motto" data-intro>机场猪猪，让<strong>机场推荐</strong>更简单，让网络知识更容易理解。</p>
+        <p class="muted small">说明：上文品牌按本站编辑推荐顺序列出，属于编辑意见，不是独立实测的性能排名；年度推荐、分维度评分与价格比较集中在<a href="/recommend/">国内机场推荐</a>页面，首页以原创文章与知识专题为主。本站的网络测试记录均来自品牌方或资料库，页面逐条注明来源，本站未独立核实。{SITE.disclaimer}</p>
+      </div>
+      <div>
+        <div class="stats">
+          <div class="stat"><b>{articles.length}</b><span>篇原创文章</span></div>
+          <div class="stat"><b>{topics.length}</b><span>个知识专题</span></div>
+          <div class="stat"><b>{BRANDS.length}</b><span>家品牌资料档案</span></div>
+          <div class="stat"><b>{faqCount}</b><span>道专题问答</span></div>
+        </div>
+        <p class="small muted" style="margin-top:12px">数字由页面构建时自动统计；品牌资料为资料库 {SITE.dataDate} 版。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6：热门知识专题入口（Bento Grid） -->
+  <section class="section" aria-labelledby="bento-h">
+    <div class="wrap">
+      <div class="section__head">
+        <div><span class="eyebrow">热门知识专题</span><h2 id="bento-h">先从一个网络知识开始</h2><p>按主题整理的知识专题，每个专题都有概念解释、常见误区、风险提示与参考来源。</p></div>
+        <a class="more-link" href="/knowledge/">网络知识百科</a>
+      </div>
+      <div class="bento">
+        {BENTO.map((b) => {
+          const t = topicMap.get(b.url)!;
+          return (
+            <a class={`bento__item bento__item--${b.tone} ${b.wide ? 'bento__item--wide' : ''}`} href={b.url}>
+              <h3>{b.title}</h3>
+              <p>{b.desc}</p>
+              <span class="bento__count">约 {t.minutes} 分钟读完</span>
+              {b.pose && <Mascot pose={b.pose as 'book' | 'spark'} decorative />}
+            </a>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <!-- 7：精选原创文章 -->
+  {featured.length > 0 && (
+    <section class="section section--cream" aria-labelledby="featured-h">
+      <div class="wrap">
+        <div class="section__head">
+          <div><span class="eyebrow">精选原创</span><h2 id="featured-h">精选原创文章</h2><p>编辑挑选的入门与研究文章，适合第一次来到机场猪猪的读者。</p></div>
+          <a class="more-link" href="/articles/">全部原创文章</a>
+        </div>
+        <div class="grid grid--4">{featured.map((c, i) => <ArticleCard card={c} eager={i < 2} />)}</div>
+      </div>
+    </section>
+  )}
+
+  <!-- 8：最新发布文章 -->
+  {latest.length > 0 && (
+    <section class="section" aria-labelledby="latest-h">
+      <div class="wrap">
+        <div class="section__head">
+          <div><span class="eyebrow">最新发布</span><h2 id="latest-h">最新发布文章</h2><p>按发布时间排列的新文章，完整历史在文章归档中。</p></div>
+        </div>
+        <div class="grid grid--3">{latest.map((c) => <ArticleCard card={c} />)}</div>
+      </div>
+    </section>
+  )}
+
+  <!-- 9–21：分类模块 -->
+  <section class="section section--cream" aria-labelledby="modules-h">
+    <div class="wrap">
+      <div class="section__head">
+        <div><span class="eyebrow">分类浏览</span><h2 id="modules-h">按主题浏览文章与专题</h2><p>每个分类只展示已经发布的内容，没有内容的分类不会出现在这里。</p></div>
+      </div>
+      <div class="modules">
+        {modules.map((m) => (
+          <section class="module" aria-label={m.title}>
+            <h3><span class="dot" aria-hidden="true"></span>{m.title}</h3>
+            <p>{m.desc}</p>
+            <ul>
+              {m.items.map((it) => <li><a href={it.url}>{it.title}<small>{it.kind === 'topic' ? '知识专题' : `原创文章 · ${fmtDate(it.published)}`}</small></a></li>)}
+            </ul>
+            {m.tag === 'airport-research' ? <a class="more-link" href="/recommend/">品牌比较请看国内机场推荐</a> : !m.items.some((x) => x.url === m.more.href) && <a class="more-link" href={m.more.href}>{m.more.label}</a>}
+          </section>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 22：全部文章归档及分页 -->
+  <section class="section" aria-labelledby="archive-h">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">文章归档</span>
+        <h2 id="archive-h">全部文章归档</h2>
+        <p>首页展示精选与最新内容；完整的历史文章索引在 <a href="/articles/">/articles/</a>，按发布时间倒序，每页 9 篇，共 {pages} 页。</p>
+        <nav class="pager" style="justify-content:flex-start;margin-top:12px" aria-label="文章归档分页">
+          {Array.from({ length: pages }, (_, i) => i + 1).map((n) => <a href={n === 1 ? '/articles/' : `/articles/page/${n}/`}>第 {n} 页</a>)}
+        </nav>
+      </div>
+      <div class="panel">
+        <h3 style="font-size:17px">按分类统计</h3>
+        <ul class="list-check">
+          {[...byCat].map(([k, v]) => <li>{k}：{v} 篇</li>)}
+          <li>知识专题：{topics.length} 个（见<a href="/knowledge/">网络知识百科</a>与 <a href="/ai/">AI 工具百科</a>）</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 23：作者凯文与编辑政策 -->
+  <section class="section section--soft" aria-labelledby="author-h">
+    <div class="wrap split">
+      <div class="panel" style="display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center">
+        <img src={AUTHOR.avatar96} alt="作者凯文的头像" width="96" height="96" loading="lazy" decoding="async" style="border-radius:50%" />
+        <div>
+          <h2 id="author-h" style="font-size:22px;margin-bottom:6px">作者与编辑：<a href={AUTHOR.url}>凯文</a></h2>
+          <p style="margin:0">{AUTHOR.bioShort}</p>
+        </div>
+      </div>
+      <div>
+        <h3>编辑原则</h3>
+        <ul class="list-check">
+          <li>品牌资料逐项注明来源与资料时间，品牌宣称与测试记录分开写。</li>
+          <li>没有亲自测试资料时，不写“实测”，评分资料不足的维度显示“待评价”。</li>
+          <li>推广链接只出现在推荐页与品牌档案，带 rel="sponsored nofollow" 并在页面披露。</li>
+          <li>发现错误按纠错机制更正，并如实更新修改时间。</li>
+        </ul>
+        <p class="small"><a href="/editorial-policy/">编辑政策</a> · <a href="/disclosure/">商业关系披露</a> · <a href="/sources/">资料来源</a> · <a href="/about/">关于机场猪猪</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 24：更新日志 -->
+  <section class="section" aria-labelledby="log-h">
+    <div class="wrap">
+      <div class="section__head"><div><span class="eyebrow">更新日志</span><h2 id="log-h">最近更新</h2></div><a class="more-link" href="/changelog/">完整更新日志</a></div>
+      <ol class="timeline">
+        {changelog.slice(0, 3).map((c) => (
+          <li><time datetime={c.date}>{fmtDate(c.date)}</time> · <strong>{c.title}</strong><ul class="small" style="margin:6px 0 0;padding-left:18px">{c.items.slice(0, 3).map((x) => <li>{x}</li>)}</ul></li>
+        ))}
+      </ol>
+    </div>
+  </section>
+</Base>

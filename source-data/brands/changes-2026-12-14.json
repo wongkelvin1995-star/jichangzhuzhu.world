@@ -1,0 +1,1451 @@
+{
+ "source": "source-data/brands/机场资料库_34家_全部已核实_2026-12-14.md",
+ "comparedWith": "source-data/brands/archive-2026-12-09/",
+ "brandsChanged": [
+  "tiziyun",
+  "wuyou",
+  "firefly",
+  "quanqiuyun",
+  "lingmao",
+  "kuajieyun",
+  "sogoyun",
+  "xingdaomeng",
+  "guangsuyun",
+  "u1s1",
+  "jilianyun",
+  "guangnianti",
+  "yuzhouyun",
+  "ermaoyun",
+  "yifanyun",
+  "bianyuan",
+  "kexinyun",
+  "sujie",
+  "kuaili",
+  "liulianyun",
+  "shandianyun",
+  "huanqiuyun",
+  "shenxingyun",
+  "yunjieyun"
+ ],
+ "changes": [
+  {
+   "slug": "tiziyun",
+   "field": "coupon",
+   "before": {
+    "code": "tzy888",
+    "discount": "8 折",
+    "appliesTo": null,
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "tzy888",
+    "discount": "8 折",
+    "appliesTo": "初阶网络·基础视界（125 GB/月）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "wuyou",
+   "field": "nameEn",
+   "before": null,
+   "after": "WuyouLink"
+  },
+  {
+   "slug": "wuyou",
+   "field": "positioning",
+   "before": "低门槛入门机场，月付 ¥19 起，年付 MINI ¥79，主打跨境电商与 TikTok",
+   "after": "低门槛入门机场，月付 ¥25 起含 160 GB，年付 MINI ¥79，主打跨境电商与 TikTok"
+  },
+  {
+   "slug": "wuyou",
+   "field": "lead",
+   "before": "无忧连接是低门槛入门机场，IPLC 专线、全线 1x 倍率、不限设备，节点在香港、台湾、日本、新加坡、美国共 50 个。周期套餐月付 ¥19 起（每月 100 GB），另有 ¥79/年的 MINI 小包，主打跨境电商与 TikTok。",
+   "after": "无忧连接是低门槛入门机场，IPLC 专线、全线 1x 倍率、不限设备，节点在香港、台湾、日本、新加坡、美国共 50 个。周期套餐月付 ¥25 起（每月 160 GB），最高每月 1000 GB，另有 IEPL 专线的「顶级专线·钻石无忧链接」、¥79/年的 MINI 小包、3 档永久不限时流量包与专业级定制套餐，主打跨境电商与 TikTok。"
+  },
+  {
+   "slug": "wuyou",
+   "field": "lineType",
+   "before": "IPLC 专线",
+   "after": "IPLC 专线（舒心为高级 IPLC，省心、MINI 为黄金 IPLC，随心、忘忧与永久不限时包为钻石 IPLC）；顶级专线·钻石无忧链接为 IEPL 专线，单节点峰值 2.5 Gbps"
+  },
+  {
+   "slug": "wuyou",
+   "field": "plans",
+   "before": [
+    {
+     "group": "周期套餐",
+     "name": "舒心链接",
+     "trafficGB": 100,
+     "trafficUnit": "month",
+     "prices": {
+      "month": 19,
+      "quarter": 51,
+      "year": 182
+     },
+     "note": null
+    },
+    {
+     "group": "周期套餐",
+     "name": "省心链接",
+     "trafficGB": 200,
+     "trafficUnit": "month",
+     "prices": {
+      "month": 33,
+      "quarter": 89,
+      "year": 316
+     },
+     "note": null
+    },
+    {
+     "group": "周期套餐",
+     "name": "随心链接",
+     "trafficGB": 500,
+     "trafficUnit": "month",
+     "prices": {
+      "month": 77,
+      "quarter": 207,
+      "year": 739
+     },
+     "note": null
+    },
+    {
+     "group": "周期套餐",
+     "name": "忘忧链接",
+     "trafficGB": 1000,
+     "trafficUnit": "month",
+     "prices": {
+      "month": 117,
+      "quarter": 315,
+      "year": 1123
+     },
+     "note": null
+    },
+    {
+     "group": "年付小包",
+     "name": "MINI 链接",
+     "trafficGB": 40,
+     "trafficUnit": "month",
+     "prices": {
+      "year": 79
+     },
+     "note": null
+    },
+    {
+     "group": "不限时流量包",
+     "name": "100G 永久不限时",
+     "trafficGB": 100,
+     "trafficUnit": "total",
+     "prices": {
+      "once": 108
+     },
+     "note": null
+    },
+    {
+     "group": "不限时流量包",
+     "name": "300G 永久不限时",
+     "trafficGB": 300,
+     "trafficUnit": "total",
+     "prices": {
+      "once": 298
+     },
+     "note": null
+    }
+   ],
+   "after": [
+    {
+     "group": "周期套餐",
+     "name": "舒心链接",
+     "trafficGB": 160,
+     "trafficUnit": "month",
+     "prices": {
+      "month": 25,
+      "quarter": 67,
+      "halfyear": 127,
+      "year": 240
+     },
+     "note": "高级 IPLC 专线"
+    },
+    {
+     "group": "周期套餐",
+     "name": "省心链接",
+     "trafficGB": 350,
+     "trafficUnit": "month",
+     "prices": {
+      "month": 45,
+      "quarter": 121,
+      "halfyear": 229,
+      "year": 432
+     },
+     "note": "黄金 IPLC 专线"
+    },
+    {
+     "group": "周期套餐",
+     "name": "随心链接",
+     "trafficGB": 600,
+     "trafficUnit": "month",
+     "prices": {
+      "month": 77,
+      "quarter": 207,
+      "halfyear": 392,
+      "year": 739
+     },
+     "note": "钻石 IPLC 专线"
+    },
+    {
+     "group": "周期套餐",
+     "name": "忘忧链接",
+     "trafficGB": 1000,
+     "trafficUnit": "month",
+     "prices": {
+      "month": 117,
+      "quarter": 315,
+      "halfyear": 596,
+      "year": 1123
+     },
+     "note": "钻石 IPLC 专线"
+    },
+    {
+     "group": "周期套餐",
+     "name": "顶级专线·钻石无忧链接",
+     "trafficGB": 150,
+     "trafficUnit": "30days",
+     "prices": {
+      "month": 79,
+      "quarter": 230,
+      "halfyear": 450,
+      "year": 800
+     },
+     "note": "IEPL 专线，原生 IP；每 30 天刷新流量"
+    },
+    {
+     "group": "年付小包",
+     "name": "MINI·年付链接",
+     "trafficGB": 50,
+     "trafficUnit": "month",
+     "prices": {
+      "year": 79
+     },
+     "note": "黄金 IPLC 专线；每月自动刷新流量"
+    },
+    {
+     "group": "不限时流量包",
+     "name": "100G 永久不限时·无忧链接",
+     "trafficGB": 100,
+     "trafficUnit": "total",
+     "prices": {
+      "once": 98
+     },
+     "note": "钻石 IPLC 专线；流量不过期，用完为止"
+    },
+    {
+     "group": "不限时流量包",
+     "name": "300G 永久不限时·无忧链接",
+     "trafficGB": 300,
+     "trafficUnit": "total",
+     "prices": {
+      "once": 268
+     },
+     "note": "钻石 IPLC 专线；流量不过期，用完为止"
+    },
+    {
+     "group": "不限时流量包",
+     "name": "1TB 永久不限时·无忧链接",
+     "trafficGB": 1000,
+     "trafficUnit": "total",
+     "prices": {
+      "once": 680
+     },
+     "note": "钻石 IPLC 专线；流量不过期，用完为止"
+    },
+    {
+     "group": "独享 / 定制线路",
+     "name": "无忧专业级定制套餐",
+     "trafficGB": 500,
+     "trafficUnit": "month",
+     "prices": {
+      "month": 680
+     },
+     "note": "专属定制节点、独享原生 IP、独立带宽，线路与地区需联系客服确认；适合跨境电商、TikTok 直播、社媒推广、远程办公"
+    }
+   ]
+  },
+  {
+   "slug": "wuyou",
+   "field": "discountRules",
+   "before": "没有半年付",
+   "after": null
+  },
+  {
+   "slug": "wuyou",
+   "field": "trafficRules",
+   "before": [
+    "周期套餐流量每月重置，未用完的流量不结转到下月",
+    "所有套餐不限速"
+   ],
+   "after": [
+    "周期套餐流量每月重置，未用完的流量不结转到下月",
+    "顶级专线·钻石无忧链接每 30 天刷新流量",
+    "所有套餐不限速"
+   ]
+  },
+  {
+   "slug": "wuyou",
+   "field": "streaming",
+   "before": "Netflix、Disney+、YouTube、TikTok；跨境 / 社交：支持 TikTok 跨区直连与直播",
+   "after": "Netflix、Hulu、HBO、Disney+、HUGO、YouTube、TikTok；跨境 / 社交：支持 TikTok 跨区直连与直播"
+  },
+  {
+   "slug": "wuyou",
+   "field": "coupon",
+   "before": {
+    "code": "wuyou666",
+    "discount": "8 折",
+    "appliesTo": null,
+    "excludes": "MINI 链接",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "wuyou666",
+    "discount": "8 折",
+    "appliesTo": "舒心链接（160 GB/月，月付 ¥25）",
+    "excludes": "MINI·年付链接",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "wuyou",
+   "field": "statedLimitations",
+   "before": [
+    "没有半年付",
+    "无免费试用",
+    "优惠码不适用：MINI 链接",
+    "香港 HKG - 01 节点的 YouTube 结果为“送中(CN)”，即被识别为中国大陆地区",
+    "异常节点：新加坡 SIN - 02 节点平均速度只有 17.59 KB/s",
+    "测速读数反映节点带宽上限，不代表日常使用速度"
+   ],
+   "after": [
+    "无免费试用",
+    "优惠码不适用：MINI·年付链接",
+    "无忧专业级定制套餐的线路与地区需联系客服确认",
+    "香港 HKG - 01 节点的 YouTube 结果为“送中(CN)”，即被识别为中国大陆地区",
+    "异常节点：新加坡 SIN - 02 节点平均速度只有 17.59 KB/s",
+    "测速读数反映节点带宽上限，不代表日常使用速度"
+   ]
+  },
+  {
+   "slug": "wuyou",
+   "field": "missingFields",
+   "before": [
+    "英文名"
+   ],
+   "after": []
+  },
+  {
+   "slug": "firefly",
+   "field": "nameEn",
+   "before": null,
+   "after": "Firefly"
+  },
+  {
+   "slug": "firefly",
+   "field": "multiplier",
+   "before": null,
+   "after": "1.0x"
+  },
+  {
+   "slug": "firefly",
+   "field": "missingFields",
+   "before": [
+    "英文名",
+    "倍率"
+   ],
+   "after": []
+  },
+  {
+   "slug": "quanqiuyun",
+   "field": "nameEn",
+   "before": null,
+   "after": "QuanQiu Cloud（别名 GlobalCloud）"
+  },
+  {
+   "slug": "quanqiuyun",
+   "field": "coupon",
+   "before": {
+    "code": "qq88",
+    "discount": "8 折",
+    "appliesTo": null,
+    "excludes": "独享私人专线节点",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "qq88",
+    "discount": "8 折",
+    "appliesTo": "BGP 智能优化·入门方案（120 GB/月，月付 ¥20）",
+    "excludes": "独享私人专线节点",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "quanqiuyun",
+   "field": "missingFields",
+   "before": [
+    "英文名"
+   ],
+   "after": []
+  },
+  {
+   "slug": "lingmao",
+   "field": "nameEn",
+   "before": null,
+   "after": "CivetNet"
+  },
+  {
+   "slug": "lingmao",
+   "field": "missingFields",
+   "before": [
+    "英文名"
+   ],
+   "after": []
+  },
+  {
+   "slug": "kuajieyun",
+   "field": "nameEn",
+   "before": null,
+   "after": "KuaJie"
+  },
+  {
+   "slug": "kuajieyun",
+   "field": "missingFields",
+   "before": [
+    "英文名"
+   ],
+   "after": []
+  },
+  {
+   "slug": "sogoyun",
+   "field": "coupon",
+   "before": {
+    "code": "SOGO10000",
+    "discount": "8 折",
+    "appliesTo": null,
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "SOGO10000",
+    "discount": "8 折",
+    "appliesTo": "基础版（150 GB/月，月付 ¥25）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "xingdaomeng",
+   "field": "coupon",
+   "before": {
+    "code": "nmw888",
+    "discount": "9 折",
+    "appliesTo": null,
+    "excludes": "贴心小包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "nmw888",
+    "discount": "9 折",
+    "appliesTo": "超量150G（150 GB/月，月付 ¥25）",
+    "excludes": "贴心小包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "xingdaomeng",
+   "field": "trial",
+   "before": null,
+   "after": "需联系客服询问能否试用"
+  },
+  {
+   "slug": "xingdaomeng",
+   "field": "missingFields",
+   "before": [
+    "试用"
+   ],
+   "after": []
+  },
+  {
+   "slug": "guangsuyun",
+   "field": "coupon",
+   "before": {
+    "code": "AMM",
+    "discount": "8 折",
+    "appliesTo": null,
+    "excludes": "年付；轻量B版、147 永久套餐官网标注不支持优惠打折",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "AMM",
+    "discount": "8 折",
+    "appliesTo": "极速A版（168 GB/月，月付 ¥25）",
+    "excludes": "年付；轻量B版、147 永久套餐官网标注不支持优惠打折",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "u1s1",
+   "field": "coupon",
+   "before": {
+    "code": "U1S1",
+    "discount": "8 折",
+    "appliesTo": null,
+    "excludes": "就是好用包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "U1S1",
+    "discount": "8 折",
+    "appliesTo": "普通人真够了包（120 GB/月，月付 ¥20）",
+    "excludes": "就是好用包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "u1s1",
+   "field": "trial",
+   "before": null,
+   "after": "建议先联系客服，再购买小额套餐试用"
+  },
+  {
+   "slug": "u1s1",
+   "field": "missingFields",
+   "before": [
+    "试用"
+   ],
+   "after": []
+  },
+  {
+   "slug": "jilianyun",
+   "field": "nameEn",
+   "before": null,
+   "after": "JiLian Cloud"
+  },
+  {
+   "slug": "jilianyun",
+   "field": "founded",
+   "before": null,
+   "after": "2024 年"
+  },
+  {
+   "slug": "jilianyun",
+   "field": "protocols",
+   "before": [],
+   "after": [
+    "Shadowsocks（SS / AEAD）"
+   ]
+  },
+  {
+   "slug": "jilianyun",
+   "field": "coupon",
+   "before": {
+    "code": "JLY888",
+    "discount": "8 折",
+    "appliesTo": null,
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "JLY888",
+    "discount": "8 折",
+    "appliesTo": "基础套餐（100 GB/月，月付 ¥18）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "jilianyun",
+   "field": "support",
+   "before": null,
+   "after": "官网在线客服"
+  },
+  {
+   "slug": "jilianyun",
+   "field": "payment",
+   "before": null,
+   "after": "支付宝、微信支付、USDT"
+  },
+  {
+   "slug": "jilianyun",
+   "field": "missingFields",
+   "before": [
+    "英文名",
+    "成立时间",
+    "协议",
+    "客服渠道",
+    "付款方式"
+   ],
+   "after": []
+  },
+  {
+   "slug": "guangnianti",
+   "field": "nameEn",
+   "before": null,
+   "after": "GuangNianTi"
+  },
+  {
+   "slug": "guangnianti",
+   "field": "founded",
+   "before": null,
+   "after": "2025 年"
+  },
+  {
+   "slug": "guangnianti",
+   "field": "protocols",
+   "before": [],
+   "after": [
+    "Shadowsocks"
+   ]
+  },
+  {
+   "slug": "guangnianti",
+   "field": "coupon",
+   "before": {
+    "code": "GN888",
+    "discount": null,
+    "appliesTo": "叠加：可与年付优惠叠加",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "GN888",
+    "discount": "8 折",
+    "appliesTo": "入门版（110 GB/月，月付 ¥18）；可与年付优惠叠加",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "guangnianti",
+   "field": "support",
+   "before": null,
+   "after": "官网在线客服"
+  },
+  {
+   "slug": "guangnianti",
+   "field": "trial",
+   "before": null,
+   "after": "需联系客服询问"
+  },
+  {
+   "slug": "guangnianti",
+   "field": "payment",
+   "before": null,
+   "after": "支付宝、微信支付、USDT"
+  },
+  {
+   "slug": "guangnianti",
+   "field": "missingFields",
+   "before": [
+    "英文名",
+    "成立时间",
+    "协议",
+    "折扣",
+    "客服渠道",
+    "付款方式",
+    "试用"
+   ],
+   "after": []
+  },
+  {
+   "slug": "yuzhouyun",
+   "field": "founded",
+   "before": null,
+   "after": "2023 年"
+  },
+  {
+   "slug": "yuzhouyun",
+   "field": "refund",
+   "before": null,
+   "after": "需联系官方客服确认退款条件及申请规则"
+  },
+  {
+   "slug": "yuzhouyun",
+   "field": "trial",
+   "before": null,
+   "after": "暂不提供免费试用"
+  },
+  {
+   "slug": "yuzhouyun",
+   "field": "payment",
+   "before": null,
+   "after": "支付宝、微信支付、USDT"
+  },
+  {
+   "slug": "yuzhouyun",
+   "field": "missingFields",
+   "before": [
+    "成立时间",
+    "退款",
+    "付款方式",
+    "试用"
+   ],
+   "after": []
+  },
+  {
+   "slug": "ermaoyun",
+   "field": "founded",
+   "before": null,
+   "after": "2026 年 4 月左右"
+  },
+  {
+   "slug": "ermaoyun",
+   "field": "protocols",
+   "before": [],
+   "after": [
+    "Trojan",
+    "VLESS"
+   ]
+  },
+  {
+   "slug": "ermaoyun",
+   "field": "coupon",
+   "before": {
+    "code": "ermao888",
+    "discount": "85 折",
+    "appliesTo": null,
+    "excludes": "二猫年付小包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "ermao888",
+    "discount": "85 折",
+    "appliesTo": "白猫套餐（130 GB/月，月付 ¥20）",
+    "excludes": "二猫年付小包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "ermaoyun",
+   "field": "support",
+   "before": null,
+   "after": "官网在线客服、Telegram：@ermaoyunkf1"
+  },
+  {
+   "slug": "ermaoyun",
+   "field": "refund",
+   "before": null,
+   "after": "需联系官方客服协商，具体退款条件以官方政策为准"
+  },
+  {
+   "slug": "ermaoyun",
+   "field": "trial",
+   "before": null,
+   "after": "暂未确认提供免费试用"
+  },
+  {
+   "slug": "ermaoyun",
+   "field": "payment",
+   "before": null,
+   "after": "支付宝、微信支付、USDT"
+  },
+  {
+   "slug": "ermaoyun",
+   "field": "missingFields",
+   "before": [
+    "成立时间",
+    "协议",
+    "客服渠道",
+    "退款",
+    "付款方式",
+    "试用"
+   ],
+   "after": []
+  },
+  {
+   "slug": "yifanyun",
+   "field": "founded",
+   "before": null,
+   "after": "2026 年 4 月"
+  },
+  {
+   "slug": "yifanyun",
+   "field": "protocols",
+   "before": [],
+   "after": [
+    "Hysteria 2",
+    "VLESS-Reality",
+    "Shadowsocks（SS）"
+   ]
+  },
+  {
+   "slug": "yifanyun",
+   "field": "multiplier",
+   "before": null,
+   "after": "以各节点实际标注及官方说明为准"
+  },
+  {
+   "slug": "yifanyun",
+   "field": "platforms",
+   "before": null,
+   "after": "Windows、macOS、iOS、Android、Linux、路由器"
+  },
+  {
+   "slug": "yifanyun",
+   "field": "support",
+   "before": null,
+   "after": "Telegram 客服（t.me/yifancloud）、在线客服；Telegram 频道 t.me/yifan_cloud"
+  },
+  {
+   "slug": "yifanyun",
+   "field": "refund",
+   "before": null,
+   "after": "根据具体套餐及购买条款执行，特殊情况可联系官方客服协商处理"
+  },
+  {
+   "slug": "yifanyun",
+   "field": "payment",
+   "before": null,
+   "after": "支付宝、微信支付、USDT（以实际结算页面为准）"
+  },
+  {
+   "slug": "yifanyun",
+   "field": "missingFields",
+   "before": [
+    "成立时间",
+    "协议",
+    "倍率",
+    "支持系统",
+    "客服渠道",
+    "退款",
+    "付款方式"
+   ],
+   "after": []
+  },
+  {
+   "slug": "bianyuan",
+   "field": "founded",
+   "before": null,
+   "after": "2026 年 4 月"
+  },
+  {
+   "slug": "bianyuan",
+   "field": "lead",
+   "before": "边缘节点（EdgeNova）是多地区的 IPLC 专线机场，另有 ¥15 的体验月付小包，全节点 1x 倍率、不限设备，节点共 50+ 个。本页整理边缘节点的套餐价格、客户端用法与优惠码 VA888。",
+   "after": "边缘节点（EdgeNova）是多地区的 IPLC 专线机场，另有 ¥15 的体验月付小包，全节点 1x 倍率、不限设备，节点共 50+ 个。本页整理边缘节点的套餐价格、客户端用法与优惠码 XK808。"
+  },
+  {
+   "slug": "bianyuan",
+   "field": "protocols",
+   "before": [],
+   "after": [
+    "VLESS"
+   ]
+  },
+  {
+   "slug": "bianyuan",
+   "field": "coupon",
+   "before": {
+    "code": "VA888",
+    "discount": null,
+    "appliesTo": null,
+    "excludes": "限时体验月付小包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "XK808",
+    "discount": "8 折",
+    "appliesTo": "极界系列常规周期套餐（年付是否适用以结算页为准）",
+    "excludes": "限时体验月付小包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "bianyuan",
+   "field": "support",
+   "before": null,
+   "after": "官网在线客服、用户中心工单系统"
+  },
+  {
+   "slug": "bianyuan",
+   "field": "payment",
+   "before": null,
+   "after": "支付宝、USDT（TRC20）；微信支付是否可用请咨询客服"
+  },
+  {
+   "slug": "bianyuan",
+   "field": "missingFields",
+   "before": [
+    "成立时间",
+    "协议",
+    "折扣",
+    "客服渠道",
+    "付款方式"
+   ],
+   "after": []
+  },
+  {
+   "slug": "kexinyun",
+   "field": "nameEn",
+   "before": null,
+   "after": "Kosing Cloud（别名 KeXin Cloud）"
+  },
+  {
+   "slug": "kexinyun",
+   "field": "founded",
+   "before": null,
+   "after": "2026 年 3 月"
+  },
+  {
+   "slug": "kexinyun",
+   "field": "protocols",
+   "before": [],
+   "after": [
+    "VLESS"
+   ]
+  },
+  {
+   "slug": "kexinyun",
+   "field": "multiplier",
+   "before": null,
+   "after": "1x 流量倍率"
+  },
+  {
+   "slug": "kexinyun",
+   "field": "platforms",
+   "before": null,
+   "after": "Windows、macOS、iOS、Android、Linux、路由器"
+  },
+  {
+   "slug": "kexinyun",
+   "field": "coupon",
+   "before": {
+    "code": "kxy80",
+    "discount": null,
+    "appliesTo": null,
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "kxy80",
+    "discount": "8 折（立减 20%）",
+    "appliesTo": "常规周期订阅套餐（特殊优惠套餐以结算页为准）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "kexinyun",
+   "field": "support",
+   "before": null,
+   "after": "Telegram：@ZT4562"
+  },
+  {
+   "slug": "kexinyun",
+   "field": "refund",
+   "before": null,
+   "after": "需联系客服申请，具体退款条件以官方答复为准"
+  },
+  {
+   "slug": "kexinyun",
+   "field": "trial",
+   "before": null,
+   "after": "无公开免费试用，¥15/月、60 GB 的月付小包可作为付费体验"
+  },
+  {
+   "slug": "kexinyun",
+   "field": "payment",
+   "before": null,
+   "after": "支付宝、USDT；微信支付是否可用请咨询客服"
+  },
+  {
+   "slug": "kexinyun",
+   "field": "missingFields",
+   "before": [
+    "英文名",
+    "成立时间",
+    "协议",
+    "倍率",
+    "支持系统",
+    "折扣",
+    "客服渠道",
+    "退款",
+    "付款方式",
+    "试用"
+   ],
+   "after": []
+  },
+  {
+   "slug": "sujie",
+   "field": "founded",
+   "before": null,
+   "after": "2024 年"
+  },
+  {
+   "slug": "sujie",
+   "field": "protocols",
+   "before": [],
+   "after": [
+    "Shadowsocks",
+    "VMess",
+    "Trojan"
+   ]
+  },
+  {
+   "slug": "sujie",
+   "field": "coupon",
+   "before": {
+    "code": "sujie888",
+    "discount": "8 折",
+    "appliesTo": null,
+    "excludes": "单月试用",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "sujie888",
+    "discount": "8 折",
+    "appliesTo": "常规周期订阅套餐（具体优惠资格以结算页为准）",
+    "excludes": "单月试用",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "sujie",
+   "field": "support",
+   "before": null,
+   "after": "官网在线客服、用户中心工单系统"
+  },
+  {
+   "slug": "sujie",
+   "field": "refund",
+   "before": null,
+   "after": "可联系客服或提交工单咨询退款，具体条件以官方服务条款为准"
+  },
+  {
+   "slug": "sujie",
+   "field": "payment",
+   "before": null,
+   "after": "支付宝；微信支付、USDT 是否可用请联系客服确认"
+  },
+  {
+   "slug": "sujie",
+   "field": "missingFields",
+   "before": [
+    "成立时间",
+    "协议",
+    "客服渠道",
+    "退款",
+    "付款方式"
+   ],
+   "after": []
+  },
+  {
+   "slug": "kuaili",
+   "field": "founded",
+   "before": null,
+   "after": "2023 年"
+  },
+  {
+   "slug": "kuaili",
+   "field": "protocols",
+   "before": [],
+   "after": [
+    "VLESS"
+   ]
+  },
+  {
+   "slug": "kuaili",
+   "field": "devices",
+   "before": "不限设备（电脑、手机、路由器可同时在线）",
+   "after": "不限设备（电脑、手机可同时在线）"
+  },
+  {
+   "slug": "kuaili",
+   "field": "platforms",
+   "before": null,
+   "after": "Windows、macOS、iOS、Android；路由器是否支持请咨询客服"
+  },
+  {
+   "slug": "kuaili",
+   "field": "coupon",
+   "before": {
+    "code": "kuaili996",
+    "discount": null,
+    "appliesTo": null,
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "kuaili996",
+    "discount": "9 折（立减 10%）",
+    "appliesTo": "常规月付、季付、半年付套餐（年付及特价套餐以结算页为准）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "kuaili",
+   "field": "support",
+   "before": null,
+   "after": "官网在线客服、用户中心工单系统"
+  },
+  {
+   "slug": "kuaili",
+   "field": "refund",
+   "before": null,
+   "after": "可提交工单咨询退款，具体条件以官方服务条款为准"
+  },
+  {
+   "slug": "kuaili",
+   "field": "trial",
+   "before": null,
+   "after": "暂无公开免费试用，可购买 ¥15/月、50 GB 的月狸月付小套餐体验"
+  },
+  {
+   "slug": "kuaili",
+   "field": "payment",
+   "before": null,
+   "after": "支付宝、USDT（TRC20）、微信支付"
+  },
+  {
+   "slug": "kuaili",
+   "field": "missingFields",
+   "before": [
+    "成立时间",
+    "协议",
+    "支持系统",
+    "折扣",
+    "客服渠道",
+    "退款",
+    "付款方式",
+    "试用"
+   ],
+   "after": []
+  },
+  {
+   "slug": "liulianyun",
+   "field": "nameEn",
+   "before": null,
+   "after": "Durian Cloud"
+  },
+  {
+   "slug": "liulianyun",
+   "field": "founded",
+   "before": "2026 年 9 月上线",
+   "after": "2026 年 9 月"
+  },
+  {
+   "slug": "liulianyun",
+   "field": "protocols",
+   "before": [],
+   "after": [
+    "VLESS"
+   ]
+  },
+  {
+   "slug": "liulianyun",
+   "field": "multiplier",
+   "before": null,
+   "after": "1x 流量倍率"
+  },
+  {
+   "slug": "liulianyun",
+   "field": "coupon",
+   "before": {
+    "code": "ll88",
+    "discount": null,
+    "appliesTo": null,
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "ll88",
+    "discount": "7 折（立减 30%）",
+    "appliesTo": "小榴莲、好榴莲、猫山王、大黑刺（月付、季付、半年付、年付均可使用）（资料库原文；与本页套餐表的名称或价格对不上，以结算页为准，待核实）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "liulianyun",
+   "field": "payment",
+   "before": null,
+   "after": "支付宝、USDT（TRC20）"
+  },
+  {
+   "slug": "liulianyun",
+   "field": "missingFields",
+   "before": [
+    "英文名",
+    "协议",
+    "倍率",
+    "折扣",
+    "付款方式"
+   ],
+   "after": []
+  },
+  {
+   "slug": "shandianyun",
+   "field": "nameEn",
+   "before": null,
+   "after": "ShanDian"
+  },
+  {
+   "slug": "shandianyun",
+   "field": "founded",
+   "before": null,
+   "after": "2026 年 9 月上线"
+  },
+  {
+   "slug": "shandianyun",
+   "field": "protocols",
+   "before": [],
+   "after": [
+    "VLESS"
+   ]
+  },
+  {
+   "slug": "shandianyun",
+   "field": "coupon",
+   "before": {
+    "code": "sd88",
+    "discount": null,
+    "appliesTo": null,
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "sd88",
+    "discount": "8 折",
+    "appliesTo": "性价版、进阶版、疾速版、雷霆版（月付、季付、半年付、年付均可使用）（资料库原文；与本页套餐表的名称或价格对不上，以结算页为准，待核实）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "shandianyun",
+   "field": "trial",
+   "before": null,
+   "after": "暂无免费试用；资料库写“可购买 ¥15/月、50 GB 的限时版体验”（资料库原文；与本页套餐表的名称或价格对不上，以结算页为准，待核实）"
+  },
+  {
+   "slug": "shandianyun",
+   "field": "payment",
+   "before": null,
+   "after": "支付宝、USDT；微信支付是否可用请咨询客服"
+  },
+  {
+   "slug": "shandianyun",
+   "field": "missingFields",
+   "before": [
+    "英文名",
+    "成立时间",
+    "协议",
+    "折扣",
+    "付款方式",
+    "试用"
+   ],
+   "after": []
+  },
+  {
+   "slug": "huanqiuyun",
+   "field": "nameEn",
+   "before": null,
+   "after": "Huanqiuti"
+  },
+  {
+   "slug": "huanqiuyun",
+   "field": "founded",
+   "before": null,
+   "after": "2026 年 9 月 19 日"
+  },
+  {
+   "slug": "huanqiuyun",
+   "field": "protocols",
+   "before": [],
+   "after": [
+    "VLESS"
+   ]
+  },
+  {
+   "slug": "huanqiuyun",
+   "field": "multiplier",
+   "before": null,
+   "after": "1x 流量倍率"
+  },
+  {
+   "slug": "huanqiuyun",
+   "field": "coupon",
+   "before": {
+    "code": "HQ66",
+    "discount": null,
+    "appliesTo": null,
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "HQ66",
+    "discount": "8 折",
+    "appliesTo": "环球轻享、畅享、畅游、进阶、尊享、极客（资料库原文；与本页套餐表的名称或价格对不上，以结算页为准，待核实）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "huanqiuyun",
+   "field": "trial",
+   "before": null,
+   "after": "暂无公开免费试用；资料库写“可购买 ¥15/月、60 GB 的环球微享套餐体验”（资料库原文；与本页套餐表的名称或价格对不上，以结算页为准，待核实）"
+  },
+  {
+   "slug": "huanqiuyun",
+   "field": "payment",
+   "before": null,
+   "after": "支付宝、USDT（TRC20）；微信支付是否可用请咨询客服"
+  },
+  {
+   "slug": "huanqiuyun",
+   "field": "missingFields",
+   "before": [
+    "英文名",
+    "成立时间",
+    "协议",
+    "倍率",
+    "折扣",
+    "付款方式",
+    "试用"
+   ],
+   "after": []
+  },
+  {
+   "slug": "shenxingyun",
+   "field": "nameEn",
+   "before": null,
+   "after": "ShenXing（ShenXingYun）"
+  },
+  {
+   "slug": "shenxingyun",
+   "field": "founded",
+   "before": null,
+   "after": "2026 年 9 月"
+  },
+  {
+   "slug": "shenxingyun",
+   "field": "coupon",
+   "before": {
+    "code": "sx0077",
+    "discount": "7 折",
+    "appliesTo": "使用限制：新客专享（请勿与客户端识别码 xs0077 混淆）",
+    "excludes": "神行·年付特惠版",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "sx0077",
+    "discount": "7 折",
+    "appliesTo": "神行·性价比包、基础包、进阶包、尊享包（使用限制：新客专享；请勿与客户端识别码 xs0077 混淆）",
+    "excludes": "神行·年付特惠版、不限时流量包",
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "shenxingyun",
+   "field": "trial",
+   "before": null,
+   "after": "不提供免费试用，可购买 ¥19.88/月、100 GB 的性价比包付费体验"
+  },
+  {
+   "slug": "shenxingyun",
+   "field": "statedLimitations",
+   "before": [
+    "退款条款未公开",
+    "优惠码新客专享，不适用神行·年付特惠版",
+    "防骗提醒：官网域名可能不定期更换，请从推广链接进入，不要自行搜索",
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接"
+   ],
+   "after": [
+    "退款条款未公开",
+    "优惠码新客专享，不适用神行·年付特惠版与不限时流量包",
+    "防骗提醒：官网域名可能不定期更换，请从推广链接进入，不要自行搜索",
+    "订阅链接不在用户中心直接显示，需联系客服获取对应的订阅链接"
+   ]
+  },
+  {
+   "slug": "shenxingyun",
+   "field": "missingFields",
+   "before": [
+    "英文名",
+    "成立时间",
+    "试用"
+   ],
+   "after": []
+  },
+  {
+   "slug": "yunjieyun",
+   "field": "nameEn",
+   "before": null,
+   "after": "YunJieXian（别名 CloudBoundary）"
+  },
+  {
+   "slug": "yunjieyun",
+   "field": "founded",
+   "before": null,
+   "after": "2026 年 9 月"
+  },
+  {
+   "slug": "yunjieyun",
+   "field": "protocols",
+   "before": [],
+   "after": [
+    "VLESS"
+   ]
+  },
+  {
+   "slug": "yunjieyun",
+   "field": "multiplier",
+   "before": null,
+   "after": "1x 流量倍率"
+  },
+  {
+   "slug": "yunjieyun",
+   "field": "coupon",
+   "before": {
+    "code": "yjx888",
+    "discount": null,
+    "appliesTo": null,
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   },
+   "after": {
+    "code": "yjx888",
+    "discount": "8 折（立减 20%）",
+    "appliesTo": "性价包、基础包、进阶包（资料库原文；与本页套餐表的名称或价格对不上，以结算页为准，待核实）",
+    "excludes": null,
+    "howTo": "在结算页优惠码栏填写，实付金额以结算页显示为准"
+   }
+  },
+  {
+   "slug": "yunjieyun",
+   "field": "trial",
+   "before": null,
+   "after": "暂无免费试用；资料库写“可购买 ¥19.88 的月付套餐体验”（资料库原文；与本页套餐表的名称或价格对不上，以结算页为准，待核实）"
+  },
+  {
+   "slug": "yunjieyun",
+   "field": "payment",
+   "before": null,
+   "after": "支付宝、微信支付；USDT 是否可用请咨询客服"
+  },
+  {
+   "slug": "yunjieyun",
+   "field": "missingFields",
+   "before": [
+    "英文名",
+    "成立时间",
+    "协议",
+    "倍率",
+    "折扣",
+    "付款方式",
+    "试用"
+   ],
+   "after": []
+  }
+ ]
+}

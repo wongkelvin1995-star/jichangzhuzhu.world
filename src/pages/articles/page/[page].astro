@@ -1,0 +1,22 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ArticleArchive from '../../../components/ArticleArchive.astro';
+import { archiveData, PAGE_SIZE } from '../../../lib/archive';
+import { websiteNode, orgNode, breadcrumbNode, webPageNode, itemListNode } from '../../../lib/schema';
+
+export async function getStaticPaths() {
+  const { pages } = await archiveData();
+  return Array.from({ length: Math.max(0, pages - 1) }, (_, i) => ({ params: { page: String(i + 2) } }));
+}
+const n = Number(Astro.params.page);
+const { all, pages, categories } = await archiveData();
+const items = all.slice((n - 1) * PAGE_SIZE, n * PAGE_SIZE);
+const path = `/articles/page/${n}/`;
+const crumbs = [{ name: '首页', href: '/' }, { name: '全部原创文章', href: '/articles/' }, { name: `第 ${n} 页`, href: path }];
+const title = `全部原创文章 第 ${n} 页`;
+const description = `机场猪猪原创文章归档第 ${n} 页，收录 ${items.map((c) => c.title).slice(0, 3).join('、')}等 ${items.length} 篇较早发布的原创文章，按发布时间倒序排列。`;
+const jsonld = [websiteNode(), orgNode(), webPageNode(path, title, description, 'CollectionPage'), breadcrumbNode(path, crumbs), itemListNode(path, `机场猪猪原创文章（第 ${n} 页）`, items.map((c) => ({ name: c.title, url: c.url })))];
+---
+<Base title={title} description={description} path={path} jsonld={jsonld} lastmod={items[0]?.updated}>
+  <ArticleArchive page={n} pages={pages} items={items} total={all.length} categories={categories} />
+</Base>

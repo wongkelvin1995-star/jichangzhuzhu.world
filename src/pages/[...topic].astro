@@ -1,0 +1,76 @@
+---
+// 知识专题渲染入口：URL 由 src/content/topics/*.md 的 frontmatter.url 决定。
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import ContentPage from '../components/ContentPage.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import SpeedtestBlock from '../components/blocks/SpeedtestBlock.astro';
+import ProviderLinesBlock from '../components/blocks/ProviderLinesBlock.astro';
+import ProviderClientsBlock from '../components/blocks/ProviderClientsBlock.astro';
+import ProviderSubscriptionBlock from '../components/blocks/ProviderSubscriptionBlock.astro';
+import RiskRecordsBlock from '../components/blocks/RiskRecordsBlock.astro';
+import { allArticles, allTopics, titleIndex, topicCard, readingMinutes, topicByUrl, ogFor } from '../lib/content';
+import { websiteNode, orgNode, personNode, breadcrumbNode, webPageNode, articleNode, faqNode, itemListNode } from '../lib/schema';
+
+export async function getStaticPaths() {
+  const topics = await getCollection('topics');
+  return topics.map((t) => ({ params: { topic: t.data.url.replace(/^\/|\/$/g, '') }, props: { entry: t } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content, headings } = await render(entry);
+const index = await titleIndex();
+const tmap = await topicByUrl();
+const card = topicCard(entry);
+
+const crumbs: { name: string; href?: string }[] = [{ name: '首页', href: '/' }];
+let p = d.parent;
+const chain: { name: string; href: string }[] = [];
+while (p) {
+  const parent = tmap.get(p);
+  if (!parent) break;
+  chain.unshift({ name: parent.data.title.split(/[：:｜|]/)[0], href: parent.data.url });
+  p = parent.data.parent;
+}
+crumbs.push(...chain, { name: d.title.split(/[：:｜|]/)[0], href: d.url });
+
+const children = d.kind === 'hub' ? (await allTopics()).filter((t) => tmap.get(t.url)?.data.parent === d.url) : [];
+const articles = await allArticles();
+const tagged = d.kind === 'hub' ? articles.filter((a) => a.tags.some((t) => d.tags.includes(t as never))).slice(0, 6) : [];
+
+const path = d.url;
+const jsonld = [
+  websiteNode(),
+  orgNode(),
+  personNode(),
+  webPageNode(path, d.title, d.description, d.kind === 'hub' ? 'CollectionPage' : 'WebPage', { dateModified: d.updated.toISOString().slice(0, 10) }),
+  breadcrumbNode(path, crumbs),
+  articleNode({ path, type: 'Article', headline: d.h1, description: d.description, image: ogFor(card.id), published: d.published, modified: d.updated, section: d.section, keywords: [d.keyword, ...d.secondary] }),
+  ...(d.faq.length ? [faqNode(path, d.faq)] : []),
+  ...(children.length ? [itemListNode(path, `${d.title}下的专题`, children.map((c) => ({ name: c.title, url: c.url })))] : []),
+];
+---
+<Base title={d.title} description={d.description} path={path} ogType="article" ogImage={ogFor(card.id) ?? undefined} ogImageAlt={`${d.title} 封面`} jsonld={jsonld} lastmod={d.updated} published={d.published} author noindex={!d.indexable}>
+  <ContentPage crumbs={crumbs} h1={d.h1} lede={d.description} published={d.published} updated={d.updated} minutes={readingMinutes(entry.body)} cover={card.cover} coverTheme={card.coverTheme} coverAlt={`${d.title} 专题封面：机场猪猪原创插画`} headings={headings} faq={d.faq} sources={d.sources} related={d.related} index={index} label={d.kind === 'hub' ? `${d.section} · 专题首页` : `${d.section} · 知识专题`}>
+    <Content />
+    <Fragment slot="after">
+      {d.dataBlock === 'speedtests' && <div style="margin-top:32px"><SpeedtestBlock /></div>}
+      {d.dataBlock === 'provider-lines' && <div style="margin-top:32px"><ProviderLinesBlock /></div>}
+      {d.dataBlock === 'provider-clients' && <div style="margin-top:32px"><ProviderClientsBlock /></div>}
+      {d.dataBlock === 'provider-subscription' && <div style="margin-top:32px"><ProviderSubscriptionBlock /></div>}
+      {d.dataBlock === 'risk-records' && <div style="margin-top:32px"><RiskRecordsBlock /></div>}
+      {children.length > 0 && (
+        <section style="margin-top:36px" aria-labelledby="children-h">
+          <h2 id="children-h">本专题下的全部内容</h2>
+          <div class="grid grid--2">{children.map((c) => <ArticleCard card={c} />)}</div>
+        </section>
+      )}
+      {tagged.length > 0 && (
+        <section style="margin-top:36px" aria-labelledby="tagged-h">
+          <h2 id="tagged-h">相关原创文章</h2>
+          <div class="grid grid--2">{tagged.map((c) => <ArticleCard card={c} showCover={false} />)}</div>
+        </section>
+      )}
+    </Fragment>
+  </ContentPage>
+</Base>

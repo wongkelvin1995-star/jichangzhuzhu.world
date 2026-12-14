@@ -1,0 +1,131 @@
+{
+ "generatedAt": "2026-12-14T04:08:08.145Z",
+ "summary": [
+  {
+   "audit": "audit-seo",
+   "exit": 0,
+   "errors": 0,
+   "warnings": 0,
+   "crashed": false,
+   "stats": {
+    "首页介绍正文": "6 段，477 个汉字",
+    "首页“机场推荐”出现次数 / 字符占比": "9 / 0.81%",
+    "X-Robots-Tag 规则": [
+     "/search-index.json → noindex",
+     "/95128223941b44101d9729c80167403b.txt → noindex"
+    ],
+    "带 noreferrer 的链接": 0,
+    "禁用表述（非引用、非否定）": 0,
+    "页面总数": 93,
+    "可索引页面": 92,
+    "sitemap 收录": 92,
+    "推广链接数量": 47
+   }
+  },
+  {
+   "audit": "audit-keywords",
+   "exit": 0,
+   "errors": 0,
+   "warnings": 0,
+   "crashed": false,
+   "stats": {
+    "关键词": 400,
+    "分组": 10,
+    "状态分布": {
+     "已上线·主承接": 62,
+     "已上线·页面含该词": 126,
+     "已上线·页面含核心词": 44,
+     "已上线·相关主题（页面未出现该词）": 168
+    },
+    "主承接词出现在 title/H1": "61/62",
+    "说明": "本站没有搜索量数据；priority 与 competition_risk 是编辑判断，不是工具数据"
+   }
+  },
+  {
+   "audit": "audit-anchors",
+   "exit": 0,
+   "errors": 0,
+   "warnings": 0,
+   "crashed": false,
+   "stats": {
+    "规定锚文本": 26,
+    "Markdown 站内链接": 304,
+    "模板中使用规定锚文本的链接": 463,
+    "各规定 URL 的入链（Markdown）": {
+     "/": 0,
+     "/recommend/": 9,
+     "/recommend/#ranking": 0,
+     "/providers/": 3,
+     "/assessment/": 1,
+     "/knowledge/": 1,
+     "/knowledge/internet/": 2,
+     "/knowledge/overseas/": 1,
+     "/knowledge/magic/": 3,
+     "/network/stable-nodes/": 8,
+     "/clients/clash/": 13,
+     "/clients/v2rayn/": 7,
+     "/clients/shadowrocket/": 4,
+     "/clients/": 4,
+     "/subscription/": 10,
+     "/pricing/": 4,
+     "/topics/value/": 2,
+     "/network/dedicated-lines/": 10,
+     "/network/ip/": 6,
+     "/ai/": 7,
+     "/ai/chatgpt/": 5,
+     "/ai/claude/": 4,
+     "/security/provider-risk/": 8,
+     "/security/free-nodes/": 6,
+     "/security/fake-websites/": 12,
+     "/articles/": 0
+    }
+   }
+  },
+  {
+   "audit": "audit-articles",
+   "exit": 0,
+   "errors": 0,
+   "warnings": 0,
+   "crashed": false,
+   "stats": {
+    "专题页": 24,
+    "原创文章": 18,
+    "40 篇规划已上线": "40/40",
+    "FAQ 合计": 65,
+    "FAQ 分组": {
+     "AI工具知识": 8,
+     "客户端及订阅知识": 10,
+     "网络基础知识": 10,
+     "安全风险与防欺骗": 12,
+     "套餐价格与流量": 12,
+     "国内机场推荐与选购": 13
+    },
+    "最高正文重复度": "0.059（/ai/chatgpt/ ↔ /ai/claude/）"
+   }
+  },
+  {
+   "audit": "audit-providers",
+   "exit": 0,
+   "errors": 0,
+   "warnings": 0,
+   "crashed": false,
+   "stats": {
+    "品牌数（资料 / 档案页）": "34 / 34",
+    "价格交叉核对差异": 0,
+    "有风险记录的品牌": "极连云",
+    "字段齐全 / 部分缺失": "34 / 0"
+   }
+  },
+  {
+   "audit": "audit-links",
+   "exit": 0,
+   "errors": 0,
+   "warnings": 0,
+   "crashed": false,
+   "stats": {
+    "站内链接": 6444,
+    "外部链接（去重）": 211
+   }
+  }
+ ]
+}

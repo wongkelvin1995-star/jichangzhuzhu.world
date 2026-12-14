@@ -1,0 +1,103 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import Mascot from '../../components/Mascot.astro';
+import FaqList from '../../components/FaqList.astro';
+import AuthorCard from '../../components/AuthorCard.astro';
+import { BRANDS, DATA_DATE, DIMENSIONS, dim } from '../../lib/providers';
+import { fmtDate } from '../../lib/site';
+import pageFaq from '../../data/page-faq.json';
+import { websiteNode, orgNode, personNode, breadcrumbNode, webPageNode, faqNode } from '../../lib/schema';
+
+const path = '/assessment/';
+const title = '机场综合评分：100 分制评价规则与分项结果';
+const h1 = '机场综合评分｜Piggy Annual Review Benchmark 100 分制规则与 34 家分项结果';
+const description = '机场综合评分页公开机场猪猪100分制的七个评价维度、每项计算公式与资料要求，并列出34家品牌已评估维度的分项结果；资料不足的维度显示待评价，不估分、不凑总分。';
+const updated = '2026-12-12';
+const all = [...BRANDS].sort((a, b) => a.order - b.order);
+const crumbs = [{ name: '首页', href: '/' }, { name: '机场综合评分', href: path }];
+const faq = pageFaq.assessment;
+const jsonld = [
+  websiteNode(),
+  orgNode(),
+  personNode(),
+  webPageNode(path, `${title} - 机场猪猪`, description, 'WebPage', { dateModified: updated, author: { '@id': 'https://jichangzhuzhu.world/author/kelvin/#person' } }),
+  breadcrumbNode(path, crumbs),
+  faqNode(path, faq),
+];
+---
+<Base title={title} description={description} path={path} jsonld={jsonld} lastmod={updated} author>
+  <div class="pagehead">
+    <div class="wrap pagehead__grid">
+      <div>
+        <Crumbs items={crumbs} />
+        <h1>{h1}</h1>
+        <p class="lede">“Piggy Annual Review Benchmark”是本站自定的评价框架代号，不是任何搜索引擎或第三方机构的标准。这里公开全部规则，任何人都可以拿同一份资料复算。</p>
+        <p class="byline"><span>规则制定与整理：<a href="/author/kelvin/" rel="author">凯文</a></span><span>评估日期：<time datetime={updated}>{fmtDate(updated)}</time></span><span>依据资料时间：{DATA_DATE}</span></p>
+      </div>
+      <Mascot pose="chart" decorative />
+    </div>
+  </div>
+
+  <div class="wrap" style="padding-top:24px;padding-bottom:56px">
+    <section id="principles" class="anchor-target">
+      <h2>评分原则</h2>
+      <ul class="list-check">
+        <li>每个维度只依据能指向具体资料的信息计分；资料不足时显示“待评价”，不估分、不取平均、不参照同类品牌推算。</li>
+        <li>七个维度没有全部完成评估之前，总分一律显示“暂无评分”。</li>
+        <li>单次测速截图不作为稳定性证据；品牌宣称的线路类型不直接换算成网络质量分。</li>
+        <li>所有品牌使用同一套公式；推广关系不影响评分。<a href="/recommend/">国内机场推荐</a>中的编辑推荐顺序属于编辑意见，与评分分开展示。</li>
+        <li>资料更新后按同一规则重算，并在<a href="/changelog/">更新日志</a>记录变化原因。</li>
+      </ul>
+    </section>
+
+    <section id="rules" class="anchor-target" style="padding-top:28px">
+      <h2>七个维度与计算方法</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="评分维度与计算方法">
+        <table class="data">
+          <thead><tr><th>维度</th><th class="num">分值</th><th>需要的资料</th><th>计算方法</th><th>本期</th></tr></thead>
+          <tbody>
+            <tr><td>节点稳定性</td><td class="num">25</td><td>多时段、多天、同一方法的连接成功率、延迟、丢包与掉线记录</td><td style="min-width:260px">取得连续记录后，按连接成功率、超时率、晚高峰与非高峰的差值评分；规则将在有资料时先公开再计算</td><td><span class="pending">待评价</span></td></tr>
+            <tr><td>套餐价格与性价比</td><td class="num">20</td><td>价格、流量、付款周期</td><td style="min-width:260px">A（12 分）年付每 GB 最低值在收录品牌中的相对位置：12 ×（n − 名次）÷（n − 1），并列取平均名次；B（5 分）最低单次支付 ≤¥10 得 5、≤¥25 得 4、≤¥50 得 3、≤¥100 得 2，其余 1；C（3 分）付款周期 ≥5 种 +2、3–4 种 +1，有一次性流量包 +1</td><td><span class="tag tag--mint">已评估</span></td></tr>
+            <tr><td>客户端兼容性</td><td class="num">15</td><td>支持平台、第三方客户端与订阅政策</td><td style="min-width:260px">Windows、macOS、Android、iOS 各 2.5 分；Linux 1 分；路由器/软路由 1 分；声明支持导入 Clash 等第三方客户端 2 分；订阅链接用户中心自助 2 分、需联系客服 1 分</td><td><span class="tag tag--mint">已评估</span>（未做导入验证）</td></tr>
+            <tr><td>线路架构与网络质量</td><td class="num">15</td><td>线路资料 + 可复现的延迟、速度、丢包测试</td><td style="min-width:260px">线路类型只作分类参考，需配合可复现测试才计分</td><td><span class="pending">待评价</span></td></tr>
+            <tr><td>运营透明度</td><td class="num">10</td><td>公开资料完整度</td><td style="min-width:260px">成立时间 2；退款政策写明支持或不支持 2、只写“以客服答复为准”等 1、未公开 0；客服渠道 2；付款方式 1；试用说明 1；优惠码适用范围 1；流量规则 1</td><td><span class="tag tag--mint">已评估</span></td></tr>
+            <tr><td>客服与售后服务</td><td class="num">10</td><td>客服响应与退款处理记录</td><td style="min-width:260px">需要可核验的工单或客服记录，不采用匿名评价</td><td><span class="pending">待评价</span></td></tr>
+            <tr><td>出口IP质量</td><td class="num">5</td><td>出口 IP 类型与归属查询记录</td><td style="min-width:260px">需要注明工具、时间与节点的查询记录</td><td><span class="pending">待评价</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="results" class="anchor-target" style="padding-top:28px">
+      <h2>34 家分项结果</h2>
+      <p>按资料库顺序排列，不按分数排序，以免把部分维度的和误读成排名。点击品牌名可查看每一项的得分明细。</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="34 家品牌分项评分">
+        <table class="data">
+          <thead><tr><th>品牌</th>{DIMENSIONS.map((d) => <th class="num">{d.name}<br /><span class="muted">/{d.max}</span></th>)}<th>总分</th></tr></thead>
+          <tbody>
+            {all.map((b) => (
+              <tr>
+                <td class="nowrap"><a href={`/providers/${b.slug}/`}>{b.displayName}</a></td>
+                {DIMENSIONS.map((d) => { const x = dim(b, d.key); return <td class="num">{x.status === 'scored' ? x.score : <span class="pending">待评价</span>}</td>; })}
+                <td><span class="pending">{b.scores.totalLabel ?? b.scores.total}</span></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="small muted" style="margin-top:10px">“客户端兼容性”为 待评价 的品牌，是资料中没有列出支持平台；这不代表品牌不支持，只是本站没有资料。</p>
+    </section>
+
+    <section id="missing" class="anchor-target" style="padding-top:28px">
+      <h2>补齐待评价维度需要什么</h2>
+      <div class="split">
+        <div class="panel"><h3>稳定性与网络质量</h3><p>同一地点、同一客户端、同一方法，覆盖早中晚与晚高峰、至少连续 7 天的记录，并保留原始截图或日志。品牌方单次截图只能说明“当次结果”。读图方法见<a href="/articles/read-latency-screenshots/">节点延迟截图怎么读</a>。</p></div>
+        <div class="panel"><h3>客服与出口 IP</h3><p>客服评分需要带时间的工单或对话记录；出口 IP 需要注明查询工具、时间与节点的结果。匿名的好评差评无法核实，本站不采用。</p></div>
+      </div>
+    </section>
+
+    <div style="padding-top:28px"><FaqList items={faq} title="关于机场综合评分" /></div>
+    <AuthorCard />
+  </div>
+</Base>

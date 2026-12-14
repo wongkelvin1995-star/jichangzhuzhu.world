@@ -1,0 +1,11 @@
+---
+import Mascot from './Mascot.astro';
+interface Props { src: string | null; alt: string; theme: string; eager?: boolean; width?: number; height?: number }
+const { src, alt, theme, eager = false, width = 1200, height = 630 } = Astro.props;
+const pose = ({ basics: 'book', nodes: 'signal', clients: 'wave', pricing: 'chart', ai: 'spark', security: 'shield' } as Record<string, 'book' | 'signal' | 'wave' | 'chart' | 'spark' | 'shield'>)[theme] ?? 'wave';
+---
+{src ? (
+  <img src={src} alt={alt} width={width} height={height} loading={eager ? 'eager' : 'lazy'} decoding="async" fetchpriority={eager ? 'high' : undefined} />
+) : (
+  <span class={`ccover ccover--${theme}`}><Mascot pose={pose} decorative /></span>
+)}

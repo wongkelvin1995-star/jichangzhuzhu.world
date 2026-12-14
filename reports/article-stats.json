@@ -1,0 +1,912 @@
+{
+ "docs": [
+  {
+   "dir": "topics",
+   "id": "ai-chatgpt",
+   "url": "/ai/chatgpt/",
+   "faqQs": [
+    "关闭 ChatGPT 的“为所有人改进模型”后，以前的聊天记录会消失吗？",
+    "注册 ChatGPT 时提示“服务在你的国家不可用”是什么意思？"
+   ],
+   "faqGroups": [
+    "AI工具知识",
+    "AI工具知识"
+   ],
+   "title": "ChatGPT 是什么：官方入口与账号须知",
+   "h1": "ChatGPT 使用须知：官网与 App 渠道、支持地区、隐私设置和故障排查",
+   "description": "ChatGPT 是 OpenAI 推出的对话式 AI 助手。本页依据 2026-12-12 核对的官方页面，整理它的官方网址与 App 渠道、官方描述的主要能力、支持国家和地区政策、数据控制与临时聊天等隐私设置，以及出现故障时该看哪个状态页。",
+   "keyword": "ChatGPT",
+   "kind": "topic",
+   "plan": 31,
+   "words": 2010
+  },
+  {
+   "dir": "topics",
+   "id": "ai-claude",
+   "url": "/ai/claude/",
+   "faqQs": [
+    "关闭 Claude 的模型改进开关后，已经用于训练的数据会被撤回吗？",
+    "公司在支持地区、本人身在不支持的地区，可以使用 Claude 吗？"
+   ],
+   "faqGroups": [
+    "AI工具知识",
+    "AI工具知识"
+   ],
+   "title": "Claude 是什么：官方入口与隐私设置",
+   "h1": "Claude 使用须知：Anthropic 官方入口、支持地区政策与数据设置",
+   "description": "Claude 是 Anthropic 开发的 AI 助手。本页依据 2026-12-12 核对的官方页面，整理 claude.com 与 claude.ai 的关系、桌面与手机应用渠道、官方描述的主要能力、支持地区政策的适用对象、隐私政策与模型改进开关，以及故障时如何查看官方状态页。",
+   "keyword": "Claude",
+   "kind": "topic",
+   "plan": 32,
+   "words": 1982
+  },
+  {
+   "dir": "topics",
+   "id": "ai-deepseek",
+   "url": "/ai/deepseek/",
+   "faqQs": [
+    "DeepSeek 的“数据用于优化体验”开关在哪里，关闭后有什么影响？"
+   ],
+   "faqGroups": [
+    "AI工具知识"
+   ],
+   "title": "DeepSeek 是什么：官方渠道与数据设置",
+   "h1": "DeepSeek 使用须知：深度求索的官方渠道、用户协议与隐私政策要点",
+   "description": "DeepSeek 是杭州深度求索人工智能基础技术研究有限公司运营的 AI 助手与 API 平台。本页依据 2026-12-12 核对的官方页面，整理官网、对话网页、手机与桌面客户端渠道，官方描述的能力，用户协议中的账号规定，隐私政策中的数据存储与训练退出设置，以及官方状态页。",
+   "keyword": "DeepSeek",
+   "kind": "topic",
+   "plan": 34,
+   "words": 1872
+  },
+  {
+   "dir": "topics",
+   "id": "ai-gemini",
+   "url": "/ai/gemini/",
+   "faqQs": [
+    "关闭 Gemini 的历史记录后，对话会立刻被删除吗？"
+   ],
+   "faqGroups": [
+    "AI工具知识"
+   ],
+   "title": "Gemini 是什么：入口、地区与隐私要点",
+   "h1": "Gemini 使用须知：Google 官方入口、可用地区、账号要求与历史记录设置",
+   "description": "Gemini 是 Google 推出的 AI 助手应用。本页依据 2026-12-12 核对的 Google 官方页面，整理网页与手机应用入口、官方描述的主要能力、账号类型与年龄要求、可用地区清单、隐私中心里的人工审核与历史记录设置，以及出现错误代码时去哪里查看。",
+   "keyword": "Gemini",
+   "kind": "topic",
+   "plan": 33,
+   "words": 1917
+  },
+  {
+   "dir": "topics",
+   "id": "ai-network-issues",
+   "url": "/ai/network-issues/",
+   "faqQs": [
+    "AI 对话写到一半突然中断，最常见的原因有哪些？",
+    "打开 AI 网站时，为什么验证页面会反复出现？"
+   ],
+   "faqGroups": [
+    "AI工具知识",
+    "AI工具知识"
+   ],
+   "title": "AI网络问题排查：打不开与对话中断",
+   "h1": "AI 服务打不开、对话中断或提示地区不可用？按顺序排查的思路",
+   "description": "整理AI网络问题的四种常见现象：页面打不开、对话中断、验证页反复出现、提示地区不可用，给出从官方状态页、本地网络与 DNS、浏览器扩展与缓存、代理规则到节点稳定性的排查顺序，并解释 IP 与账号环境的概念和必须遵守的服务条款边界。",
+   "keyword": "AI网络问题",
+   "kind": "topic",
+   "plan": 35,
+   "words": 2194
+  },
+  {
+   "dir": "topics",
+   "id": "ai",
+   "url": "/ai/",
+   "faqQs": [],
+   "faqGroups": [],
+   "title": "AI工具百科：官方入口、地区政策与隐私",
+   "h1": "AI 助手怎样认准官方入口？账号、支持地区与隐私设置总览",
+   "description": "本站AI工具专题的导航页：汇总 ChatGPT、Claude、Gemini、DeepSeek 的开发方、官方入口与状态页（2026-12-12 核对），讲清怎样分辨官方网站与仿冒站，并说明账号规则、地区政策、隐私设置和网络故障分别在哪一页查看。",
+   "keyword": "AI工具",
+   "kind": "hub",
+   "plan": null,
+   "words": 1059
+  },
+  {
+   "dir": "topics",
+   "id": "clients-clash",
+   "url": "/clients/clash/",
+   "faqQs": [
+    "Clash 原版已经停更，现在还能用 Clash 格式的配置吗？",
+    "Clash 订阅导入后为什么只有节点，没有分流规则？"
+   ],
+   "faqGroups": [
+    "客户端及订阅知识",
+    "客户端及订阅知识"
+   ],
+   "title": "Clash节点是什么：配置结构与订阅导入",
+   "h1": "Clash 节点到底指什么？生态现状、配置文件结构与订阅导入思路",
+   "description": "Clash节点指 Clash 配置文件 proxies 列表里的一条代理服务器记录。本页梳理原版停更后 mihomo、Clash Verge Rev 等项目的维护状态，讲清 proxies、proxy-groups、rules 三块的作用，并给出订阅导入的概念步骤与常见问题。",
+   "keyword": "Clash节点",
+   "kind": "topic",
+   "plan": 17,
+   "words": 1742
+  },
+  {
+   "dir": "topics",
+   "id": "clients-shadowrocket",
+   "url": "/clients/shadowrocket/",
+   "faqQs": [
+    "中国大陆的 Apple ID 能下载 Shadowrocket 吗？"
+   ],
+   "faqGroups": [
+    "客户端及订阅知识"
+   ],
+   "title": "Shadowrocket小火箭：获取渠道与订阅导入",
+   "h1": "Shadowrocket（小火箭）是什么？App Store 获取、共享 Apple ID 风险与订阅规则",
+   "description": "Shadowrocket（小火箭）是 App Store 上的付费 iOS 代理客户端，开发者为 Shadow Launch Technology Limited。本页整理 2026-12-12 核对的上架信息与中国大陆区可获得性，提醒共享 Apple ID 的风险，并讲清订阅导入与规则分流的概念。",
+   "keyword": "Shadowrocket",
+   "kind": "topic",
+   "plan": 19,
+   "words": 1640
+  },
+  {
+   "dir": "topics",
+   "id": "clients-v2rayn",
+   "url": "/clients/v2rayn/",
+   "faqQs": [
+    "v2rayN 只能在 Windows 上用吗？",
+    "v2rayN 提示找不到内核文件怎么办？"
+   ],
+   "faqGroups": [
+    "客户端及订阅知识",
+    "客户端及订阅知识"
+   ],
+   "title": "v2rayN是什么：订阅分组与常见问题",
+   "h1": "v2rayN 是什么？支持的平台与内核、订阅分组更新与三类常见故障",
+   "description": "v2rayN 是 2dust 在 GitHub 维护的开源桌面代理客户端，许可证为 GPL-3.0。本页按仓库 README 与 wiki 整理它支持的平台和内核，解释订阅分组与更新的概念，并给出系统代理未生效、内核未找到、订阅解析失败的排查思路。",
+   "keyword": "v2rayN",
+   "kind": "topic",
+   "plan": 18,
+   "words": 1804
+  },
+  {
+   "dir": "topics",
+   "id": "clients",
+   "url": "/clients/",
+   "faqQs": [
+    "代理客户端里的“内核”和“客户端”是一回事吗？"
+   ],
+   "faqGroups": [
+    "客户端及订阅知识"
+   ],
+   "title": "代理客户端怎么选：内核、界面与平台",
+   "h1": "代理客户端入门：内核与图形界面的区别、各平台常见客户端与选择思路",
+   "description": "代理客户端由内核和图形界面两层组成。本页讲清 mihomo、Xray-core、sing-box 三个主流内核的分工，按 Windows、macOS、Android、iOS 整理常见客户端与原始获取渠道，并给出按设备和需求挑选的思路。",
+   "keyword": "代理客户端",
+   "kind": "hub",
+   "plan": 21,
+   "words": 1352
+  },
+  {
+   "dir": "topics",
+   "id": "knowledge-dns",
+   "url": "/knowledge/dns/",
+   "faqQs": [
+    "把系统 DNS 换成 DoH 以后，网页会打开得更快吗？"
+   ],
+   "faqGroups": [
+    "网络基础知识"
+   ],
+   "title": "DNS 是什么：解析过程、污染与加密 DNS",
+   "h1": "DNS 解析怎样工作？从污染劫持、DoH/DoT 到 fake-ip 的概念与排障",
+   "description": "DNS 负责把域名翻译成 IP 地址，是每次上网的第一步。本页讲解 DNS 的解析过程、DNS 污染与劫持的含义、DoH 与 DoT 两种加密 DNS、代理客户端里 fake-ip 与 redir-host 的概念差别，以及 DNS 相关故障的排查顺序。",
+   "keyword": "DNS",
+   "kind": "topic",
+   "plan": 5,
+   "words": 2417
+  },
+  {
+   "dir": "topics",
+   "id": "knowledge-internet",
+   "url": "/knowledge/internet/",
+   "faqQs": [
+    "开着代理客户端时，访问国内网站也会绕到境外节点吗？"
+   ],
+   "faqGroups": [
+    "网络基础知识"
+   ],
+   "title": "科学上网是什么：原理、方式与合规边界",
+   "h1": "科学上网到底是怎么回事？代理、加密隧道与分流规则的概念讲解",
+   "description": "科学上网指借助代理服务器或加密隧道访问境外网络服务的做法。本页从概念层面讲清代理、加密隧道和规则分流如何配合，对比机场订阅、自建服务器与商业 VPN 三种方式的成本、上手难度、可控性与风险，并整理常见误区和合规提示。",
+   "keyword": "科学上网",
+   "kind": "topic",
+   "plan": 1,
+   "words": 2043
+  },
+  {
+   "dir": "topics",
+   "id": "knowledge-magic",
+   "url": "/knowledge/magic/",
+   "faqQs": [
+    "同一类上网服务，为什么有人叫梯子，有人叫机场或加速器？"
+   ],
+   "faqGroups": [
+    "网络基础知识"
+   ],
+   "title": "魔法梯子是什么意思：上网俚语对照",
+   "h1": "魔法梯子、机场、节点分别指什么？一张表理清俚语与营销话术",
+   "description": "魔法梯子是中文网络里对代理上网服务的俗称。本页用一张对照表讲清魔法、梯子、机场、节点、订阅、翻墙这些说法的含义和彼此关系，并教你识别“永久免费”“不限速不限量”等需要打问号的营销话术，最后附合规提示。",
+   "keyword": "魔法梯子",
+   "kind": "topic",
+   "plan": 2,
+   "words": 1907
+  },
+  {
+   "dir": "topics",
+   "id": "knowledge-network-quality",
+   "url": "/knowledge/network-quality/",
+   "faqQs": [
+    "测速网站显示下载很快，打游戏却还是卡，问题可能出在哪里？"
+   ],
+   "faqGroups": [
+    "网络基础知识"
+   ],
+   "title": "延迟丢包抖动是什么：四个网络质量指标",
+   "h1": "网络延迟、丢包率、抖动和带宽怎么看？测量方法与使用场景对照",
+   "description": "延迟丢包抖动加上带宽，是判断一条网络线路好坏的四个基础指标。本页讲清它们的定义与单位，比较 ping、TCP 连接测试、客户端 URL 测试与 Speedtest、Cloudflare 测速各自测的是什么，并说明客户端里显示的延迟为什么不等于下载速度。",
+   "keyword": "延迟丢包抖动",
+   "kind": "topic",
+   "plan": 6,
+   "words": 2393
+  },
+  {
+   "dir": "topics",
+   "id": "knowledge-overseas",
+   "url": "/knowledge/overseas/",
+   "faqQs": [
+    "做跨境电商，一定要买专线才行吗？"
+   ],
+   "faqGroups": [
+    "网络基础知识"
+   ],
+   "title": "翻墙出海的场景需求：线路、IP 与合规",
+   "h1": "翻墙出海按场景怎么看网络？跨境电商、远程办公、留学与社媒运营的不同要求",
+   "description": "翻墙出海泛指为跨境业务、远程办公、留学科研或海外社媒运营而访问境外网络。本页按四类场景拆解它们对线路稳定性、IP 类型与专线的不同要求，解释账号环境一致性的含义，并提醒遵守所在地法律法规与各平台条款。",
+   "keyword": "翻墙出海",
+   "kind": "topic",
+   "plan": 3,
+   "words": 2127
+  },
+  {
+   "dir": "topics",
+   "id": "knowledge-proxy",
+   "url": "/knowledge/proxy/",
+   "faqQs": [
+    "导入订阅时客户端提示“不支持该节点类型”，通常是什么原因？"
+   ],
+   "faqGroups": [
+    "网络基础知识"
+   ],
+   "title": "代理协议入门：从 SOCKS5 到 Hysteria2",
+   "h1": "代理协议有哪些？Shadowsocks、VMess、VLESS、Trojan 与 Hysteria2 对照",
+   "description": "代理协议决定客户端与节点之间怎样封装、认证和加密流量。本页先讲 HTTP、SOCKS5 代理与加密代理协议的区别，再用对照表梳理 Shadowsocks、VMess、VLESS、Trojan、Hysteria2、TUIC 的传输层、特点与常见内核支持，并解释协议为什么不等于速度。",
+   "keyword": "代理协议",
+   "kind": "topic",
+   "plan": 4,
+   "words": 2098
+  },
+  {
+   "dir": "topics",
+   "id": "knowledge",
+   "url": "/knowledge/",
+   "faqQs": [],
+   "faqGroups": [],
+   "title": "网络知识百科：五个分区与新手阅读路线",
+   "h1": "网络知识从哪里读起？本站百科的分区说明与推荐阅读顺序",
+   "description": "本站的网络知识百科把常见上网概念分成网络基础、节点与线路、客户端与订阅、AI 工具、网络安全五个分区。本页说明每个分区回答什么问题、对应哪些专题，并给新手一条从概念到排障、再到防骗的阅读路线。",
+   "keyword": "网络知识",
+   "kind": "hub",
+   "plan": null,
+   "words": 1185
+  },
+  {
+   "dir": "topics",
+   "id": "network-dedicated-lines",
+   "url": "/network/dedicated-lines/",
+   "faqQs": [
+    "IPLC 和 IEPL 哪一种的延迟更低？"
+   ],
+   "faqGroups": [
+    "网络基础知识"
+   ],
+   "title": "IPLC 与 IEPL 是什么：跨境专线的区别与核对",
+   "h1": "IPLC 和 IEPL 有什么区别？跨境专线、公网中转与直连的对照说明",
+   "description": "IPLC 与 IEPL 都是运营商出售的跨境专用电路。本页解释两者的定义与区别，对照公网直连、公网中转说明专线为什么成本更高，教你核对品牌页面上的专线说法，并统计 34 家品牌资料中线路描述含 IEPL、IPLC 的数量。",
+   "keyword": "IPLC IEPL",
+   "kind": "topic",
+   "plan": 10,
+   "words": 2071
+  },
+  {
+   "dir": "topics",
+   "id": "network-ip",
+   "url": "/network/ip/",
+   "faqQs": [
+    "同一个 IP 为什么在不同查询网站显示的国家或类型不一样？"
+   ],
+   "faqGroups": [
+    "网络基础知识"
+   ],
+   "title": "原生IP是什么：住宅、广播与独享IP的区别",
+   "h1": "原生 IP、广播 IP、住宅 IP 有什么不同？IP 类型与查询结果不一致的原因",
+   "description": "原生IP、广播 IP、住宅 IP、数据中心 IP 和独享 IP 分别指什么？本页拆开注册地、使用类型和共享方式三个维度，解释不同 IP 数据库查询结果为何不一致、AI 工具和流媒体为何在意 IP，以及怎样看待品牌资料里的 IP 宣称。",
+   "keyword": "原生IP",
+   "kind": "topic",
+   "plan": 11,
+   "words": 2039
+  },
+  {
+   "dir": "topics",
+   "id": "network-stable-nodes",
+   "url": "/network/stable-nodes/",
+   "faqQs": [
+    "判断一个节点稳不稳，至少要观察多长时间？"
+   ],
+   "faqGroups": [
+    "网络基础知识"
+   ],
+   "title": "稳定节点怎么判断：五项可观察指标",
+   "h1": "稳定节点看什么？连接成功率、高峰延迟、丢包、抖动与掉线的观察方法",
+   "description": "稳定节点不是一张低延迟截图能证明的。本页把“稳定”拆成连接成功率、高峰时段延迟、丢包、抖动和掉线次数五项可观察指标，说明怎样跨时段、跨天用同一方法自己记录，并用品牌方提供的记录示范阅读方法。",
+   "keyword": "稳定节点",
+   "kind": "topic",
+   "plan": 9,
+   "words": 2229
+  },
+  {
+   "dir": "topics",
+   "id": "security-fake-websites",
+   "url": "/security/fake-websites/",
+   "faqQs": [
+    "网站地址栏有小锁图标，能说明它就是官网吗？",
+    "为什么不建议通过搜索引擎找机场的官网入口？",
+    "群里有人低价转卖机场订阅，可以买吗？"
+   ],
+   "faqGroups": [
+    "安全风险与防欺骗",
+    "安全风险与防欺骗",
+    "安全风险与防欺骗"
+   ],
+   "title": "假机场官网怎么识别：仿冒形态与核对方法",
+   "h1": "假机场官网有哪些样子？相似域名、搜索广告与仿冒频道的核对办法",
+   "description": "搜到的“官网”不一定是真的。本页整理假机场官网的常见形态：相似域名、搜索广告、仿冒公告频道、网盘客户端与二手订阅转卖，说明如何核对公告渠道与域名、为什么 HTTPS 只代表连接加密、付款页面该看哪些信息，并引用品牌资料中的官方渠道提醒。",
+   "keyword": "假机场官网",
+   "kind": "topic",
+   "plan": 38,
+   "words": 1589
+  },
+  {
+   "dir": "topics",
+   "id": "security-free-nodes",
+   "url": "/security/free-nodes/",
+   "faqQs": [
+    "为什么不建议用公开分享的免费节点登录重要账号？",
+    "免费加速器 App 一般靠什么维持运营？",
+    "机场的试用套餐和“永久免费节点”有什么区别？"
+   ],
+   "faqGroups": [
+    "安全风险与防欺骗",
+    "安全风险与防欺骗",
+    "安全风险与防欺骗"
+   ],
+   "title": "永久免费节点靠谱吗：来源、风险与正规试用",
+   "h1": "永久免费节点从哪里来？免费分享节点的常见风险，以及更稳妥的免费体验方式",
+   "description": "网上流传的永久免费节点，大多来自公开分享的订阅、来路不明的加速器 App 或引流帖。本页解释它们为什么不稳定，可能带来的流量被查看或篡改、恶意客户端、诱导下载、数据收集与共享订阅被滥用等风险，并对照 34 家品牌资料说明官方试用与短期套餐的实际情况。",
+   "keyword": "永久免费节点",
+   "kind": "topic",
+   "plan": 37,
+   "words": 1703
+  },
+  {
+   "dir": "topics",
+   "id": "security-provider-risk",
+   "url": "/security/provider-risk/",
+   "faqQs": [
+    "机场节点连续一两天连不上，就能认定它跑路了吗？",
+    "官方宣布停运并把用户迁到新平台，原来的套餐会怎样？",
+    "网上流传的“机场跑路名单”可以直接拿来判断吗？",
+    "机场停运以后，已经付的钱还能追回吗？"
+   ],
+   "faqGroups": [
+    "安全风险与防欺骗",
+    "安全风险与防欺骗",
+    "安全风险与防欺骗",
+    "安全风险与防欺骗"
+   ],
+   "title": "跑路机场怎么判断：停运、失联与临时故障",
+   "h1": "跑路机场是怎么回事？分清临时故障、计划停运与长期失联，再决定怎么处理",
+   "description": "机场连不上就是跑路吗？本页把服务中断分为临时故障、计划停运、长期失联三种情况，列出能从公开信息观察到的运营风险信号，用有官方公告原文的记录说明“跑路机场”名单与公告表述的差别，以及停运后如何保存凭证、走官方与付款渠道处理。",
+   "keyword": "跑路机场",
+   "kind": "topic",
+   "plan": 36,
+   "words": 2189
+  },
+  {
+   "dir": "topics",
+   "id": "subscription",
+   "url": "/subscription/",
+   "faqQs": [
+    "同一个订阅链接可以同时导入几个客户端吗？",
+    "Base64 订阅和 Clash 订阅能互相转换吗？"
+   ],
+   "faqGroups": [
+    "客户端及订阅知识",
+    "客户端及订阅知识"
+   ],
+   "title": "第三方订阅链接：格式、获取与保管",
+   "h1": "第三方订阅链接是什么？三种常见格式、为什么要找客服获取与转换风险",
+   "description": "第三方订阅链接是客户端定时拉取节点配置的网址。本页解释 Clash YAML、Base64 编码的分享链接列表、sing-box JSON 三种常见格式，用品牌资料统计 34 家品牌获取订阅的方式，并说明在线订阅转换的隐私风险与保管方法。",
+   "keyword": "第三方订阅链接",
+   "kind": "topic",
+   "plan": 20,
+   "words": 1729
+  },
+  {
+   "dir": "articles",
+   "id": "cost-per-gb",
+   "url": "/articles/cost-per-gb/",
+   "faqQs": [
+    "每 30 天刷新的套餐，为什么按一年 12 个周期来算？",
+    "用了优惠码之后，每 GB 成本要怎么重新算？",
+    "为什么流量包的每 GB 价格通常比周期套餐高很多？"
+   ],
+   "faqGroups": [
+    "套餐价格与流量",
+    "套餐价格与流量",
+    "套餐价格与流量"
+   ],
+   "title": "每GB成本怎么算：周期套餐与流量包分开比",
+   "h1": "机场每GB成本怎么算？计算口径、34 家年付每 GB 分布与流量包区间",
+   "description": "每GB成本是比较机场套餐标价的常用尺子，但周期套餐与一次性流量包必须分开算。本文说明本站的计算口径，并按 34 家品牌资料（2026-12-14）统计周期套餐年付每 GB 最低值的分布、流量包每 GB 区间，附示例表与常见误区。",
+   "keyword": "每GB成本",
+   "kind": null,
+   "plan": 26,
+   "words": 1722
+  },
+  {
+   "dir": "articles",
+   "id": "coupon-and-long-term",
+   "url": "/articles/coupon-and-long-term/",
+   "faqQs": [],
+   "faqGroups": [],
+   "title": "机场优惠码怎么用：适用范围与长周期取舍",
+   "h1": "机场优惠码能和年付折扣叠加吗？排除清单、打平月数与一次付清的风险",
+   "description": "机场优惠码通常只对部分套餐或付款周期有效，能否与年付折扣叠加要以结算页为准。本文按 34 家品牌资料（2026-12-14）统计优惠码适用范围与不适用清单的写法，用长周期折扣算出要用满几个月才划算，并说明一次付清的风险。",
+   "keyword": "机场优惠码",
+   "kind": null,
+   "plan": 28,
+   "words": 1976
+  },
+  {
+   "dir": "articles",
+   "id": "device-limits",
+   "url": "/articles/device-limits/",
+   "faqQs": [],
+   "faqGroups": [],
+   "title": "设备数限制是什么意思：同时在线与共用流量",
+   "h1": "机场套餐里的设备数怎么理解？同时在线、限台套餐与多设备分摊流量",
+   "description": "设备数限制指一个账号或订阅最多允许几台设备使用，常见写法有不限同时在线设备数、按套餐限 1 到 10 台等。本文按 34 家品牌资料（2026-12-14）统计设备字段的写法，说明多设备共用时流量和速度怎么分摊，以及共享账号、外传订阅链接的风险。",
+   "keyword": "设备数限制",
+   "kind": null,
+   "plan": 30,
+   "words": 1996
+  },
+  {
+   "dir": "articles",
+   "id": "first-purchase-checklist",
+   "url": "/articles/first-purchase-checklist/",
+   "faqQs": [
+    "机场没有免费试用，第一次怎么把试错成本降到最低？",
+    "第一次付款后，应该保存哪些记录？"
+   ],
+   "faqGroups": [
+    "套餐价格与流量",
+    "套餐价格与流量"
+   ],
+   "title": "第一次买机场：购买前后的检查清单",
+   "h1": "第一次买机场要检查什么？从确认官网到保护订阅链接的 7 项清单",
+   "description": "第一次买机场，最常见的坑是找错官网、一次买太久、没看退款条款、订阅链接随手外传。本文整理下单前、第一个月和付款后的 7 项检查清单，并按 34 家品牌资料（2026-12-14）统计试用与退款字段的写法和口径。",
+   "keyword": "第一次买机场",
+   "kind": null,
+   "plan": 27,
+   "words": 1803
+  },
+  {
+   "dir": "articles",
+   "id": "how-to-read-plans",
+   "url": "/articles/how-to-read-plans/",
+   "faqQs": [
+    "年付小包和普通周期套餐有什么区别？",
+    "周期套餐当月没用完的流量能留到下个月吗？",
+    "按天或按周的短期套餐适合拿来做什么？"
+   ],
+   "faqGroups": [
+    "套餐价格与流量",
+    "套餐价格与流量",
+    "套餐价格与流量"
+   ],
+   "title": "机场套餐怎么选：五类套餐与关键条款",
+   "h1": "机场套餐怎么选？周期套餐、流量包、倍率与退款条款逐项读懂",
+   "description": "机场套餐怎么选，先分清周期套餐、年付小包、不限时流量包、短期套餐与独享定制，再看流量重置、倍率、设备数、优惠码适用范围和退款条款。本文用灵动云、环球云、闪电云的品牌资料（2026-12-14）示范逐项读法。",
+   "keyword": "机场套餐怎么选",
+   "kind": null,
+   "plan": 25,
+   "words": 1969
+  },
+  {
+   "dir": "articles",
+   "id": "node-multiplier",
+   "url": "/articles/node-multiplier/",
+   "faqQs": [
+    "怎么确认自己正在用的节点是几倍率？",
+    "节点倍率高低会影响网速吗？"
+   ],
+   "faqGroups": [
+    "套餐价格与流量",
+    "套餐价格与流量"
+   ],
+   "title": "节点倍率是什么：1x、0.5x、2x 怎么扣流量",
+   "h1": "节点倍率怎么算？流量扣减算例、高倍率成因与 34 家资料里的写法",
+   "description": "节点倍率决定用掉 1 GB 实际流量时，套餐里会被扣掉多少。本文用算例讲清 1x、0.5x、2x 的扣减方式，说明有些节点倍率更高的常见原因，统计 34 家品牌资料（2026-12-14）里倍率字段的写法，并解释倍率如何改变每 GB 成本。",
+   "keyword": "节点倍率",
+   "kind": null,
+   "plan": 13,
+   "words": 1610
+  },
+  {
+   "dir": "articles",
+   "id": "node-regions-guide",
+   "url": "/articles/node-regions-guide/",
+   "faqQs": [],
+   "faqGroups": [],
+   "title": "节点地区选择：香港、日本、新加坡与美国的差别",
+   "h1": "节点地区怎么选？距离与延迟、AI 服务支持地区和流媒体内容的差别",
+   "description": "节点地区选择要同时看两件事：物理距离决定延迟的下限，服务的地区政策和版权决定能不能用、能看到什么。本文对比香港、台湾、日本、新加坡、美国节点的差别，附 AI 服务官方支持地区页面，并统计 34 家品牌资料的地区覆盖。",
+   "keyword": "节点地区选择",
+   "kind": null,
+   "plan": 16,
+   "words": 1811
+  },
+  {
+   "dir": "articles",
+   "id": "official-vs-third-party-client",
+   "url": "/articles/official-vs-third-party-client/",
+   "faqQs": [
+    "用了品牌官方客户端，还能同时装第三方客户端吗？"
+   ],
+   "faqGroups": [
+    "客户端及订阅知识"
+   ],
+   "title": "官方客户端和第三方客户端怎么选",
+   "h1": "官方客户端和第三方客户端怎么选？上手难度、可控性与隐私对照",
+   "description": "官方客户端是机场品牌自己发布、账号登录即可连接的软件；第三方客户端是 Clash 系、v2rayN、Shadowrocket 这类通用工具。本文从上手难度、可控性、规则自定义、更新来源与隐私五方面对照两者，并按品牌资料统计 34 家品牌自有客户端的平台覆盖。",
+   "keyword": "官方客户端",
+   "kind": null,
+   "plan": 22,
+   "words": 1615
+  },
+  {
+   "dir": "articles",
+   "id": "peak-hour-slowdown",
+   "url": "/articles/peak-hour-slowdown/",
+   "faqQs": [
+    "晚高峰变慢时，应该先换节点还是先换地区？"
+   ],
+   "faqGroups": [
+    "网络基础知识"
+   ],
+   "title": "晚高峰变慢的五个原因与应对方法",
+   "h1": "晚高峰网速为什么变慢？国际出口、运营商互联与节点承载的常见原因",
+   "description": "晚高峰变慢的根源是同一时段挤进同一段网络的人太多。本文梳理国际出口拥堵、运营商互联、节点承载与超售、线路类型差异和本地网络五个常见原因，并说明怎样跨时段对比、切换地区、关注丢包，以及联系客服时该提供哪些信息。",
+   "keyword": "晚高峰变慢",
+   "kind": null,
+   "plan": 12,
+   "words": 1734
+  },
+  {
+   "dir": "articles",
+   "id": "read-latency-screenshots",
+   "url": "/articles/read-latency-screenshots/",
+   "faqQs": [],
+   "faqGroups": [],
+   "title": "节点延迟截图怎么读：口径、超时与平均值",
+   "h1": "节点延迟截图怎么看才不被误导？统计口径、超时计法与缺失的信息",
+   "description": "节点延迟截图只是某一刻的一组读数。本文用品牌方提供、本站未核实的记录做阅读练习，讲清统计时为何要去掉自动选择和 DIRECT、超时怎么计、平均值与最高值怎么一起看，以及截图通常缺少运营商、地区、客户端版本和样本次数等信息。",
+   "keyword": "节点延迟截图",
+   "kind": null,
+   "plan": 14,
+   "words": 1752
+  },
+  {
+   "dir": "articles",
+   "id": "relay-direct-dedicated",
+   "url": "/articles/relay-direct-dedicated/",
+   "faqQs": [],
+   "faqGroups": [],
+   "title": "中转线路、直连与专线有什么区别",
+   "h1": "中转、直连、专线三类线路怎么走？入口拥堵、绕路与单点故障分别出在哪一段",
+   "description": "直连是设备直接连境外服务器，中转线路先进国内入口服务器再转发出境，专线则把跨境那一段换成运营商专用电路。本文把一条连接拆成国内段、跨境段和出口段，说明入口拥堵、绕路、单点故障各出在哪里，以及品牌资料里“专线出口”“三网入口”等写法该怎么读。",
+   "keyword": "中转线路",
+   "kind": null,
+   "plan": 15,
+   "words": 1883
+  },
+  {
+   "dir": "articles",
+   "id": "rule-based-routing",
+   "url": "/articles/rule-based-routing/",
+   "faqQs": [],
+   "faqGroups": [],
+   "title": "规则分流是什么：规则类型与三种代理模式",
+   "h1": "规则分流怎么工作？匹配顺序、常见规则类型，以及规则、全局、直连三种模式的区别",
+   "description": "规则分流决定每个连接是走代理、直连还是被拒绝。本文以 mihomo 官方文档为准，说明规则从上到下匹配的原理，对照 DOMAIN、GEOIP、RULE-SET、MATCH 等常用规则类型，解释三种代理模式的区别、国内网站为什么通常直连，以及规则冲突与规则集更新失败的排查思路。",
+   "keyword": "规则分流",
+   "kind": null,
+   "plan": 8,
+   "words": 1711
+  },
+  {
+   "dir": "articles",
+   "id": "subscription-leak",
+   "url": "/articles/subscription-leak/",
+   "faqQs": [
+    "订阅链接被别人盗用，通常会出现哪些迹象？",
+    "重置订阅链接之后，自己的设备需要重新设置吗？"
+   ],
+   "faqGroups": [
+    "安全风险与防欺骗",
+    "安全风险与防欺骗"
+   ],
+   "title": "订阅链接泄露怎么办：途径、处理顺序与预防",
+   "h1": "订阅链接泄露了怎么办？常见泄露途径、发现后的处理顺序与日常预防习惯",
+   "description": "订阅链接相当于一把不用密码的钥匙，拿到完整链接的人就能导入你的节点、消耗你的流量。本文说明订阅链接泄露的常见途径（截图、分享配置、在线订阅转换、共享设备），发现后按重置订阅、修改密码、检查登录设备、联系官方客服的顺序处理，以及日常预防习惯。",
+   "keyword": "订阅链接泄露",
+   "kind": null,
+   "plan": 39,
+   "words": 1634
+  },
+  {
+   "dir": "articles",
+   "id": "subscription-update-failed",
+   "url": "/articles/subscription-update-failed/",
+   "faqQs": [],
+   "faqGroups": [],
+   "title": "订阅更新失败怎么排查：常见原因与顺序",
+   "h1": "客户端提示“更新订阅失败”怎么办？从链接、网络到格式的排查顺序与联系客服的时机",
+   "description": "订阅更新失败多半不是客户端坏了，而是链接、账号、网络或格式中某一环出了问题。本文按先易后难的顺序，梳理链接过期或被重置、套餐到期与流量用尽、本地网络和 DNS、经代理拉取订阅形成的循环、格式与 User-Agent 不匹配、系统时间偏差等原因，并说明何时该联系品牌客服。",
+   "keyword": "订阅更新失败",
+   "kind": null,
+   "plan": 24,
+   "words": 1918
+  },
+  {
+   "dir": "articles",
+   "id": "traffic-pack-vs-monthly",
+   "url": "/articles/traffic-pack-vs-monthly/",
+   "faqQs": [],
+   "faqGroups": [],
+   "title": "不限时流量包和按月套餐怎么选",
+   "h1": "不限时流量包适合谁？与按月重置套餐的计费差异、有效期条款和三种用量算例",
+   "description": "不限时流量包一次买一笔总流量、用完为止，按月套餐每期重置且不结转。本文按 34 家品牌资料（2026-12-14）比较同一品牌内流量包与周期套餐的每 GB 价格，用备用、低频、季节性三种用量算出各自划算的区间，并提醒核对有效期条款。",
+   "keyword": "不限时流量包",
+   "kind": null,
+   "plan": 29,
+   "words": 1911
+  },
+  {
+   "dir": "articles",
+   "id": "tun-vs-system-proxy",
+   "url": "/articles/tun-vs-system-proxy/",
+   "faqQs": [
+    "开了 TUN 模式，还需要同时打开系统代理吗？"
+   ],
+   "faqGroups": [
+    "客户端及订阅知识"
+   ],
+   "title": "TUN模式和系统代理有什么区别",
+   "h1": "TUN 模式和系统代理有什么区别？原理、权限冲突与什么时候该开",
+   "description": "TUN模式用虚拟网卡在网络层接管流量，系统代理只对愿意读取该设置的程序生效。本文讲清两者的原理差别、哪些程序不走系统代理、TUN 需要的权限与常见冲突、什么时候值得开启，以及开启后断网的排查思路。",
+   "keyword": "TUN模式",
+   "kind": null,
+   "plan": 23,
+   "words": 1825
+  },
+  {
+   "dir": "articles",
+   "id": "unknown-client-risk",
+   "url": "/articles/unknown-client-risk/",
+   "faqQs": [],
+   "faqGroups": [],
+   "title": "来源不明客户端的风险与官方渠道核对",
+   "h1": "网盘、群文件里的“破解版”代理客户端能装吗？四类风险与确认官方渠道的方法",
+   "description": "来源不明客户端指从网盘、群文件、仿冒下载站或“破解版”“免费共享版”渠道拿到的代理软件。本文说明这类安装包可能被篡改、读取订阅与账号、捆绑其他程序、无法正常更新的风险，并介绍怎样通过 GitHub Releases、签名与哈希校验、App Store 开发者名称确认官方渠道。",
+   "keyword": "来源不明客户端",
+   "kind": null,
+   "plan": 40,
+   "words": 1925
+  },
+  {
+   "dir": "articles",
+   "id": "what-is-jichang",
+   "url": "/articles/what-is-jichang/",
+   "faqQs": [],
+   "faqGroups": [],
+   "title": "机场是什么：用户面板、订阅与节点的关系",
+   "h1": "机场是什么？这个说法的含义、一个机场服务的组成，以及它和商业 VPN、自建服务器的区别",
+   "description": "机场是什么？在中文网络里，它是对“按套餐提供代理节点订阅的服务”的俗称。本文解释这个说法的含义，拆开用户面板、订阅链接、节点、套餐与流量四个组成部分，对照商业 VPN 与自建服务器的区别，并用脚本统计 34 家品牌资料，说明第一次接触时值得关注什么。",
+   "keyword": "机场是什么",
+   "kind": null,
+   "plan": 7,
+   "words": 1788
+  }
+ ],
+ "topPairs": [
+  {
+   "a": "/ai/chatgpt/",
+   "b": "/ai/claude/",
+   "jaccard": 0.059
+  },
+  {
+   "a": "/clients/",
+   "b": "/articles/official-vs-third-party-client/",
+   "jaccard": 0.058
+  },
+  {
+   "a": "/subscription/",
+   "b": "/articles/official-vs-third-party-client/",
+   "jaccard": 0.058
+  },
+  {
+   "a": "/ai/deepseek/",
+   "b": "/ai/",
+   "jaccard": 0.053
+  },
+  {
+   "a": "/clients/clash/",
+   "b": "/clients/",
+   "jaccard": 0.053
+  },
+  {
+   "a": "/ai/chatgpt/",
+   "b": "/ai/gemini/",
+   "jaccard": 0.052
+  },
+  {
+   "a": "/ai/claude/",
+   "b": "/ai/deepseek/",
+   "jaccard": 0.051
+  },
+  {
+   "a": "/articles/how-to-read-plans/",
+   "b": "/articles/traffic-pack-vs-monthly/",
+   "jaccard": 0.051
+  },
+  {
+   "a": "/knowledge/magic/",
+   "b": "/knowledge/",
+   "jaccard": 0.05
+  },
+  {
+   "a": "/subscription/",
+   "b": "/articles/subscription-leak/",
+   "jaccard": 0.05
+  },
+  {
+   "a": "/ai/chatgpt/",
+   "b": "/ai/",
+   "jaccard": 0.049
+  },
+  {
+   "a": "/ai/chatgpt/",
+   "b": "/ai/network-issues/",
+   "jaccard": 0.048
+  },
+  {
+   "a": "/clients/v2rayn/",
+   "b": "/clients/",
+   "jaccard": 0.047
+  },
+  {
+   "a": "/clients/",
+   "b": "/articles/unknown-client-risk/",
+   "jaccard": 0.047
+  },
+  {
+   "a": "/network/ip/",
+   "b": "/articles/node-regions-guide/",
+   "jaccard": 0.047
+  },
+  {
+   "a": "/ai/claude/",
+   "b": "/ai/gemini/",
+   "jaccard": 0.046
+  },
+  {
+   "a": "/clients/clash/",
+   "b": "/subscription/",
+   "jaccard": 0.046
+  },
+  {
+   "a": "/articles/official-vs-third-party-client/",
+   "b": "/articles/unknown-client-risk/",
+   "jaccard": 0.046
+  },
+  {
+   "a": "/articles/subscription-leak/",
+   "b": "/articles/subscription-update-failed/",
+   "jaccard": 0.046
+  },
+  {
+   "a": "/subscription/",
+   "b": "/articles/subscription-update-failed/",
+   "jaccard": 0.045
+  },
+  {
+   "a": "/ai/chatgpt/",
+   "b": "/ai/deepseek/",
+   "jaccard": 0.044
+  },
+  {
+   "a": "/clients/clash/",
+   "b": "/clients/shadowrocket/",
+   "jaccard": 0.044
+  },
+  {
+   "a": "/clients/shadowrocket/",
+   "b": "/clients/",
+   "jaccard": 0.044
+  },
+  {
+   "a": "/clients/shadowrocket/",
+   "b": "/articles/subscription-update-failed/",
+   "jaccard": 0.044
+  },
+  {
+   "a": "/articles/cost-per-gb/",
+   "b": "/articles/how-to-read-plans/",
+   "jaccard": 0.044
+  },
+  {
+   "a": "/articles/cost-per-gb/",
+   "b": "/articles/traffic-pack-vs-monthly/",
+   "jaccard": 0.044
+  },
+  {
+   "a": "/articles/device-limits/",
+   "b": "/articles/first-purchase-checklist/",
+   "jaccard": 0.044
+  },
+  {
+   "a": "/clients/",
+   "b": "/articles/subscription-update-failed/",
+   "jaccard": 0.043
+  },
+  {
+   "a": "/articles/cost-per-gb/",
+   "b": "/articles/node-multiplier/",
+   "jaccard": 0.043
+  },
+  {
+   "a": "/articles/device-limits/",
+   "b": "/articles/what-is-jichang/",
+   "jaccard": 0.043
+  }
+ ],
+ "faqGroups": {
+  "AI工具知识": 8,
+  "客户端及订阅知识": 10,
+  "网络基础知识": 10,
+  "安全风险与防欺骗": 12,
+  "套餐价格与流量": 12,
+  "国内机场推荐与选购": 13
+ }
+}

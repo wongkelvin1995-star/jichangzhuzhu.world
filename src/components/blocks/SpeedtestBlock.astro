@@ -1,0 +1,47 @@
+---
+import { SPEED, bySlug } from '../../lib/providers';
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+const img = SPEED.images[0];
+---
+<section class="anchor-target" id="speed-records" aria-labelledby="speed-h">
+  <h2 id="speed-h">资料库中的延迟与测速记录（品牌方提供，本站未核实）</h2>
+  <div class="notice notice--info"><p>{SPEED.note}</p></div>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="品牌方提供的节点延迟记录表">
+    <table class="data">
+      <caption>口径：客户端显示的节点延迟（ms），已去除自动选择、故障转移、DIRECT 等非实际节点；“响应”指有延迟读数的节点数。数据由用户提供的整理图转录，原始截图未提供。</caption>
+      <thead><tr><th>品牌</th><th>记录日期</th><th>时段（北京时间）</th><th class="num">节点</th><th class="num">响应</th><th class="num">平均延迟</th><th class="num">最低</th><th class="num">最高</th>{!compact && <th>各地区平均</th>}</tr></thead>
+      <tbody>
+        {SPEED.latency.map((r) => {
+          const b = r.slug ? bySlug(r.slug) : null;
+          return (
+            <tr>
+              <td>{b ? <a href={`/providers/${b.slug}/`}>{b.displayName}</a> : r.brand}</td>
+              <td>{r.date}</td>
+              <td class="nowrap">{r.timeWindow}</td>
+              <td class="num">{r.summary.nodes}</td>
+              <td class="num">{r.summary.responded}</td>
+              <td class="num">{r.summary.avg} ms</td>
+              <td class="num">{r.summary.min} ms</td>
+              <td class="num">{r.summary.max} ms</td>
+              {!compact && <td>{r.regions.map((g) => `${g.region} ${g.avg}`).join(' · ')}</td>}
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+  {!compact && img && (
+    <figure style="margin:24px 0 0">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="灵动云四节点测速数值">
+        <table class="data">
+          <caption>{img.caption}</caption>
+          <thead><tr><th>节点</th><th class="num">下载 Mbps</th><th class="num">上传 Mbps</th><th class="num">延迟 ms</th><th class="num">抖动 ms</th><th>丢包</th></tr></thead>
+          <tbody>{img.values.map((v) => <tr><td>{v.node}</td><td class="num">{v.download}</td><td class="num">{v.upload}</td><td class="num">{v.latency}</td><td class="num">{v.jitter}</td><td>{v.loss}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <img src={img.file} alt={img.alt} width={img.width} height={img.height} loading="lazy" decoding="async" style="margin-top:14px;border:1px solid var(--line);border-radius:12px;max-width:640px;width:100%;height:auto" />
+      <figcaption class="small muted">{img.caption}。{SPEED.notPublished}</figcaption>
+    </figure>
+  )}
+</section>

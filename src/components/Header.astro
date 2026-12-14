@@ -1,0 +1,29 @@
+---
+import { NAV, SITE } from '../lib/site';
+interface Props { path: string }
+const { path } = Astro.props;
+const isCurrent = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));
+---
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 64 64" aria-hidden="true" width="42" height="42">
+        <circle cx="32" cy="34" r="27" fill="#F9DCE5" stroke="#C76B88" stroke-width="3" />
+        <path d="M12 24 Q32 2 52 24 L48 28 Q32 12 16 28Z" fill="#C76B88" />
+        <ellipse cx="23" cy="33" rx="3" ry="3.6" fill="#382E35" />
+        <ellipse cx="41" cy="33" rx="3" ry="3.6" fill="#382E35" />
+        <ellipse cx="32" cy="43" rx="10" ry="7" fill="#F4C5D3" stroke="#C76B88" stroke-width="2.5" />
+        <ellipse cx="28.5" cy="43" rx="1.8" ry="2.6" fill="#9E4566" />
+        <ellipse cx="35.5" cy="43" rx="1.8" ry="2.6" fill="#9E4566" />
+      </svg>
+      <span class="brand__name"><strong>{SITE.name}</strong><span>PIGGY NETWORK BLOG</span><span class="visually-hidden">（返回首页）</span></span>
+    </a>
+    <nav class="sitenav" aria-label="主导航">
+      <ul>
+        {NAV.map((n) => (
+          <li><a href={n.href} class={n.highlight ? 'is-highlight' : undefined} aria-current={isCurrent(n.href) ? 'page' : undefined}>{n.label}</a></li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,30 @@
+{
+ "name": "audit-keywords",
+ "generatedAt": "2026-12-14T04:08:06.796Z",
+ "stats": {
+  "关键词": 400,
+  "分组": 10,
+  "状态分布": {
+   "已上线·主承接": 62,
+   "已上线·页面含该词": 126,
+   "已上线·页面含核心词": 44,
+   "已上线·相关主题（页面未出现该词）": 168
+  },
+  "主承接词出现在 title/H1": "61/62",
+  "说明": "本站没有搜索量数据；priority 与 competition_risk 是编辑判断，不是工具数据"
+ },
+ "errors": 0,
+ "warnings": 0,
+ "items": [
+  {
+   "level": "info",
+   "where": "/knowledge/overseas/",
+   "msg": "以「翻墙」开头，承接独立长尾词「翻墙出海」（已复核）"
+  },
+  {
+   "level": "info",
+   "where": "/articles/subscription-leak/",
+   "msg": "以「订阅链接」开头，承接独立长尾词「订阅链接泄露」（已复核）"
+  }
+ ]
+}

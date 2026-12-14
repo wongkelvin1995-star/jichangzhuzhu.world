@@ -1,0 +1,45 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import ContentPage from '../../components/ContentPage.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { allArticles, articleCard, titleIndex, readingMinutes, ogFor } from '../../lib/content';
+import { websiteNode, orgNode, personNode, breadcrumbNode, webPageNode, articleNode, faqNode } from '../../lib/schema';
+import { DISCLOSURE_TEXT } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const list = await getCollection('articles');
+  return list.map((a) => ({ params: { slug: a.id }, props: { entry: a } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content, headings } = await render(entry);
+const index = await titleIndex();
+const card = articleCard(entry);
+const path = `/articles/${entry.id}/`;
+const crumbs = [{ name: '首页', href: '/' }, { name: '全部原创文章', href: '/articles/' }, { name: d.title, href: path }];
+const more = (await allArticles()).filter((a) => a.id !== entry.id && (a.category === d.category || a.tags.some((t) => d.tags.includes(t as never)))).slice(0, 3);
+const jsonld = [
+  websiteNode(),
+  orgNode(),
+  personNode(),
+  webPageNode(path, d.title, d.description),
+  breadcrumbNode(path, crumbs),
+  articleNode({ path, type: 'BlogPosting', headline: d.h1, description: d.description, image: ogFor(card.id), published: d.publishDate, modified: d.updatedDate, section: d.category, keywords: [d.keyword, ...d.secondary] }),
+  ...(d.faq.length ? [faqNode(path, d.faq)] : []),
+];
+---
+<Base title={d.title} description={d.description} path={path} ogType="article" ogImage={ogFor(card.id) ?? undefined} ogImageAlt={`${d.title} 封面`} jsonld={jsonld} lastmod={d.updatedDate} published={d.publishDate} author noindex={!d.indexable}>
+  <ContentPage crumbs={crumbs} h1={d.h1} lede={d.description} published={d.publishDate} updated={d.updatedDate} minutes={readingMinutes(entry.body)} cover={card.cover} coverTheme={card.coverTheme} coverAlt={`${d.title} 文章封面：机场猪猪原创插画`} headings={headings} faq={d.faq} sources={d.sources} related={d.related} index={index} label={`原创文章 · ${d.category}`}>
+    {d.sponsored && <div class="notice notice--disclosure"><p>{DISCLOSURE_TEXT}</p></div>}
+    <Content />
+    <Fragment slot="after">
+      {more.length > 0 && (
+        <section style="margin-top:36px" aria-labelledby="more-h">
+          <h2 id="more-h">同类文章</h2>
+          <div class="grid grid--3">{more.map((c) => <ArticleCard card={c} showCover={false} />)}</div>
+        </section>
+      )}
+    </Fragment>
+  </ContentPage>
+</Base>

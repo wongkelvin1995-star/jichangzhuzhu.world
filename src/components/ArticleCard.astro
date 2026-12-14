@@ -1,0 +1,23 @@
+---
+import Cover from './Cover.astro';
+import { fmtDate, isoDate, AUTHOR } from '../lib/site';
+import type { Card } from '../lib/content';
+interface Props { card: Card; headingLevel?: 'h2' | 'h3'; eager?: boolean; showCover?: boolean }
+const { card, headingLevel = 'h3', eager = false, showCover = true } = Astro.props;
+const H = headingLevel;
+const label = card.kind === 'topic' ? `知识专题 · ${card.category}` : card.category;
+---
+<article class="card" data-cat={card.category} data-kind={card.kind}>
+  {showCover && <a class="card__cover" href={card.url} tabindex="-1" aria-hidden="true"><Cover src={card.cover} alt="" theme={card.coverTheme} eager={eager} /></a>}
+  <div class="card__body">
+    <span class="card__cat">{label}</span>
+    <H class="card__title"><a href={card.url}>{card.title}</a></H>
+    <p class="card__desc">{card.description}</p>
+    <p class="card__meta">
+      <span>作者：{AUTHOR.name}</span>
+      <span>发布 <time datetime={isoDate(card.published)}>{fmtDate(card.published)}</time></span>
+      {isoDate(card.updated) !== isoDate(card.published) && <span>更新 <time datetime={isoDate(card.updated)}>{fmtDate(card.updated)}</time></span>}
+      <span>约 {card.minutes} 分钟读完</span>
+    </p>
+  </div>
+</article>

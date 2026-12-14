@@ -1,0 +1,27 @@
+{
+ "name": "perf",
+ "generatedAt": "2026-12-12T15:11:32.752Z",
+ "stats": {
+  "mobile 平均": {
+   "performance": 97,
+   "seo": 100,
+   "accessibility": 100,
+   "best-practices": 100
+  },
+  "desktop 平均": {
+   "performance": 100,
+   "seo": 100,
+   "accessibility": 100,
+   "best-practices": 100
+  }
+ },
+ "errors": 0,
+ "warnings": 1,
+ "items": [
+  {
+   "level": "warn",
+   "where": "mobile /knowledge/dns/",
+   "msg": "performance 89（目标 ≥90）：total-blocking-time、max-potential-fid、unused-css-rules、bf-cache"
+  }
+ ]
+}

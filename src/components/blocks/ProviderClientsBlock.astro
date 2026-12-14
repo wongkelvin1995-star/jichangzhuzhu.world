@@ -1,0 +1,26 @@
+---
+import { BRANDS, DATA_DATE, dim } from '../../lib/providers';
+const rows = [...BRANDS].sort((a, b) => a.order - b.order);
+---
+<section class="anchor-target" id="provider-clients" aria-labelledby="pc-h">
+  <h2 id="pc-h">已收录品牌的客户端与平台支持（品牌公开资料）</h2>
+  <p>资料时间 {DATA_DATE}。“平台”一栏照录品牌资料；“兼容性资料分”按 <a href="/assessment/">机场综合评分</a> 中公开的客户端兼容性规则计算，依据的是品牌公开资料，本站没有在设备上做导入验证。</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="品牌客户端支持表">
+    <table class="data">
+      <thead><tr><th>品牌</th><th>支持平台（原文）</th><th>设备数</th><th class="num">兼容性资料分 /15</th></tr></thead>
+      <tbody>
+        {rows.map((b) => {
+          const d = dim(b, 'clients');
+          return (
+            <tr>
+              <td class="nowrap"><a href={`/providers/${b.slug}/`}>{b.displayName}</a></td>
+              <td>{b.platforms ?? <span class="pending">未列出</span>}</td>
+              <td>{b.devices ?? '—'}</td>
+              <td class="num">{d.status === 'scored' ? d.score : <span class="pending">待评价</span>}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+</section>

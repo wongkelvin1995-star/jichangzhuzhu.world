@@ -1,0 +1,86 @@
+---
+// 文章与知识专题共用的正文页骨架：面包屑 → H1 → 署名 → 封面 → 目录 → 正文 → 数据块 → FAQ → 资料来源 → 延伸阅读 → 作者卡片
+import Crumbs from './Crumbs.astro';
+import Byline from './Byline.astro';
+import Cover from './Cover.astro';
+import FaqList from './FaqList.astro';
+import SourceList from './SourceList.astro';
+import AuthorCard from './AuthorCard.astro';
+import { STATIC_TITLES, type Card } from '../lib/content';
+import { SITE } from '../lib/site';
+
+interface Props {
+  crumbs: { name: string; href?: string }[];
+  h1: string;
+  lede: string;
+  published: Date;
+  updated: Date;
+  minutes: number;
+  cover: string | null;
+  coverTheme: string;
+  coverAlt: string;
+  headings: { depth: number; slug: string; text: string }[];
+  faq: { q: string; a: string }[];
+  sources: { label: string; url?: string }[];
+  related: string[];
+  index: Map<string, Card>;
+  label: string;
+}
+const { crumbs, h1, lede, published, updated, minutes, cover, coverTheme, coverAlt, headings, faq, sources, related, index, label } = Astro.props;
+const toc = headings.filter((h) => h.depth === 2);
+const rel = related.map((u) => ({ url: u, title: index.get(u)?.title ?? STATIC_TITLES[u] ?? null, desc: index.get(u)?.description ?? null })).filter((r) => r.title);
+---
+<div class="pagehead">
+  <div class="wrap">
+    <Crumbs items={crumbs} />
+    <span class="eyebrow" style="margin-top:12px">{label}</span>
+    <h1>{h1}</h1>
+    <p class="lede">{lede}</p>
+    <Byline published={published} updated={updated} minutes={minutes} />
+  </div>
+</div>
+<div class="wrap layout">
+  <article>
+    <div class="article-cover"><Cover src={cover} alt={coverAlt} theme={coverTheme} eager /></div>
+    {toc.length > 2 && (
+      <nav class="toc-inline" aria-label="本文目录（移动端）">
+        <details><summary>本文目录</summary><ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></details>
+      </nav>
+    )}
+    <div class="prose">
+      <slot />
+    </div>
+    <slot name="after" />
+    <div class="prose" style="margin-top:32px">
+      <FaqList items={faq} />
+    </div>
+    <div style="margin-top:32px"><SourceList items={sources} /></div>
+    {rel.length > 0 && (
+      <section style="margin-top:32px" aria-labelledby="rel-h">
+        <h2 id="rel-h" style="font-size:20px">相关阅读</h2>
+        <ul class="list-check">
+          {rel.map((r) => <li><a href={r.url}>{r.title}</a>{r.desc && <span class="muted small"> — {r.desc.slice(0, 48)}…</span>}</li>)}
+        </ul>
+      </section>
+    )}
+    <AuthorCard />
+  </article>
+  <aside class="rail" aria-label="侧栏">
+    {toc.length > 2 && (
+      <nav class="rail__box" aria-label="本文目录">
+        <h2>本文目录</h2>
+        <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+      </nav>
+    )}
+    <div class="rail__box">
+      <h2>关于本页</h2>
+      <p style="margin:0 0 6px">由<a href="/author/kelvin/">凯文</a>撰写与编辑。正文引用品牌资料时注明所用版本的日期（当前资料库为 {SITE.dataDate} 版）；凯文没有可引用的亲自测试资料，页面中的测速数据均注明来源且未经本站核实。</p>
+      <p style="margin:0"><a href="/editorial-policy/">编辑政策</a> · <a href="/contact/">报告错误</a></p>
+    </div>
+    <div class="rail__box">
+      <h2>想比较机场品牌？</h2>
+      <p style="margin:0 0 8px">品牌比较、年度编辑推荐与资料评分集中放在独立页面。</p>
+      <a class="btn btn--ghost btn--sm" href="/recommend/">查看国内机场推荐</a>
+    </div>
+  </aside>
+</div>

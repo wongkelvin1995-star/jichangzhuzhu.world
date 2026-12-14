@@ -1,0 +1,94 @@
+---
+// /articles/ 与 /articles/page/N/ 共用。列表为完整静态 HTML；搜索与分类筛选是渐进增强（无 JS 时列表照常可读、分页照常可点）。
+import Crumbs from './Crumbs.astro';
+import ArticleCard from './ArticleCard.astro';
+import Mascot from './Mascot.astro';
+import type { Card } from '../lib/content';
+interface Props { page: number; pages: number; items: Card[]; total: number; categories: { name: string; count: number }[] }
+const { page, pages, items, total, categories } = Astro.props;
+const href = (n: number) => (n === 1 ? '/articles/' : `/articles/page/${n}/`);
+---
+<div class="pagehead">
+  <div class="wrap pagehead__grid">
+    <div>
+      <Crumbs items={page === 1 ? [{ name: '首页', href: '/' }, { name: '全部原创文章' }] : [{ name: '首页', href: '/' }, { name: '全部原创文章', href: '/articles/' }, { name: `第 ${page} 页` }]} />
+      <span class="eyebrow" style="margin-top:12px">文章归档</span>
+      <h1>{page === 1 ? '全部原创文章：机场猪猪历史文章索引' : `全部原创文章（第 ${page} 页）`}</h1>
+      <p class="lede">这里按发布时间倒序收录机场猪猪的全部原创文章，共 {total} 篇，每页最多 9 篇。知识专题（如科学上网、Clash、AI 工具）在<a href="/knowledge/">网络知识百科</a>中按主题整理；首页只展示精选与最新内容。</p>
+    </div>
+    <Mascot pose="book" decorative />
+  </div>
+</div>
+<div class="wrap" style="padding-top:28px;padding-bottom:56px">
+  <form class="searchbox" action="/articles/" method="get" role="search" style="margin-top:0" data-search>
+    <label class="visually-hidden" for="q">搜索文章与知识专题</label>
+    <input id="q" name="q" type="search" placeholder="搜索文章与专题，例如：Clash、晚高峰、每 GB 成本" autocomplete="off" />
+    <button class="btn btn--primary btn--sm" type="submit">搜索</button>
+  </form>
+  <div class="filterbar" data-filters hidden>
+    <button type="button" class="chip" data-cat="" aria-pressed="true">全部分类</button>
+    {categories.map((c) => <button type="button" class="chip" data-cat={c.name} aria-pressed="false">{c.name}（{c.count}）</button>)}
+  </div>
+  <section class="results" data-results hidden aria-live="polite">
+    <h2 style="font-size:20px" data-results-title>搜索结果</h2>
+    <div class="grid grid--3" data-results-list></div>
+  </section>
+  <section data-archive aria-labelledby="list-h">
+    <h2 id="list-h" class="visually-hidden">文章列表</h2>
+    <div class="grid grid--3">
+      {items.map((c, i) => <ArticleCard card={c} eager={i < 3} />)}
+    </div>
+    {pages > 1 && (
+      <nav class="pager" aria-label="文章分页">
+        {page > 1 && <a href={href(page - 1)} rel="prev">上一页</a>}
+        {Array.from({ length: pages }, (_, i) => i + 1).map((n) => (n === page ? <span aria-current="page">{n}</span> : <a href={href(n)}>{n}</a>))}
+        {page < pages && <a href={href(page + 1)} rel="next">下一页</a>}
+      </nav>
+    )}
+  </section>
+</div>
+<script>
+  // 渐进增强：读取 /search-index.json，在前端按关键词与分类筛选（文章 + 知识专题）。
+  const form = document.querySelector<HTMLFormElement>('[data-search]');
+  const filters = document.querySelector<HTMLElement>('[data-filters]');
+  const results = document.querySelector<HTMLElement>('[data-results]');
+  const list = document.querySelector<HTMLElement>('[data-results-list]');
+  const title = document.querySelector<HTMLElement>('[data-results-title]');
+  const archive = document.querySelector<HTMLElement>('[data-archive]');
+  type Item = { url: string; title: string; description: string; category: string; kind: string; date: string; text: string };
+  let data: Item[] | null = null;
+  let cat = '';
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c] as string);
+  async function load() { if (!data) data = await fetch('/search-index.json').then((r) => r.json()); return data!; }
+  async function run(q: string) {
+    if (!results || !list || !title || !archive) return;
+    q = q.trim().toLowerCase();
+    if (!q && !cat) { results.hidden = true; archive.hidden = false; return; }
+    const all = await load();
+    const terms = q.split(/\s+/).filter(Boolean);
+    const hits = all.filter((it) => (!cat || it.category === cat) && terms.every((t) => (it.title + it.description + it.text + it.category).toLowerCase().includes(t)));
+    title.textContent = `${q ? `“${q}”` : ''}${cat ? ` ${cat}` : ''} 共找到 ${hits.length} 条`;
+    list.innerHTML = hits.length
+      ? hits.map((h) => `<article class="card"><div class="card__body"><span class="card__cat">${h.kind === 'topic' ? '知识专题 · ' : ''}${esc(h.category)}</span><h3 class="card__title"><a href="${h.url}">${esc(h.title)}</a></h3><p class="card__desc">${esc(h.description)}</p><p class="card__meta"><span>${h.date}</span></p></div></article>`).join('')
+      : '<p>没有找到相关内容，可以换个关键词，或浏览<a href="/knowledge/">网络知识百科</a>。</p>';
+    results.hidden = false;
+    archive.hidden = true;
+  }
+  if (form && filters) {
+    filters.hidden = false;
+    const input = form.querySelector<HTMLInputElement>('input[name=q]')!;
+    const params = new URLSearchParams(location.search);
+    const q0 = params.get('q') || '';
+    input.value = q0;
+    if (q0) run(q0);
+    form.addEventListener('submit', (e) => { e.preventDefault(); const u = new URL(location.href); if (input.value) u.searchParams.set('q', input.value); else u.searchParams.delete('q'); history.replaceState(null, '', u); run(input.value); });
+    input.addEventListener('input', () => { if (input.value.trim().length >= 2 || input.value === '') run(input.value); });
+    filters.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('button[data-cat]');
+      if (!b) return;
+      cat = b.dataset.cat || '';
+      filters.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      run(input.value);
+    });
+  }
+</script>

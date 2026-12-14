@@ -1,0 +1,22 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/images/*
+  Cache-Control: public, max-age=2592000
+
+/favicon.svg
+  Cache-Control: public, max-age=2592000
+
+/search-index.json
+  Cache-Control: public, max-age=3600
+  X-Robots-Tag: noindex
+
+/95128223941b44101d9729c80167403b.txt
+  Content-Type: text/plain; charset=utf-8
+  X-Robots-Tag: noindex

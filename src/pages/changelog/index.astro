@@ -1,0 +1,26 @@
+---
+import InfoPage from '../../components/InfoPage.astro';
+import log from '../../data/changelog.json';
+import { fmtDate } from '../../lib/site';
+const entries = [...log].sort((a, b) => b.date.localeCompare(a.date));
+---
+<InfoPage
+  title="更新日志：内容与资料的每次变化"
+  h1="更新日志｜机场猪猪的内容上线、资料更新与更正记录"
+  description="机场猪猪更新日志按时间记录站点上线、文章发布、品牌资料更新、评分规则调整与错误更正，只记录真实发生的变化，不为制造更新频率修改日期。"
+  path="/changelog/"
+  crumb="更新日志"
+  lede="只记录真实发生的变化。没有更新的时候，这里就不会有新条目。"
+  pose="spark"
+  updated={entries[0].date}
+>
+  <ol class="timeline" style="padding-left:0">
+    {entries.map((e) => (
+      <li>
+        <time datetime={e.date}>{fmtDate(e.date)}</time>
+        <h2 style="font-size:19px;margin:6px 0 8px">{e.title}</h2>
+        <ul>{e.items.map((x) => <li>{x}</li>)}</ul>
+      </li>
+    ))}
+  </ol>
+</InfoPage>

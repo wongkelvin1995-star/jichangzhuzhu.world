@@ -1,0 +1,308 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import Logo from '../../components/Logo.astro';
+import AuthorCard from '../../components/AuthorCard.astro';
+import { BRANDS, SPEED, DATA_DATE, DIMENSIONS, PERIOD_LABEL, PERIOD_ORDER, dim, yuan, perGB, unitLabel, factLine, AFF_REL, type Brand } from '../../lib/providers';
+import { DISCLOSURE_TEXT, fmtDate } from '../../lib/site';
+import { websiteNode, orgNode, breadcrumbNode, webPageNode } from '../../lib/schema';
+
+export function getStaticPaths() {
+  return BRANDS.map((b) => ({ params: { slug: b.slug }, props: { b } }));
+}
+interface Props { b: Brand }
+const { b } = Astro.props;
+const path = `/providers/${b.slug}/`;
+// 页面更新日期：只有本品牌资料内容相对上一版确有改动（revisedOn）时才跟着变；仅资料库章节日期变化不算页面更新
+const updated = b.revisedOn && b.revisedOn > '2026-12-12' ? b.revisedOn : '2026-12-12';
+const title = `${b.name}机场怎么样？资料档案与套餐价格`;
+const h1 = `${b.displayName}资料档案：套餐价格、线路节点、客户端与运营记录`;
+const fl = factLine(b);
+const description = `${b.name}机场资料档案（资料时间${b.dataDate}）${fl ? `：${fl}` : ''}。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。`;
+
+const periodic = b.plans.filter((p) => p.metrics.kind === 'periodic');
+const packs = b.plans.filter((p) => p.metrics.kind === 'pack');
+const custom = b.plans.filter((p) => p.metrics.kind === 'custom');
+const periodCols = PERIOD_ORDER.filter((k) => periodic.some((p) => (p.prices as Record<string, number>)[k] != null));
+const price = (p: (typeof b.plans)[number], k: string) => (p.prices as Record<string, number | string | undefined>)[k];
+const pg = (p: (typeof b.plans)[number], k: string) => (p.metrics.perGB as Record<string, number | undefined>)[k];
+
+// 34 家横向位置（只做数值排序，不做评价）
+const n = BRANDS.length;
+const rankOf = (val: number | undefined, arr: (number | undefined)[]) => (val == null ? null : arr.filter((x) => x != null && x < val).length + 1);
+const perGBRank = rankOf(b.summary.minPerGBYear?.value, BRANDS.map((x) => x.summary.minPerGBYear?.value));
+const entryRank = rankOf(b.summary.entry?.price, BRANDS.map((x) => x.summary.entry?.price));
+const similar = BRANDS.filter((x) => x.slug !== b.slug && x.summary.minPerGBYear && b.summary.minPerGBYear)
+  .sort((x, y) => Math.abs(x.summary.minPerGBYear!.value - b.summary.minPerGBYear!.value) - Math.abs(y.summary.minPerGBYear!.value - b.summary.minPerGBYear!.value))
+  .slice(0, 4);
+const latency = SPEED.latency.find((r) => r.slug === b.slug);
+const images = SPEED.images.filter((i) => i.slug === b.slug);
+const sub = (re: RegExp) => b.clientNotes.find((x) => re.test(x));
+const otherNotes = b.clientNotes;
+
+const crumbs = [{ name: '首页', href: '/' }, { name: '机场品牌大全', href: '/providers/' }, { name: b.name, href: path }];
+const jsonld = [
+  websiteNode(),
+  orgNode(),
+  webPageNode(path, `${title} - 机场猪猪`, description, 'WebPage', {
+    dateModified: updated,
+    about: { '@type': 'Organization', name: b.name, ...(b.nameEn ? { alternateName: b.nameEn } : {}) },
+  }),
+  breadcrumbNode(path, crumbs),
+];
+const v = (x: string | null | undefined) => x || '未公开';
+// 第三方来源只显示地址，不转引对方标题（标题里可能含有本站不使用的说法）
+const srcLabel = (u: string) => { try { const x = new URL(u); return (x.host + x.pathname).replace(/\/$/, ''); } catch { return u; } };
+---
+<Base title={title} description={description} path={path} jsonld={jsonld} lastmod={updated}>
+  <div class="pagehead">
+    <div class="wrap">
+      <Crumbs items={crumbs} />
+      <div class="profile-head" style="margin-top:12px">
+        <Logo brand={b} size="lg" />
+        <div>
+          <span class="eyebrow">品牌资料档案 · 资料库第 {b.order} 家{b.editorRank ? ` · 年度编辑推荐第 ${b.editorRank} 位` : ''}</span>
+          <h1 style="margin-top:6px">{h1}</h1>
+        </div>
+      </div>
+      {b.positioning && <p class="lede" style="margin-top:10px"><strong>品牌自述定位：</strong>{b.positioning}</p>}
+      <p class="byline"><span>整理：<a href="/author/kelvin/" rel="author">凯文</a></span><span>资料时间：{b.dataDate}</span><span>页面更新：<time datetime={updated}>{fmtDate(updated)}</time></span><span>资料状态：{b.dataStatus}</span></p>
+      <div class="notice notice--disclosure" role="note" style="margin:14px 0 0"><p><strong>{DISCLOSURE_TEXT}</strong></p></div>
+      <div class="profile-cta">
+        <a class="btn btn--primary" href={b.affLink} rel={AFF_REL} target="_blank">访问{b.name}官网（推广链接）</a>
+        <a class="btn btn--ghost" href="#plans">先看套餐价格</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap" style="padding-top:24px;padding-bottom:56px">
+    <div class="notice notice--soft" role="note"><p>本页内容来自用户提供的品牌资料库（{b.dataDate}），本站没有自行购买测试，也没有向品牌方单独核实；价格与政策以官网结算页和条款原文为准。请遵守所在地法律法规及相关服务条款。</p></div>
+
+    <section id="facts" class="anchor-target" style="padding:8px 0 24px">
+      <h2>基本资料</h2>
+      <dl class="facts">
+        <div><dt>中文名</dt><dd>{b.displayName}</dd></div>
+        <div><dt>英文名</dt><dd>{v(b.nameEn)}</dd></div>
+        <div><dt>成立时间</dt><dd>{v(b.founded)}</dd></div>
+        <div><dt>线路类型</dt><dd>{v(b.lineType)}</dd></div>
+        <div><dt>节点数量</dt><dd>{b.nodeCount ? `${b.nodeCount} 个` : '未公开'}{b.nodeNote ? `（${b.nodeNote}）` : ''}</dd></div>
+        <div><dt>覆盖地区</dt><dd>{b.regions.length ? b.regions.join('、') : '未公开'}</dd></div>
+        <div><dt>协议</dt><dd>{b.protocols.length ? b.protocols.join('、') : '未公开'}</dd></div>
+        <div><dt>流量倍率</dt><dd>{v(b.multiplier)}</dd></div>
+        <div><dt>设备数</dt><dd>{v(b.devices)}</dd></div>
+        <div><dt>支持系统</dt><dd>{v(b.platforms)}</dd></div>
+        <div><dt>付款方式</dt><dd>{v(b.payment)}</dd></div>
+        <div><dt>客服渠道</dt><dd>{v(b.support)}{b.supportHours ? `；${b.supportHours}` : ''}</dd></div>
+        <div><dt>试用</dt><dd>{v(b.trial)}</dd></div>
+        <div><dt>退款</dt><dd>{v(b.refund)}</dd></div>
+      </dl>
+      {b.missingFields.length > 0 && <p class="small muted" style="margin-top:10px">资料库中缺少：{b.missingFields.join('、')}。这些字段显示为“未公开”，本站不做推测。</p>}
+    </section>
+
+    <section id="plans" class="anchor-target" style="padding:24px 0">
+      <h2>{b.name}套餐价格</h2>
+      <p>以下为品牌标价（不含优惠码），资料时间 {b.dataDate}，与资料库原文逐项核对一致。{b.discountRules && <>长周期折扣：{b.discountRules}。</>}</p>
+      {periodic.length > 0 && (
+        <div class="table-wrap" tabindex="0" role="region" aria-label={`${b.name}周期套餐价格`}>
+          <table class="data">
+            <caption>周期套餐：流量{periodic.map((p) => unitLabel(p.trafficUnit)).filter((x, i, a) => a.indexOf(x) === i).join(' / ')}，价格单位为元。</caption>
+            <thead><tr><th>套餐</th><th class="num">流量</th>{periodCols.map((k) => <th class="num">{PERIOD_LABEL[k]}</th>)}</tr></thead>
+            <tbody>
+              {periodic.map((p) => (
+                <tr>
+                  <td>{p.name}{p.group !== '周期套餐' && <span class="tag" style="margin-left:6px">{p.group}</span>}{p.note && <><br /><span class="small muted">{p.note}</span></>}</td>
+                  <td class="num">{p.trafficGB} GB</td>
+                  {periodCols.map((k) => <td class="num">{price(p, k) != null ? yuan(price(p, k) as number) : '—'}</td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      {periodic.length > 0 && (
+        <div class="table-wrap" tabindex="0" role="region" aria-label={`${b.name}周期套餐成本换算`} style="margin-top:14px">
+          <table class="data">
+            <caption>成本换算：年付折月价 = 年付 ÷ 12；每 GB 成本 = 对应周期金额 ÷ 对应周期流量（按每月或每 30 天一个周期计）。</caption>
+            <thead><tr><th>套餐</th><th class="num">月付每 GB</th><th class="num">年付折月价</th><th class="num">年付每 GB</th></tr></thead>
+            <tbody>
+              {periodic.map((p) => (
+                <tr><td>{p.name}</td><td class="num">{perGB(pg(p, 'month'))}</td><td class="num">{yuan(p.metrics.yearMonthly)}</td><td class="num">{perGB(pg(p, 'year'))}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      {packs.length > 0 && (
+        <>
+          <h3 style="margin-top:22px">流量包</h3>
+          <div class="table-wrap" tabindex="0" role="region" aria-label={`${b.name}流量包价格`}>
+            <table class="data">
+              <caption>流量包为一次性流量，用完为止；每 GB 成本 = 价格 ÷ 总流量。</caption>
+              <thead><tr><th>流量包</th><th class="num">总流量</th><th class="num">价格</th><th class="num">每 GB</th><th>说明</th></tr></thead>
+              <tbody>{packs.map((p) => <tr><td>{p.name}{p.group !== '不限时流量包' && <span class="tag" style="margin-left:6px">{p.group}</span>}</td><td class="num">{p.trafficGB} GB</td><td class="num">{yuan(price(p, 'once') as number)}</td><td class="num">{perGB(pg(p, 'once'))}</td><td>{p.note ?? '—'}</td></tr>)}</tbody>
+            </table>
+          </div>
+        </>
+      )}
+      {custom.length > 0 && (
+        <>
+          <h3 style="margin-top:22px">独享与定制方案</h3>
+          <ul class="list-check">{custom.map((p) => <li><strong>{p.name}</strong>（{p.group}）：{typeof p.trafficGB === 'number' ? `${p.trafficGB} GB · ` : ''}{Object.entries(p.prices).map(([k, x]) => `${PERIOD_LABEL[k] ?? k} ${typeof x === 'number' ? yuan(x) : x}`).join('、')}{p.note ? `；${p.note}` : ''}</li>)}</ul>
+          <p class="small muted">定制方案按需求报价，不参与每 GB 成本比较。</p>
+        </>
+      )}
+      {b.trafficRules.length > 0 && (<><h3 style="margin-top:22px">流量规则</h3><ul class="list-check">{b.trafficRules.map((t) => <li>{t}</li>)}</ul></>)}
+      {b.coupon && (
+        <>
+          <h3 style="margin-top:22px">优惠码（品牌资料）</h3>
+          <dl class="facts">
+            <div><dt>优惠码</dt><dd>{b.coupon.code}（{b.coupon.discount}）</dd></div>
+            <div><dt>适用</dt><dd>{v(b.coupon.appliesTo)}</dd></div>
+            <div><dt>不适用</dt><dd>{v(b.coupon.excludes)}</dd></div>
+            <div><dt>使用方式</dt><dd>{v(b.coupon.howTo)}</dd></div>
+          </dl>
+        </>
+      )}
+    </section>
+
+    <section id="cost" class="anchor-target" style="padding:24px 0">
+      <h2>成本摘要与横向位置</h2>
+      <dl class="kv">
+        <div><dt>最低单次支付</dt><dd>{b.summary.entry ? `${yuan(b.summary.entry.price)}（${b.summary.entry.plan} · ${b.summary.entry.periodLabel}）` : '—'}</dd></div>
+        <div><dt>最低月付</dt><dd>{b.summary.minMonthly ? `${yuan(b.summary.minMonthly.price)} / ${b.summary.minMonthly.trafficGB} GB` : '—'}</dd></div>
+        <div><dt>年付折月最低</dt><dd>{b.summary.minYearMonthly ? `${yuan(b.summary.minYearMonthly.price)}（${b.summary.minYearMonthly.plan}）` : '—'}</dd></div>
+        <div><dt>年付每 GB 最低</dt><dd>{b.summary.minPerGBYear ? `${perGB(b.summary.minPerGBYear.value)}（${b.summary.minPerGBYear.plan}）` : '—'}</dd></div>
+        <div><dt>流量包每 GB 最低</dt><dd>{perGB(b.summary.minPackPerGB?.value)}</dd></div>
+      </dl>
+      <p>在本站收录的 {n} 家品牌中，{b.name}的年付每 GB 最低成本{perGBRank ? <>从低到高排第 <strong>{perGBRank}</strong> 位</> : '无法比较'}，最低单次支付{entryRank ? <>从低到高排第 <strong>{entryRank}</strong> 位</> : '无法比较'}（并列按同一名次计）。排序只比较数字，不代表服务质量。完整比较见<a href="/pricing/">机场价格</a>。</p>
+    </section>
+
+    <section id="network" class="anchor-target" style="padding:24px 0">
+      <h2>线路、节点与解锁说明（品牌宣称）</h2>
+      <ul class="list-check">
+        <li>线路：{v(b.lineType)}</li>
+        <li>节点：{b.nodeCount ? `${b.nodeCount} 个` : '未公开'}，地区：{b.regions.length ? b.regions.join('、') : '未公开'}</li>
+        {b.streaming && <li>流媒体：{b.streaming}</li>}
+        {b.ai && <li>AI 工具：{b.ai}</li>}
+        {b.unlockCaveat && <li>品牌说明：{b.unlockCaveat}</li>}
+      </ul>
+      <p class="small muted">以上均为品牌资料中的说法，本站未做解锁或线路验证。专线名词的含义见<a href="/network/dedicated-lines/">IPLC / IEPL 专线</a>。</p>
+    </section>
+
+    <section id="clients" class="anchor-target" style="padding:24px 0">
+      <h2>客户端与订阅</h2>
+      <p>支持系统：{v(b.platforms)}</p>
+      {otherNotes.length > 0 && <ul class="list-check">{otherNotes.map((x) => <li>{x}</li>)}</ul>}
+      <p class="small muted">客户端资料照录品牌公开说明，本站没有做导入验证。{sub(/订阅/) ? '订阅链接相当于账号凭据，请勿截图外传。' : ''}客户端的区别见<a href="/clients/">代理客户端知识</a>，订阅相关问题见<a href="/subscription/">第三方订阅链接</a>。</p>
+    </section>
+
+    <section id="tests" class="anchor-target" style="padding:24px 0">
+      <h2>测速与延迟资料</h2>
+      {b.tests.length === 0 && !latency && <p>资料库中没有{b.name}的测速或延迟记录。本站不会为缺少资料的品牌补写测速结果。</p>}
+      {b.tests.length > 0 && (
+        <ul class="dimlist">
+          {b.tests.map((t) => (
+            <li>
+              <p style="margin:0"><strong>{t.label}</strong> <span class="tag tag--sun tag--wrap">{t.source.text}</span></p>
+              <p class="small" style="margin:6px 0 0">日期：{t.date}{t.timeWindow ? ` · 时段：${t.timeWindow}` : ''}{t.location ? ` · 地点：${t.location}` : ''}</p>
+              {t.content && <p class="small muted" style="margin:4px 0 0">口径：{t.content}</p>}
+              <p style="margin:6px 0 0">{t.headline}</p>
+            </li>
+          ))}
+        </ul>
+      )}
+      {latency && (
+        <div class="table-wrap" tabindex="0" role="region" aria-label="分地区延迟（品牌方提供）" style="margin-top:14px">
+          <table class="data">
+            <caption>{latency.date} {latency.timeWindow}，{latency.metric}；{latency.status}。</caption>
+            <thead><tr><th>地区</th><th class="num">节点</th><th class="num">响应</th><th class="num">平均</th><th class="num">最低</th><th class="num">最高</th></tr></thead>
+            <tbody>{latency.regions.map((r) => <tr><td>{r.region}</td><td class="num">{r.nodes}</td><td class="num">{r.responded}</td><td class="num">{r.avg ?? '—'} ms</td><td class="num">{r.min ?? '—'}</td><td class="num">{r.max ?? '—'}</td></tr>)}</tbody>
+          </table>
+        </div>
+      )}
+      {images.map((img) => (
+        <figure class="speedfig">
+          <img src={img.file} alt={img.alt} width={img.width} height={img.height} loading="lazy" decoding="async" />
+          <figcaption>{img.caption}</figcaption>
+        </figure>
+      ))}
+      <p class="small muted" style="margin-top:12px">单次记录只代表当次、当地、当时段的结果，不能证明长期稳定，也不能和其他品牌的截图直接比较。读图方法见<a href="/articles/read-latency-screenshots/">节点延迟截图怎么读</a>。</p>
+    </section>
+
+    <section id="scores" class="anchor-target" style="padding:24px 0">
+      <h2>分维度评分</h2>
+      <p>按<a href="/assessment/">机场综合评分</a>公开的规则计算。七个维度未全部完成评估前，总分显示 <span class="pending">{b.scores.totalLabel}</span>。</p>
+      <ul class="dimlist">
+        {DIMENSIONS.map((d) => {
+          const x = dim(b, d.key);
+          return (
+            <li>
+              <p style="margin:0;display:flex;justify-content:space-between;gap:12px"><strong>{d.name}</strong><span>{x.status === 'scored' ? <strong>{x.score} / {d.max}</strong> : <span class="pending">待评价</span>}</span></p>
+              {x.status === 'scored' ? (
+                <ul>{x.parts?.map((p) => <li>{p.label}：{p.score}/{p.max}</li>)}{x.basis && <li>依据：{x.basis}</li>}</ul>
+              ) : (
+                <p class="small muted" style="margin:4px 0 0">{x.reason}</p>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+
+    {(b.strengths.length > 0 || b.suitableFor.length > 0 || b.limitations.length > 0) && (
+      <section id="brand-claims" class="anchor-target" style="padding:24px 0">
+        <h2>品牌自述的优势、适合人群与限制</h2>
+        <div class="split">
+          {b.strengths.length > 0 && <div class="panel"><h3>品牌自述优势</h3><ul class="list-check">{b.strengths.map((s) => <li>{s}</li>)}</ul></div>}
+          <div class="panel">
+            {b.suitableFor.length > 0 && <><h3>品牌资料中的适合人群</h3><p>{b.suitableFor.join('、')}</p></>}
+            {b.limitations.length > 0 && <><h3>资料中写明的限制</h3><ul class="list-check">{b.limitations.map((s) => <li>{s}</li>)}</ul></>}
+          </div>
+        </div>
+      </section>
+    )}
+
+    <section id="operations" class="anchor-target" style="padding:24px 0">
+      <h2>运营与风险记录</h2>
+      {b.riskRecords.length === 0 ? (
+        <p>本站 2026-12-12 整理的公开风险资料中，暂无与{b.name}同名的记录。没有记录不等于没有风险：建议先月付、保存付款凭证，并只从官网进入。判断方法见<a href="/security/provider-risk/">跑路机场</a>。</p>
+      ) : (
+        b.riskRecords.map((r) => (
+          <div class="notice notice--warn" role="note">
+            <p><strong>{r.name}：{r.eventType}（{r.eventDate}，证据等级：{r.evidenceLevel}）</strong></p>
+            {r.laterStatus && <p>后续状态：{r.laterStatus}</p>}
+            {r.identityRisk && <p>名称与域名：{r.identityRisk}</p>}
+            {r.notes && <p>本站判断：{r.notes}</p>}
+            <p>来源：{r.sources.map((s, i) => <>{i > 0 && '；'}<a href={s.url} rel="nofollow noopener" target="_blank">{srcLabel(s.url)}</a>（{s.type === 'github_issue' ? 'GitHub 反馈' : s.type === 'official' ? '官方公告' : '社区页面'}，{s.date}）</>)}</p>
+          </div>
+        ))
+      )}
+    </section>
+
+    {similar.length > 0 && (
+      <section id="similar" class="anchor-target" style="padding:24px 0">
+        <h2>年付每 GB 成本相近的品牌</h2>
+        <ul class="brandgrid" role="list">
+          {similar.map((x) => (
+            <li class="brandcard">
+              <div class="brandcard__head"><Logo brand={x} /><p class="brandcard__name" style="font-weight:800"><a href={`/providers/${x.slug}/`}>{x.displayName}</a></p></div>
+              <p class="brandcard__facts">年付每 GB 最低 {perGB(x.summary.minPerGBYear?.value)} · {factLine(x)}</p>
+            </li>
+          ))}
+        </ul>
+        <p style="margin-top:14px">按编辑推荐顺序与分维度评分比较，请看<a href="/recommend/">国内机场推荐</a>。</p>
+      </section>
+    )}
+
+    <section id="sources" class="anchor-target" style="padding:24px 0">
+      <h2>资料来源与更正</h2>
+      <ul class="list-check">
+        <li>品牌资料：用户提供的《机场资料库（34 家）》，本品牌资料更新于 {b.dataDate}{b.checkedOn && <>（资料库标注的核对日期 {b.checkedOn}，不是本站核实）</>}；价格与资料库原文逐项核对{b.crosschecked ? '一致' : '存在差异（见项目报告）'}。</li>
+        <li>测速与延迟：品牌方提供或资料库登记，本站未核实。</li>
+        <li>风险资料：本站 2026-12-12 整理的公开来源，附原始链接。</li>
+        <li>发现资料错误或品牌信息变化，请通过<a href="/contact/">联系与纠错</a>告诉我们；编辑规则见<a href="/editorial-policy/">编辑政策</a>。</li>
+      </ul>
+    </section>
+    <AuthorCard />
+  </div>
+</Base>

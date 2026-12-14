@@ -1,0 +1,26 @@
+---
+import { FOOTER_GROUPS, SITE, AUTHOR } from '../lib/site';
+const year = 2026;
+---
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__about">
+        <p style="font-weight:800;font-size:18px;margin-bottom:6px">{SITE.name} · {SITE.nameEn}</p>
+        <p class="muted" style="margin-bottom:8px">{SITE.slogan}</p>
+        <p class="small">原创文章与网络知识专题门户。作者与编辑：<a href={AUTHOR.url}>凯文</a>。资料有误或已过期，欢迎通过<a href="/contact/">联系与纠错</a>页面告诉我们。</p>
+      </div>
+      {FOOTER_GROUPS.map((g) => (
+        <nav aria-label={g.title}>
+          <h2>{g.title}</h2>
+          <ul>{g.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+        </nav>
+      ))}
+    </div>
+    <div class="footer__legal">
+      <p style="margin:0 0 6px">{SITE.disclaimer} 推广链接均带有 rel="sponsored nofollow" 标记并在页面披露；品牌资料时间以各页面标注为准，价格以品牌官网结算页为准。</p>
+      <p style="margin:0 0 6px">请遵守所在地法律法规及相关服务条款。本站内容仅供网络知识学习与资料比较参考，不构成任何服务承诺。</p>
+      <p style="margin:0">© {year} {SITE.name} jichangzhuzhu.world · 原创猪猪吉祥物与插画由本站绘制</p>
+    </div>
+  </div>
+</footer>

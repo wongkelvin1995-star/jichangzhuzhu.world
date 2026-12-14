@@ -1,0 +1,24 @@
+---
+import { BRANDS, DATA_DATE } from '../../lib/providers';
+const rows = [...BRANDS].sort((a, b) => a.order - b.order);
+const count = (t: string) => rows.filter((b) => b.lineTags.includes(t)).length;
+---
+<section class="anchor-target" id="provider-lines" aria-labelledby="lines-h">
+  <h2 id="lines-h">已收录品牌声明的线路类型（品牌宣称）</h2>
+  <p>资料时间 {DATA_DATE}。下表只转写各品牌资料中的线路描述，属于品牌宣称，本站没有核实线路的实际走向。统计：描述中含 IEPL 的 {count('IEPL')} 家、含 IPLC 的 {count('IPLC')} 家、提到 BGP 的 {count('BGP')} 家（一家可同时出现多种）。</p>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="品牌线路类型表">
+    <table class="data">
+      <thead><tr><th>品牌</th><th>线路描述（原文）</th><th>识别标签</th><th>协议</th></tr></thead>
+      <tbody>
+        {rows.map((b) => (
+          <tr>
+            <td class="nowrap"><a href={`/providers/${b.slug}/`}>{b.displayName}</a></td>
+            <td>{b.lineType ?? <span class="pending">暂无资料</span>}</td>
+            <td>{b.lineTags.length ? b.lineTags.map((t) => <span class="tag">{t}</span>) : '—'}</td>
+            <td>{b.protocols.length ? b.protocols.join('、') : <span class="pending">未公开</span>}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</section>

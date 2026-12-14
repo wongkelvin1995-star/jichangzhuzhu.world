@@ -1,0 +1,7 @@
+{
+  "host": "jichangzhuzhu.world",
+  "key": "95128223941b44101d9729c80167403b",
+  "keyLocation": "https://jichangzhuzhu.world/95128223941b44101d9729c80167403b.txt",
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "note": "只提交内容真实变化的 URL；提交记录写入 reports/indexnow-log.json。IndexNow 只是通知搜索引擎，不保证收录或排名。"
+}

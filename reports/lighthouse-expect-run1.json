@@ -1,0 +1,1048 @@
+{
+ "testedAt": "2026-12-12T14:11:27.876Z",
+ "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+ "lighthouse": "13.8.0",
+ "environment": "本机静态服务（无 CDN、无压缩、HTTP/1.1），Lighthouse 默认模拟限速",
+ "results": [
+  {
+   "formFactor": "mobile",
+   "path": "/articles/cost-per-gb/",
+   "scores": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "FCP": "1.4 s",
+    "LCP": "1.4 s",
+    "TBT": "70 ms",
+    "CLS": "0",
+    "SI": "1.4 s"
+   },
+   "failed": [
+    {
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "score": 0.89,
+     "displayValue": "130 ms"
+    },
+    {
+     "id": "unused-css-rules",
+     "title": "Reduce unused CSS",
+     "score": 0.5,
+     "displayValue": "Est savings of 17 KiB"
+    },
+    {
+     "id": "bf-cache",
+     "title": "Page prevented back/forward cache restoration",
+     "score": 0,
+     "displayValue": "2 failure reasons"
+    },
+    {
+     "id": "document-latency-insight",
+     "title": "Document request latency",
+     "score": 0.5,
+     "displayValue": "Est savings of 35 KiB"
+    }
+   ],
+   "detail": {
+    "a11y": {},
+    "bootup": [
+     {
+      "url": "/articles/cost-per-gb/",
+      "total": 1272,
+      "scripting": 12
+     },
+     {
+      "url": "Unattributable",
+      "total": 175,
+      "scripting": 3
+     }
+    ],
+    "mainthread": [
+     {
+      "group": "styleLayout",
+      "ms": 1047
+     },
+     {
+      "group": "other",
+      "ms": 329
+     },
+     {
+      "group": "paintCompositeRender",
+      "ms": 38
+     },
+     {
+      "group": "scriptEvaluation",
+      "ms": 16
+     },
+     {
+      "group": "parseHTML",
+      "ms": 15
+     },
+     {
+      "group": "scriptParseCompile",
+      "ms": 2
+     }
+    ],
+    "bfcache": [
+     "Pages whose main resource has cache-control:no-store can’t enter back/forward cache",
+     "Back/forward cache is disabled because some JavaScript network request received resource with Cache-Control: no-store header"
+    ]
+   }
+  },
+  {
+   "formFactor": "mobile",
+   "path": "/articles/what-is-jichang/",
+   "scores": {
+    "performance": 98,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "FCP": "1.5 s",
+    "LCP": "1.5 s",
+    "TBT": "140 ms",
+    "CLS": "0",
+    "SI": "1.5 s"
+   },
+   "failed": [
+    {
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "score": 0.04,
+     "displayValue": "590 ms"
+    },
+    {
+     "id": "unused-css-rules",
+     "title": "Reduce unused CSS",
+     "score": 0.5,
+     "displayValue": "Est savings of 17 KiB"
+    },
+    {
+     "id": "bf-cache",
+     "title": "Page prevented back/forward cache restoration",
+     "score": 0,
+     "displayValue": "2 failure reasons"
+    },
+    {
+     "id": "document-latency-insight",
+     "title": "Document request latency",
+     "score": 0.5,
+     "displayValue": "Est savings of 34 KiB"
+    }
+   ],
+   "detail": {
+    "a11y": {},
+    "bootup": [
+     {
+      "url": "/articles/what-is-jichang/",
+      "total": 1495,
+      "scripting": 43
+     },
+     {
+      "url": "Unattributable",
+      "total": 311,
+      "scripting": 4
+     }
+    ],
+    "mainthread": [
+     {
+      "group": "styleLayout",
+      "ms": 1263
+     },
+     {
+      "group": "other",
+      "ms": 414
+     },
+     {
+      "group": "paintCompositeRender",
+      "ms": 65
+     },
+     {
+      "group": "scriptEvaluation",
+      "ms": 47
+     },
+     {
+      "group": "parseHTML",
+      "ms": 16
+     },
+     {
+      "group": "scriptParseCompile",
+      "ms": 2
+     }
+    ],
+    "bfcache": [
+     "Pages whose main resource has cache-control:no-store can’t enter back/forward cache",
+     "Back/forward cache is disabled because some JavaScript network request received resource with Cache-Control: no-store header"
+    ]
+   }
+  },
+  {
+   "formFactor": "mobile",
+   "path": "/knowledge/dns/",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "FCP": "1.5 s",
+    "LCP": "1.5 s",
+    "TBT": "30 ms",
+    "CLS": "0",
+    "SI": "1.5 s"
+   },
+   "failed": [
+    {
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "score": 0.04,
+     "displayValue": "590 ms"
+    },
+    {
+     "id": "unused-css-rules",
+     "title": "Reduce unused CSS",
+     "score": 0.5,
+     "displayValue": "Est savings of 18 KiB"
+    },
+    {
+     "id": "bf-cache",
+     "title": "Page prevented back/forward cache restoration",
+     "score": 0,
+     "displayValue": "2 failure reasons"
+    },
+    {
+     "id": "document-latency-insight",
+     "title": "Document request latency",
+     "score": 0.5,
+     "displayValue": "Est savings of 35 KiB"
+    }
+   ],
+   "detail": {
+    "a11y": {},
+    "bootup": [
+     {
+      "url": "/knowledge/dns/",
+      "total": 1417,
+      "scripting": 13
+     },
+     {
+      "url": "Unattributable",
+      "total": 164,
+      "scripting": 0
+     }
+    ],
+    "mainthread": [
+     {
+      "group": "styleLayout",
+      "ms": 1195
+     },
+     {
+      "group": "other",
+      "ms": 198
+     },
+     {
+      "group": "paintCompositeRender",
+      "ms": 158
+     },
+     {
+      "group": "parseHTML",
+      "ms": 15
+     },
+     {
+      "group": "scriptEvaluation",
+      "ms": 13
+     },
+     {
+      "group": "scriptParseCompile",
+      "ms": 3
+     }
+    ],
+    "bfcache": [
+     "Pages whose main resource has cache-control:no-store can’t enter back/forward cache",
+     "Back/forward cache is disabled because some JavaScript network request received resource with Cache-Control: no-store header"
+    ]
+   }
+  },
+  {
+   "formFactor": "mobile",
+   "path": "/clients/clash/",
+   "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "FCP": "1.4 s",
+    "LCP": "1.4 s",
+    "TBT": "190 ms",
+    "CLS": "0",
+    "SI": "1.4 s"
+   },
+   "failed": [
+    {
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "score": 0.06,
+     "displayValue": "540 ms"
+    },
+    {
+     "id": "unused-css-rules",
+     "title": "Reduce unused CSS",
+     "score": 0.5,
+     "displayValue": "Est savings of 17 KiB"
+    },
+    {
+     "id": "bf-cache",
+     "title": "Page prevented back/forward cache restoration",
+     "score": 0,
+     "displayValue": "2 failure reasons"
+    },
+    {
+     "id": "document-latency-insight",
+     "title": "Document request latency",
+     "score": 0.5,
+     "displayValue": "Est savings of 36 KiB"
+    }
+   ],
+   "detail": {
+    "a11y": {},
+    "bootup": [
+     {
+      "url": "/clients/clash/",
+      "total": 1388,
+      "scripting": 13
+     },
+     {
+      "url": "Unattributable",
+      "total": 333,
+      "scripting": 3
+     }
+    ],
+    "mainthread": [
+     {
+      "group": "styleLayout",
+      "ms": 1162
+     },
+     {
+      "group": "other",
+      "ms": 454
+     },
+     {
+      "group": "paintCompositeRender",
+      "ms": 68
+     },
+     {
+      "group": "parseHTML",
+      "ms": 18
+     },
+     {
+      "group": "scriptEvaluation",
+      "ms": 17
+     },
+     {
+      "group": "scriptParseCompile",
+      "ms": 2
+     }
+    ],
+    "bfcache": [
+     "Pages whose main resource has cache-control:no-store can’t enter back/forward cache",
+     "Back/forward cache is disabled because some JavaScript network request received resource with Cache-Control: no-store header"
+    ]
+   }
+  },
+  {
+   "formFactor": "mobile",
+   "path": "/recommend/",
+   "scores": {
+    "performance": 97,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "FCP": "1.9 s",
+    "LCP": "1.9 s",
+    "TBT": "130 ms",
+    "CLS": "0",
+    "SI": "1.9 s"
+   },
+   "failed": [
+    {
+     "id": "first-contentful-paint",
+     "title": "First Contentful Paint",
+     "score": 0.86,
+     "displayValue": "1.9 s"
+    },
+    {
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "score": 0.01,
+     "displayValue": "730 ms"
+    },
+    {
+     "id": "mainthread-work-breakdown",
+     "title": "Minimize main-thread work",
+     "score": 0,
+     "displayValue": "2.1 s"
+    },
+    {
+     "id": "unused-css-rules",
+     "title": "Reduce unused CSS",
+     "score": 0.5,
+     "displayValue": "Est savings of 14 KiB"
+    },
+    {
+     "id": "bf-cache",
+     "title": "Page prevented back/forward cache restoration",
+     "score": 0,
+     "displayValue": "2 failure reasons"
+    },
+    {
+     "id": "document-latency-insight",
+     "title": "Document request latency",
+     "score": 0.5,
+     "displayValue": "Est savings of 88 KiB"
+    }
+   ],
+   "detail": {
+    "a11y": {},
+    "bootup": [
+     {
+      "url": "/recommend/",
+      "total": 1822,
+      "scripting": 18
+     },
+     {
+      "url": "Unattributable",
+      "total": 279,
+      "scripting": 4
+     }
+    ],
+    "mainthread": [
+     {
+      "group": "styleLayout",
+      "ms": 1542
+     },
+     {
+      "group": "other",
+      "ms": 438
+     },
+     {
+      "group": "paintCompositeRender",
+      "ms": 70
+     },
+     {
+      "group": "parseHTML",
+      "ms": 29
+     },
+     {
+      "group": "scriptEvaluation",
+      "ms": 23
+     },
+     {
+      "group": "scriptParseCompile",
+      "ms": 2
+     }
+    ],
+    "bfcache": [
+     "Pages whose main resource has cache-control:no-store can’t enter back/forward cache",
+     "Back/forward cache is disabled because some JavaScript network request received resource with Cache-Control: no-store header"
+    ]
+   }
+  },
+  {
+   "formFactor": "mobile",
+   "path": "/",
+   "scores": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "FCP": "1.5 s",
+    "LCP": "1.5 s",
+    "TBT": "110 ms",
+    "CLS": "0",
+    "SI": "1.6 s"
+   },
+   "failed": [
+    {
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "score": 0.06,
+     "displayValue": "540 ms"
+    },
+    {
+     "id": "unused-css-rules",
+     "title": "Reduce unused CSS",
+     "score": 0.5,
+     "displayValue": "Est savings of 14 KiB"
+    },
+    {
+     "id": "bf-cache",
+     "title": "Page prevented back/forward cache restoration",
+     "score": 0,
+     "displayValue": "2 failure reasons"
+    },
+    {
+     "id": "document-latency-insight",
+     "title": "Document request latency",
+     "score": 0.5,
+     "displayValue": "Est savings of 45 KiB"
+    }
+   ],
+   "detail": {
+    "a11y": {},
+    "bootup": [
+     {
+      "url": "/",
+      "total": 1371,
+      "scripting": 17
+     },
+     {
+      "url": "Unattributable",
+      "total": 269,
+      "scripting": 3
+     }
+    ],
+    "mainthread": [
+     {
+      "group": "styleLayout",
+      "ms": 1155
+     },
+     {
+      "group": "other",
+      "ms": 419
+     },
+     {
+      "group": "paintCompositeRender",
+      "ms": 23
+     },
+     {
+      "group": "parseHTML",
+      "ms": 21
+     },
+     {
+      "group": "scriptEvaluation",
+      "ms": 21
+     },
+     {
+      "group": "scriptParseCompile",
+      "ms": 2
+     }
+    ],
+    "bfcache": [
+     "Pages whose main resource has cache-control:no-store can’t enter back/forward cache",
+     "Back/forward cache is disabled because some JavaScript network request received resource with Cache-Control: no-store header"
+    ]
+   }
+  },
+  {
+   "formFactor": "desktop",
+   "path": "/articles/cost-per-gb/",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "FCP": "0.4 s",
+    "LCP": "0.4 s",
+    "TBT": "0 ms",
+    "CLS": "0",
+    "SI": "0.4 s"
+   },
+   "failed": [
+    {
+     "id": "unused-css-rules",
+     "title": "Reduce unused CSS",
+     "score": 0.5,
+     "displayValue": "Est savings of 17 KiB"
+    },
+    {
+     "id": "bf-cache",
+     "title": "Page prevented back/forward cache restoration",
+     "score": 0,
+     "displayValue": "2 failure reasons"
+    },
+    {
+     "id": "document-latency-insight",
+     "title": "Document request latency",
+     "score": 0.5,
+     "displayValue": "Est savings of 35 KiB"
+    }
+   ],
+   "detail": {
+    "a11y": {},
+    "bootup": [
+     {
+      "url": "/articles/cost-per-gb/",
+      "total": 304,
+      "scripting": 3
+     }
+    ],
+    "mainthread": [
+     {
+      "group": "styleLayout",
+      "ms": 246
+     },
+     {
+      "group": "other",
+      "ms": 67
+     },
+     {
+      "group": "paintCompositeRender",
+      "ms": 7
+     },
+     {
+      "group": "scriptEvaluation",
+      "ms": 4
+     },
+     {
+      "group": "parseHTML",
+      "ms": 4
+     },
+     {
+      "group": "scriptParseCompile",
+      "ms": 1
+     }
+    ],
+    "bfcache": [
+     "Pages whose main resource has cache-control:no-store can’t enter back/forward cache",
+     "Back/forward cache is disabled because some JavaScript network request received resource with Cache-Control: no-store header"
+    ]
+   }
+  },
+  {
+   "formFactor": "desktop",
+   "path": "/articles/what-is-jichang/",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "FCP": "0.4 s",
+    "LCP": "0.4 s",
+    "TBT": "0 ms",
+    "CLS": "0",
+    "SI": "0.4 s"
+   },
+   "failed": [
+    {
+     "id": "unused-css-rules",
+     "title": "Reduce unused CSS",
+     "score": 0.5,
+     "displayValue": "Est savings of 17 KiB"
+    },
+    {
+     "id": "bf-cache",
+     "title": "Page prevented back/forward cache restoration",
+     "score": 0,
+     "displayValue": "2 failure reasons"
+    },
+    {
+     "id": "document-latency-insight",
+     "title": "Document request latency",
+     "score": 0.5,
+     "displayValue": "Est savings of 34 KiB"
+    }
+   ],
+   "detail": {
+    "a11y": {},
+    "bootup": [
+     {
+      "url": "/articles/what-is-jichang/",
+      "total": 319,
+      "scripting": 3
+     }
+    ],
+    "mainthread": [
+     {
+      "group": "styleLayout",
+      "ms": 264
+     },
+     {
+      "group": "other",
+      "ms": 60
+     },
+     {
+      "group": "paintCompositeRender",
+      "ms": 13
+     },
+     {
+      "group": "parseHTML",
+      "ms": 4
+     },
+     {
+      "group": "scriptEvaluation",
+      "ms": 3
+     },
+     {
+      "group": "scriptParseCompile",
+      "ms": 0
+     }
+    ],
+    "bfcache": [
+     "Pages whose main resource has cache-control:no-store can’t enter back/forward cache",
+     "Back/forward cache is disabled because some JavaScript network request received resource with Cache-Control: no-store header"
+    ]
+   }
+  },
+  {
+   "formFactor": "desktop",
+   "path": "/knowledge/dns/",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "FCP": "0.4 s",
+    "LCP": "0.4 s",
+    "TBT": "0 ms",
+    "CLS": "0",
+    "SI": "0.4 s"
+   },
+   "failed": [
+    {
+     "id": "unused-css-rules",
+     "title": "Reduce unused CSS",
+     "score": 0.5,
+     "displayValue": "Est savings of 18 KiB"
+    },
+    {
+     "id": "bf-cache",
+     "title": "Page prevented back/forward cache restoration",
+     "score": 0,
+     "displayValue": "2 failure reasons"
+    },
+    {
+     "id": "document-latency-insight",
+     "title": "Document request latency",
+     "score": 0.5,
+     "displayValue": "Est savings of 35 KiB"
+    }
+   ],
+   "detail": {
+    "a11y": {},
+    "bootup": [
+     {
+      "url": "/knowledge/dns/",
+      "total": 348,
+      "scripting": 3
+     }
+    ],
+    "mainthread": [
+     {
+      "group": "styleLayout",
+      "ms": 324
+     },
+     {
+      "group": "other",
+      "ms": 45
+     },
+     {
+      "group": "paintCompositeRender",
+      "ms": 7
+     },
+     {
+      "group": "parseHTML",
+      "ms": 4
+     },
+     {
+      "group": "scriptEvaluation",
+      "ms": 3
+     },
+     {
+      "group": "scriptParseCompile",
+      "ms": 0
+     }
+    ],
+    "bfcache": [
+     "Pages whose main resource has cache-control:no-store can’t enter back/forward cache",
+     "Back/forward cache is disabled because some JavaScript network request received resource with Cache-Control: no-store header"
+    ]
+   }
+  },
+  {
+   "formFactor": "desktop",
+   "path": "/clients/clash/",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "FCP": "0.4 s",
+    "LCP": "0.4 s",
+    "TBT": "0 ms",
+    "CLS": "0",
+    "SI": "0.5 s"
+   },
+   "failed": [
+    {
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "score": 0.89,
+     "displayValue": "130 ms"
+    },
+    {
+     "id": "unused-css-rules",
+     "title": "Reduce unused CSS",
+     "score": 0.5,
+     "displayValue": "Est savings of 17 KiB"
+    },
+    {
+     "id": "bf-cache",
+     "title": "Page prevented back/forward cache restoration",
+     "score": 0,
+     "displayValue": "2 failure reasons"
+    },
+    {
+     "id": "document-latency-insight",
+     "title": "Document request latency",
+     "score": 0.5,
+     "displayValue": "Est savings of 36 KiB"
+    }
+   ],
+   "detail": {
+    "a11y": {},
+    "bootup": [
+     {
+      "url": "/clients/clash/",
+      "total": 334,
+      "scripting": 3
+     },
+     {
+      "url": "Unattributable",
+      "total": 87,
+      "scripting": 1
+     }
+    ],
+    "mainthread": [
+     {
+      "group": "styleLayout",
+      "ms": 281
+     },
+     {
+      "group": "other",
+      "ms": 119
+     },
+     {
+      "group": "paintCompositeRender",
+      "ms": 12
+     },
+     {
+      "group": "parseHTML",
+      "ms": 4
+     },
+     {
+      "group": "scriptEvaluation",
+      "ms": 4
+     },
+     {
+      "group": "scriptParseCompile",
+      "ms": 0
+     },
+     {
+      "group": "garbageCollection",
+      "ms": 0
+     }
+    ],
+    "bfcache": [
+     "Pages whose main resource has cache-control:no-store can’t enter back/forward cache",
+     "Back/forward cache is disabled because some JavaScript network request received resource with Cache-Control: no-store header"
+    ]
+   }
+  },
+  {
+   "formFactor": "desktop",
+   "path": "/recommend/",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "FCP": "0.6 s",
+    "LCP": "0.6 s",
+    "TBT": "0 ms",
+    "CLS": "0",
+    "SI": "0.6 s"
+   },
+   "failed": [
+    {
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "score": 0.57,
+     "displayValue": "230 ms"
+    },
+    {
+     "id": "unused-css-rules",
+     "title": "Reduce unused CSS",
+     "score": 0.5,
+     "displayValue": "Est savings of 15 KiB"
+    },
+    {
+     "id": "bf-cache",
+     "title": "Page prevented back/forward cache restoration",
+     "score": 0,
+     "displayValue": "2 failure reasons"
+    },
+    {
+     "id": "document-latency-insight",
+     "title": "Document request latency",
+     "score": 0.5,
+     "displayValue": "Est savings of 88 KiB"
+    },
+    {
+     "id": "image-delivery-insight",
+     "title": "Improve image delivery",
+     "score": 0.5,
+     "displayValue": "Est savings of 29 KiB"
+    }
+   ],
+   "detail": {
+    "a11y": {},
+    "bootup": [
+     {
+      "url": "/recommend/",
+      "total": 549,
+      "scripting": 5
+     },
+     {
+      "url": "Unattributable",
+      "total": 66,
+      "scripting": 1
+     }
+    ],
+    "mainthread": [
+     {
+      "group": "styleLayout",
+      "ms": 466
+     },
+     {
+      "group": "other",
+      "ms": 109
+     },
+     {
+      "group": "paintCompositeRender",
+      "ms": 26
+     },
+     {
+      "group": "parseHTML",
+      "ms": 8
+     },
+     {
+      "group": "scriptEvaluation",
+      "ms": 6
+     },
+     {
+      "group": "scriptParseCompile",
+      "ms": 0
+     }
+    ],
+    "bfcache": [
+     "Pages whose main resource has cache-control:no-store can’t enter back/forward cache",
+     "Back/forward cache is disabled because some JavaScript network request received resource with Cache-Control: no-store header"
+    ]
+   }
+  },
+  {
+   "formFactor": "desktop",
+   "path": "/",
+   "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+   },
+   "metrics": {
+    "FCP": "0.4 s",
+    "LCP": "0.4 s",
+    "TBT": "0 ms",
+    "CLS": "0",
+    "SI": "0.5 s"
+   },
+   "failed": [
+    {
+     "id": "max-potential-fid",
+     "title": "Max Potential First Input Delay",
+     "score": 0.74,
+     "displayValue": "180 ms"
+    },
+    {
+     "id": "unused-css-rules",
+     "title": "Reduce unused CSS",
+     "score": 0.5,
+     "displayValue": "Est savings of 15 KiB"
+    },
+    {
+     "id": "bf-cache",
+     "title": "Page prevented back/forward cache restoration",
+     "score": 0,
+     "displayValue": "2 failure reasons"
+    },
+    {
+     "id": "document-latency-insight",
+     "title": "Document request latency",
+     "score": 0.5,
+     "displayValue": "Est savings of 45 KiB"
+    }
+   ],
+   "detail": {
+    "a11y": {},
+    "bootup": [
+     {
+      "url": "/",
+      "total": 426,
+      "scripting": 4
+     }
+    ],
+    "mainthread": [
+     {
+      "group": "styleLayout",
+      "ms": 371
+     },
+     {
+      "group": "other",
+      "ms": 65
+     },
+     {
+      "group": "paintCompositeRender",
+      "ms": 12
+     },
+     {
+      "group": "parseHTML",
+      "ms": 6
+     },
+     {
+      "group": "scriptEvaluation",
+      "ms": 4
+     },
+     {
+      "group": "scriptParseCompile",
+      "ms": 0
+     }
+    ],
+    "bfcache": [
+     "Pages whose main resource has cache-control:no-store can’t enter back/forward cache",
+     "Back/forward cache is disabled because some JavaScript network request received resource with Cache-Control: no-store header"
+    ]
+   }
+  }
+ ]
+}

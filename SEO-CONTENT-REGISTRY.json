@@ -1,0 +1,2881 @@
+{
+ "site": "https://jichangzhuzhu.world",
+ "generatedAt": "2026-12-14T04:07:30.080Z",
+ "note": "由 scripts/gen-reports.mjs 根据 dist/ 生成；contentChars 对文章与专题为正文字数（汉字 + 英文词），其他页面为 <main> 文本的汉字与英文词数。",
+ "count": 92,
+ "byType": {
+  "首页": 1,
+  "站点信息页": 8,
+  "知识专题": 24,
+  "文章归档": 2,
+  "原创文章": 18,
+  "选购方法页": 3,
+  "品牌目录": 1,
+  "品牌档案": 34,
+  "国内机场推荐中心": 1
+ },
+ "pages": [
+  {
+   "url": "/",
+   "type": "首页",
+   "title": "机场推荐｜机场猪猪 - 好用的机场、性价比机场与原创网络知识分享",
+   "h1": "机场猪猪｜机场推荐、网络知识与优质机场选购指南",
+   "description": "机场猪猪专注于机场推荐、便宜机场、高性价比机场、品牌套餐分析及科学上网知识，持续分享机场选购指南、节点线路、客户端知识与原创网络技术文章。",
+   "primaryKeyword": "机场猪猪",
+   "keywords": [
+    "机场推荐",
+    "好用的机场",
+    "机场猪猪"
+   ],
+   "clusters": [
+    "国内机场推荐"
+   ],
+   "canonical": "https://jichangzhuzhu.world/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 4420,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "ItemList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/about/",
+   "type": "站点信息页",
+   "title": "关于机场猪猪：原创网络知识与机场资料博客 - 机场猪猪",
+   "h1": "关于机场猪猪｜一个把网络知识讲清楚、把机场资料摆明白的原创博客",
+   "description": "机场猪猪是凯文编辑的中文原创博客，整理网络基础知识、代理客户端、AI工具入口与机场品牌资料，所有数据注明来源与时间，推广链接明确披露。本站不是任何机场服务商的官方网站。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/about/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 767,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/ai/",
+   "type": "知识专题",
+   "title": "AI工具百科：官方入口、地区政策与隐私 - 机场猪猪",
+   "h1": "AI 助手怎样认准官方入口？账号、支持地区与隐私设置总览",
+   "description": "本站AI工具专题的导航页：汇总 ChatGPT、Claude、Gemini、DeepSeek 的开发方、官方入口与状态页（2026-12-12 核对），讲清怎样分辨官方网站与仿冒站，并说明账号规则、地区政策、隐私设置和网络故障分别在哪一页查看。",
+   "primaryKeyword": "AI工具",
+   "keywords": [
+    "AI工具",
+    "AI工具百科",
+    "AI工具官方入口",
+    "AI工具地区政策",
+    "AI工具隐私"
+   ],
+   "clusters": [
+    "AI工具"
+   ],
+   "canonical": "https://jichangzhuzhu.world/ai/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1059,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/ai.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "CollectionPage",
+    "BreadcrumbList",
+    "Article",
+    "ItemList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/ai/chatgpt/",
+   "type": "知识专题",
+   "title": "ChatGPT 是什么：官方入口与账号须知 - 机场猪猪",
+   "h1": "ChatGPT 使用须知：官网与 App 渠道、支持地区、隐私设置和故障排查",
+   "description": "ChatGPT 是 OpenAI 推出的对话式 AI 助手。本页依据 2026-12-12 核对的官方页面，整理它的官方网址与 App 渠道、官方描述的主要能力、支持国家和地区政策、数据控制与临时聊天等隐私设置，以及出现故障时该看哪个状态页。",
+   "primaryKeyword": "ChatGPT",
+   "keywords": [
+    "ChatGPT",
+    "ChatGPT是什么",
+    "ChatGPT官网",
+    "ChatGPT官方入口",
+    "ChatGPT支持地区",
+    "ChatGPT隐私设置",
+    "ChatGPT数据训练",
+    "ChatGPT临时聊天",
+    "ChatGPT账号共享"
+   ],
+   "clusters": [
+    "AI工具"
+   ],
+   "canonical": "https://jichangzhuzhu.world/ai/chatgpt/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2010,
+   "inboundPages": 9,
+   "ogImage": "https://jichangzhuzhu.world/images/og/ai-chatgpt.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 31
+  },
+  {
+   "url": "/ai/claude/",
+   "type": "知识专题",
+   "title": "Claude 是什么：官方入口与隐私设置 - 机场猪猪",
+   "h1": "Claude 使用须知：Anthropic 官方入口、支持地区政策与数据设置",
+   "description": "Claude 是 Anthropic 开发的 AI 助手。本页依据 2026-12-12 核对的官方页面，整理 claude.com 与 claude.ai 的关系、桌面与手机应用渠道、官方描述的主要能力、支持地区政策的适用对象、隐私政策与模型改进开关，以及故障时如何查看官方状态页。",
+   "primaryKeyword": "Claude",
+   "keywords": [
+    "Claude",
+    "Claude是什么",
+    "Claude官网",
+    "Claude支持地区",
+    "Claude隐私设置",
+    "Anthropic",
+    "Claude下载"
+   ],
+   "clusters": [
+    "AI工具"
+   ],
+   "canonical": "https://jichangzhuzhu.world/ai/claude/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1982,
+   "inboundPages": 8,
+   "ogImage": "https://jichangzhuzhu.world/images/og/ai-claude.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 32
+  },
+  {
+   "url": "/ai/deepseek/",
+   "type": "知识专题",
+   "title": "DeepSeek 是什么：官方渠道与数据设置 - 机场猪猪",
+   "h1": "DeepSeek 使用须知：深度求索的官方渠道、用户协议与隐私政策要点",
+   "description": "DeepSeek 是杭州深度求索人工智能基础技术研究有限公司运营的 AI 助手与 API 平台。本页依据 2026-12-12 核对的官方页面，整理官网、对话网页、手机与桌面客户端渠道，官方描述的能力，用户协议中的账号规定，隐私政策中的数据存储与训练退出设置，以及官方状态页。",
+   "primaryKeyword": "DeepSeek",
+   "keywords": [
+    "DeepSeek",
+    "DeepSeek是什么",
+    "DeepSeek官网",
+    "DeepSeek隐私政策",
+    "DeepSeek API",
+    "DeepSeek深度思考"
+   ],
+   "clusters": [
+    "AI工具"
+   ],
+   "canonical": "https://jichangzhuzhu.world/ai/deepseek/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1872,
+   "inboundPages": 5,
+   "ogImage": "https://jichangzhuzhu.world/images/og/ai-deepseek.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 34
+  },
+  {
+   "url": "/ai/gemini/",
+   "type": "知识专题",
+   "title": "Gemini 是什么：入口、地区与隐私要点 - 机场猪猪",
+   "h1": "Gemini 使用须知：Google 官方入口、可用地区、账号要求与历史记录设置",
+   "description": "Gemini 是 Google 推出的 AI 助手应用。本页依据 2026-12-12 核对的 Google 官方页面，整理网页与手机应用入口、官方描述的主要能力、账号类型与年龄要求、可用地区清单、隐私中心里的人工审核与历史记录设置，以及出现错误代码时去哪里查看。",
+   "primaryKeyword": "Gemini",
+   "keywords": [
+    "Gemini",
+    "Gemini是什么",
+    "Gemini官网",
+    "Gemini可用地区",
+    "Gemini隐私",
+    "Gemini登录要求"
+   ],
+   "clusters": [
+    "AI工具"
+   ],
+   "canonical": "https://jichangzhuzhu.world/ai/gemini/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1917,
+   "inboundPages": 6,
+   "ogImage": "https://jichangzhuzhu.world/images/og/ai-gemini.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 33
+  },
+  {
+   "url": "/ai/network-issues/",
+   "type": "知识专题",
+   "title": "AI网络问题排查：打不开与对话中断 - 机场猪猪",
+   "h1": "AI 服务打不开、对话中断或提示地区不可用？按顺序排查的思路",
+   "description": "整理AI网络问题的四种常见现象：页面打不开、对话中断、验证页反复出现、提示地区不可用，给出从官方状态页、本地网络与 DNS、浏览器扩展与缓存、代理规则到节点稳定性的排查顺序，并解释 IP 与账号环境的概念和必须遵守的服务条款边界。",
+   "primaryKeyword": "AI网络问题",
+   "keywords": [
+    "AI网络问题",
+    "ChatGPT打不开",
+    "Claude打不开",
+    "AI对话中断",
+    "AI工具地区限制",
+    "用AI需要什么网络"
+   ],
+   "clusters": [
+    "AI工具"
+   ],
+   "canonical": "https://jichangzhuzhu.world/ai/network-issues/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2194,
+   "inboundPages": 12,
+   "ogImage": "https://jichangzhuzhu.world/images/og/ai-network-issues.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 35
+  },
+  {
+   "url": "/articles/",
+   "type": "文章归档",
+   "title": "全部原创文章：网络知识与机场研究文章索引 - 机场猪猪",
+   "h1": "全部原创文章：机场猪猪历史文章索引",
+   "description": "机场猪猪全部原创文章的完整索引，共 18 篇，按发布时间排列，涵盖网络基础知识、节点与线路、客户端与订阅、套餐选购和网络安全，支持搜索与分类筛选。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/articles/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 1331,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "CollectionPage",
+    "BreadcrumbList",
+    "ItemList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/articles/cost-per-gb/",
+   "type": "原创文章",
+   "title": "每GB成本怎么算：周期套餐与流量包分开比 - 机场猪猪",
+   "h1": "机场每GB成本怎么算？计算口径、34 家年付每 GB 分布与流量包区间",
+   "description": "每GB成本是比较机场套餐标价的常用尺子，但周期套餐与一次性流量包必须分开算。本文说明本站的计算口径，并按 34 家品牌资料（2026-12-14）统计周期套餐年付每 GB 最低值的分布、流量包每 GB 区间，附示例表与常见误区。",
+   "primaryKeyword": "每GB成本",
+   "keywords": [
+    "每GB成本",
+    "每GB成本怎么算"
+   ],
+   "clusters": [
+    "套餐价格"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/cost-per-gb/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 1722,
+   "inboundPages": 10,
+   "ogImage": "https://jichangzhuzhu.world/images/og/cost-per-gb.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting",
+    "FAQPage"
+   ],
+   "plan": 26
+  },
+  {
+   "url": "/articles/coupon-and-long-term/",
+   "type": "原创文章",
+   "title": "机场优惠码怎么用：适用范围与长周期取舍 - 机场猪猪",
+   "h1": "机场优惠码能和年付折扣叠加吗？排除清单、打平月数与一次付清的风险",
+   "description": "机场优惠码通常只对部分套餐或付款周期有效，能否与年付折扣叠加要以结算页为准。本文按 34 家品牌资料（2026-12-14）统计优惠码适用范围与不适用清单的写法，用长周期折扣算出要用满几个月才划算，并说明一次付清的风险。",
+   "primaryKeyword": "机场优惠码",
+   "keywords": [
+    "机场优惠码",
+    "长周期折扣",
+    "年付划算吗"
+   ],
+   "clusters": [
+    "套餐价格"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/coupon-and-long-term/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 1976,
+   "inboundPages": 4,
+   "ogImage": "https://jichangzhuzhu.world/images/og/coupon-and-long-term.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting"
+   ],
+   "plan": 28
+  },
+  {
+   "url": "/articles/device-limits/",
+   "type": "原创文章",
+   "title": "设备数限制是什么意思：同时在线与共用流量 - 机场猪猪",
+   "h1": "机场套餐里的设备数怎么理解？同时在线、限台套餐与多设备分摊流量",
+   "description": "设备数限制指一个账号或订阅最多允许几台设备使用，常见写法有不限同时在线设备数、按套餐限 1 到 10 台等。本文按 34 家品牌资料（2026-12-14）统计设备字段的写法，说明多设备共用时流量和速度怎么分摊，以及共享账号、外传订阅链接的风险。",
+   "primaryKeyword": "设备数限制",
+   "keywords": [
+    "设备数限制"
+   ],
+   "clusters": [
+    "套餐价格"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/device-limits/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 1996,
+   "inboundPages": 3,
+   "ogImage": "https://jichangzhuzhu.world/images/og/device-limits.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting"
+   ],
+   "plan": 30
+  },
+  {
+   "url": "/articles/first-purchase-checklist/",
+   "type": "原创文章",
+   "title": "第一次买机场：购买前后的检查清单 - 机场猪猪",
+   "h1": "第一次买机场要检查什么？从确认官网到保护订阅链接的 7 项清单",
+   "description": "第一次买机场，最常见的坑是找错官网、一次买太久、没看退款条款、订阅链接随手外传。本文整理下单前、第一个月和付款后的 7 项检查清单，并按 34 家品牌资料（2026-12-14）统计试用与退款字段的写法和口径。",
+   "primaryKeyword": "第一次买机场",
+   "keywords": [
+    "新手第一次买机场怎么选",
+    "机场怎么选不踩坑",
+    "机场可以试用吗",
+    "第一次买机场",
+    "买机场注意事项",
+    "机场退款"
+   ],
+   "clusters": [
+    "国内机场推荐",
+    "套餐价格"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/first-purchase-checklist/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 1803,
+   "inboundPages": 10,
+   "ogImage": "https://jichangzhuzhu.world/images/og/first-purchase-checklist.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting",
+    "FAQPage"
+   ],
+   "plan": 27
+  },
+  {
+   "url": "/articles/how-to-read-plans/",
+   "type": "原创文章",
+   "title": "机场套餐怎么选：五类套餐与关键条款 - 机场猪猪",
+   "h1": "机场套餐怎么选？周期套餐、流量包、倍率与退款条款逐项读懂",
+   "description": "机场套餐怎么选，先分清周期套餐、年付小包、不限时流量包、短期套餐与独享定制，再看流量重置、倍率、设备数、优惠码适用范围和退款条款。本文用灵动云、环球云、闪电云的品牌资料（2026-12-14）示范逐项读法。",
+   "primaryKeyword": "机场套餐怎么选",
+   "keywords": [
+    "机场套餐怎么选",
+    "机场套餐类型",
+    "流量重置"
+   ],
+   "clusters": [
+    "套餐价格"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/how-to-read-plans/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 1969,
+   "inboundPages": 11,
+   "ogImage": "https://jichangzhuzhu.world/images/og/how-to-read-plans.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting",
+    "FAQPage"
+   ],
+   "plan": 25
+  },
+  {
+   "url": "/articles/node-multiplier/",
+   "type": "原创文章",
+   "title": "节点倍率是什么：1x、0.5x、2x 怎么扣流量 - 机场猪猪",
+   "h1": "节点倍率怎么算？流量扣减算例、高倍率成因与 34 家资料里的写法",
+   "description": "节点倍率决定用掉 1 GB 实际流量时，套餐里会被扣掉多少。本文用算例讲清 1x、0.5x、2x 的扣减方式，说明有些节点倍率更高的常见原因，统计 34 家品牌资料（2026-12-14）里倍率字段的写法，并解释倍率如何改变每 GB 成本。",
+   "primaryKeyword": "节点倍率",
+   "keywords": [
+    "节点倍率",
+    "节点倍率是什么"
+   ],
+   "clusters": [
+    "稳定节点及线路"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/node-multiplier/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 1610,
+   "inboundPages": 17,
+   "ogImage": "https://jichangzhuzhu.world/images/og/node-multiplier.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting",
+    "FAQPage"
+   ],
+   "plan": 13
+  },
+  {
+   "url": "/articles/node-regions-guide/",
+   "type": "原创文章",
+   "title": "节点地区选择：香港、日本、新加坡与美国的差别 - 机场猪猪",
+   "h1": "节点地区怎么选？距离与延迟、AI 服务支持地区和流媒体内容的差别",
+   "description": "节点地区选择要同时看两件事：物理距离决定延迟的下限，服务的地区政策和版权决定能不能用、能看到什么。本文对比香港、台湾、日本、新加坡、美国节点的差别，附 AI 服务官方支持地区页面，并统计 34 家品牌资料的地区覆盖。",
+   "primaryKeyword": "节点地区选择",
+   "keywords": [
+    "节点地区选择",
+    "香港节点和日本节点",
+    "新加坡节点",
+    "美国节点",
+    "AI工具节点选择"
+   ],
+   "clusters": [
+    "稳定节点及线路",
+    "AI工具"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/node-regions-guide/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1811,
+   "inboundPages": 12,
+   "ogImage": "https://jichangzhuzhu.world/images/og/node-regions-guide.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting"
+   ],
+   "plan": 16
+  },
+  {
+   "url": "/articles/official-vs-third-party-client/",
+   "type": "原创文章",
+   "title": "官方客户端和第三方客户端怎么选 - 机场猪猪",
+   "h1": "官方客户端和第三方客户端怎么选？上手难度、可控性与隐私对照",
+   "description": "官方客户端是机场品牌自己发布、账号登录即可连接的软件；第三方客户端是 Clash 系、v2rayN、Shadowrocket 这类通用工具。本文从上手难度、可控性、规则自定义、更新来源与隐私五方面对照两者，并按品牌资料统计 34 家品牌自有客户端的平台覆盖。",
+   "primaryKeyword": "官方客户端",
+   "keywords": [
+    "官方客户端和第三方客户端",
+    "机场官方客户端"
+   ],
+   "clusters": [
+    "客户端"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/official-vs-third-party-client/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 1615,
+   "inboundPages": 13,
+   "ogImage": "https://jichangzhuzhu.world/images/og/official-vs-third-party-client.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting",
+    "FAQPage"
+   ],
+   "plan": 22
+  },
+  {
+   "url": "/articles/page/2/",
+   "type": "文章归档",
+   "title": "全部原创文章 第 2 页 - 机场猪猪",
+   "h1": "全部原创文章（第 2 页）",
+   "description": "机场猪猪原创文章归档第 2 页，收录 订阅更新失败怎么排查：常见原因与顺序、机场套餐怎么选：五类套餐与关键条款、每GB成本怎么算：周期套餐与流量包分开比等 9 篇较早发布的原创文章，按发布时间倒序排列。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/articles/page/2/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1356,
+   "inboundPages": 2,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "CollectionPage",
+    "BreadcrumbList",
+    "ItemList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/articles/peak-hour-slowdown/",
+   "type": "原创文章",
+   "title": "晚高峰变慢的五个原因与应对方法 - 机场猪猪",
+   "h1": "晚高峰网速为什么变慢？国际出口、运营商互联与节点承载的常见原因",
+   "description": "晚高峰变慢的根源是同一时段挤进同一段网络的人太多。本文梳理国际出口拥堵、运营商互联、节点承载与超售、线路类型差异和本地网络五个常见原因，并说明怎样跨时段对比、切换地区、关注丢包，以及联系客服时该提供哪些信息。",
+   "primaryKeyword": "晚高峰变慢",
+   "keywords": [
+    "国际出口",
+    "国际出口带宽",
+    "外网访问慢",
+    "外网晚上很慢",
+    "梯子晚上慢",
+    "晚高峰变慢",
+    "晚高峰网速慢"
+   ],
+   "clusters": [
+    "科学上网",
+    "魔法梯子",
+    "稳定节点及线路"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/peak-hour-slowdown/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1734,
+   "inboundPages": 15,
+   "ogImage": "https://jichangzhuzhu.world/images/og/peak-hour-slowdown.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting",
+    "FAQPage"
+   ],
+   "plan": 12
+  },
+  {
+   "url": "/articles/read-latency-screenshots/",
+   "type": "原创文章",
+   "title": "节点延迟截图怎么读：口径、超时与平均值 - 机场猪猪",
+   "h1": "节点延迟截图怎么看才不被误导？统计口径、超时计法与缺失的信息",
+   "description": "节点延迟截图只是某一刻的一组读数。本文用品牌方提供、本站未核实的记录做阅读练习，讲清统计时为何要去掉自动选择和 DIRECT、超时怎么计、平均值与最高值怎么一起看，以及截图通常缺少运营商、地区、客户端版本和样本次数等信息。",
+   "primaryKeyword": "节点延迟截图",
+   "keywords": [
+    "节点延迟截图",
+    "节点延迟怎么看",
+    "延迟测试和速度测试"
+   ],
+   "clusters": [
+    "稳定节点及线路"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/read-latency-screenshots/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1752,
+   "inboundPages": 53,
+   "ogImage": "https://jichangzhuzhu.world/images/og/read-latency-screenshots.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting"
+   ],
+   "plan": 14
+  },
+  {
+   "url": "/articles/relay-direct-dedicated/",
+   "type": "原创文章",
+   "title": "中转线路、直连与专线有什么区别 - 机场猪猪",
+   "h1": "中转、直连、专线三类线路怎么走？入口拥堵、绕路与单点故障分别出在哪一段",
+   "description": "直连是设备直接连境外服务器，中转线路先进国内入口服务器再转发出境，专线则把跨境那一段换成运营商专用电路。本文把一条连接拆成国内段、跨境段和出口段，说明入口拥堵、绕路、单点故障各出在哪里，以及品牌资料里“专线出口”“三网入口”等写法该怎么读。",
+   "primaryKeyword": "中转线路",
+   "keywords": [
+    "中转线路",
+    "中转和直连的区别"
+   ],
+   "clusters": [
+    "稳定节点及线路"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/relay-direct-dedicated/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1883,
+   "inboundPages": 6,
+   "ogImage": "https://jichangzhuzhu.world/images/og/relay-direct-dedicated.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting"
+   ],
+   "plan": 15
+  },
+  {
+   "url": "/articles/rule-based-routing/",
+   "type": "原创文章",
+   "title": "规则分流是什么：规则类型与三种代理模式 - 机场猪猪",
+   "h1": "规则分流怎么工作？匹配顺序、常见规则类型，以及规则、全局、直连三种模式的区别",
+   "description": "规则分流决定每个连接是走代理、直连还是被拒绝。本文以 mihomo 官方文档为准，说明规则从上到下匹配的原理，对照 DOMAIN、GEOIP、RULE-SET、MATCH 等常用规则类型，解释三种代理模式的区别、国内网站为什么通常直连，以及规则冲突与规则集更新失败的排查思路。",
+   "primaryKeyword": "规则分流",
+   "keywords": [
+    "规则分流",
+    "规则分流是什么",
+    "分流规则",
+    "全局模式和规则模式",
+    "直连模式",
+    "规则集"
+   ],
+   "clusters": [
+    "网络知识"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/rule-based-routing/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1711,
+   "inboundPages": 17,
+   "ogImage": "https://jichangzhuzhu.world/images/og/rule-based-routing.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting"
+   ],
+   "plan": 8
+  },
+  {
+   "url": "/articles/subscription-leak/",
+   "type": "原创文章",
+   "title": "订阅链接泄露怎么办：途径、处理顺序与预防 - 机场猪猪",
+   "h1": "订阅链接泄露了怎么办？常见泄露途径、发现后的处理顺序与日常预防习惯",
+   "description": "订阅链接相当于一把不用密码的钥匙，拿到完整链接的人就能导入你的节点、消耗你的流量。本文说明订阅链接泄露的常见途径（截图、分享配置、在线订阅转换、共享设备），发现后按重置订阅、修改密码、检查登录设备、联系官方客服的顺序处理，以及日常预防习惯。",
+   "primaryKeyword": "订阅链接泄露",
+   "keywords": [
+    "订阅链接泄露",
+    "订阅泄露怎么办",
+    "重置订阅链接",
+    "共享账号风险"
+   ],
+   "clusters": [
+    "网络安全"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/subscription-leak/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1634,
+   "inboundPages": 15,
+   "ogImage": "https://jichangzhuzhu.world/images/og/subscription-leak.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting",
+    "FAQPage"
+   ],
+   "plan": 39
+  },
+  {
+   "url": "/articles/subscription-update-failed/",
+   "type": "原创文章",
+   "title": "订阅更新失败怎么排查：常见原因与顺序 - 机场猪猪",
+   "h1": "客户端提示“更新订阅失败”怎么办？从链接、网络到格式的排查顺序与联系客服的时机",
+   "description": "订阅更新失败多半不是客户端坏了，而是链接、账号、网络或格式中某一环出了问题。本文按先易后难的顺序，梳理链接过期或被重置、套餐到期与流量用尽、本地网络和 DNS、经代理拉取订阅形成的循环、格式与 User-Agent 不匹配、系统时间偏差等原因，并说明何时该联系品牌客服。",
+   "primaryKeyword": "订阅更新失败",
+   "keywords": [
+    "订阅更新失败",
+    "订阅导入失败"
+   ],
+   "clusters": [
+    "客户端"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/subscription-update-failed/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1918,
+   "inboundPages": 8,
+   "ogImage": "https://jichangzhuzhu.world/images/og/subscription-update-failed.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting"
+   ],
+   "plan": 24
+  },
+  {
+   "url": "/articles/traffic-pack-vs-monthly/",
+   "type": "原创文章",
+   "title": "不限时流量包和按月套餐怎么选 - 机场猪猪",
+   "h1": "不限时流量包适合谁？与按月重置套餐的计费差异、有效期条款和三种用量算例",
+   "description": "不限时流量包一次买一笔总流量、用完为止，按月套餐每期重置且不结转。本文按 34 家品牌资料（2026-12-14）比较同一品牌内流量包与周期套餐的每 GB 价格，用备用、低频、季节性三种用量算出各自划算的区间，并提醒核对有效期条款。",
+   "primaryKeyword": "不限时流量包",
+   "keywords": [
+    "不限时流量包",
+    "不限时流量套餐机场"
+   ],
+   "clusters": [
+    "套餐价格"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/traffic-pack-vs-monthly/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 1911,
+   "inboundPages": 3,
+   "ogImage": "https://jichangzhuzhu.world/images/og/traffic-pack-vs-monthly.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting"
+   ],
+   "plan": 29
+  },
+  {
+   "url": "/articles/tun-vs-system-proxy/",
+   "type": "原创文章",
+   "title": "TUN模式和系统代理有什么区别 - 机场猪猪",
+   "h1": "TUN 模式和系统代理有什么区别？原理、权限冲突与什么时候该开",
+   "description": "TUN模式用虚拟网卡在网络层接管流量，系统代理只对愿意读取该设置的程序生效。本文讲清两者的原理差别、哪些程序不走系统代理、TUN 需要的权限与常见冲突、什么时候值得开启，以及开启后断网的排查思路。",
+   "primaryKeyword": "TUN模式",
+   "keywords": [
+    "TUN模式",
+    "系统代理",
+    "TUN模式和系统代理的区别",
+    "虚拟网卡模式",
+    "TUN模式怎么开"
+   ],
+   "clusters": [
+    "网络知识",
+    "客户端"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/tun-vs-system-proxy/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1825,
+   "inboundPages": 13,
+   "ogImage": "https://jichangzhuzhu.world/images/og/tun-vs-system-proxy.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting",
+    "FAQPage"
+   ],
+   "plan": 23
+  },
+  {
+   "url": "/articles/unknown-client-risk/",
+   "type": "原创文章",
+   "title": "来源不明客户端的风险与官方渠道核对 - 机场猪猪",
+   "h1": "网盘、群文件里的“破解版”代理客户端能装吗？四类风险与确认官方渠道的方法",
+   "description": "来源不明客户端指从网盘、群文件、仿冒下载站或“破解版”“免费共享版”渠道拿到的代理软件。本文说明这类安装包可能被篡改、读取订阅与账号、捆绑其他程序、无法正常更新的风险，并介绍怎样通过 GitHub Releases、签名与哈希校验、App Store 开发者名称确认官方渠道。",
+   "primaryKeyword": "来源不明客户端",
+   "keywords": [
+    "来源不明客户端",
+    "破解版客户端",
+    "客户端安全"
+   ],
+   "clusters": [
+    "网络安全"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/unknown-client-risk/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1925,
+   "inboundPages": 4,
+   "ogImage": "https://jichangzhuzhu.world/images/og/unknown-client-risk.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting"
+   ],
+   "plan": 40
+  },
+  {
+   "url": "/articles/what-is-jichang/",
+   "type": "原创文章",
+   "title": "机场是什么：用户面板、订阅与节点的关系 - 机场猪猪",
+   "h1": "机场是什么？这个说法的含义、一个机场服务的组成，以及它和商业 VPN、自建服务器的区别",
+   "description": "机场是什么？在中文网络里，它是对“按套餐提供代理节点订阅的服务”的俗称。本文解释这个说法的含义，拆开用户面板、订阅链接、节点、套餐与流量四个组成部分，对照商业 VPN 与自建服务器的区别，并用脚本统计 34 家品牌资料，说明第一次接触时值得关注什么。",
+   "primaryKeyword": "机场是什么",
+   "keywords": [
+    "机场是什么",
+    "机场是什么意思",
+    "机场用户面板",
+    "节点是什么意思",
+    "订阅是什么意思",
+    "机场订阅和节点的关系",
+    "机场和梯子是一回事吗",
+    "梯子用户面板"
+   ],
+   "clusters": [
+    "国内机场推荐",
+    "网络知识",
+    "魔法梯子"
+   ],
+   "canonical": "https://jichangzhuzhu.world/articles/what-is-jichang/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 1788,
+   "inboundPages": 17,
+   "ogImage": "https://jichangzhuzhu.world/images/og/what-is-jichang.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "BlogPosting"
+   ],
+   "plan": 7
+  },
+  {
+   "url": "/assessment/",
+   "type": "选购方法页",
+   "title": "机场综合评分：100 分制评价规则与分项结果 - 机场猪猪",
+   "h1": "机场综合评分｜Piggy Annual Review Benchmark 100 分制规则与 34 家分项结果",
+   "description": "机场综合评分页公开机场猪猪100分制的七个评价维度、每项计算公式与资料要求，并列出34家品牌已评估维度的分项结果；资料不足的维度显示待评价，不估分、不凑总分。",
+   "primaryKeyword": "机场综合评分",
+   "keywords": [
+    "机场综合评分",
+    "机场评分标准",
+    "机场测评方法",
+    "机场评分规则"
+   ],
+   "clusters": [
+    "国内机场推荐"
+   ],
+   "canonical": "https://jichangzhuzhu.world/assessment/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1987,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "FAQPage"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/author/kelvin/",
+   "type": "站点信息页",
+   "title": "关于凯文｜网络知识与机场资料研究作者 - 机场猪猪",
+   "h1": "凯文 · 网络知识与机场资料研究作者",
+   "description": "了解机场猪猪作者凯文的研究方向、品牌资料核查方法、评分规则、编辑标准与商业关系披露，查看凯文在本站撰写和编辑的原创文章与知识专题，以及联系与纠错方式。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/author/kelvin/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1743,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/author/kevin-avatar.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "ProfilePage",
+    "Person",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/changelog/",
+   "type": "站点信息页",
+   "title": "更新日志：内容与资料的每次变化 - 机场猪猪",
+   "h1": "更新日志｜机场猪猪的内容上线、资料更新与更正记录",
+   "description": "机场猪猪更新日志按时间记录站点上线、文章发布、品牌资料更新、评分规则调整与错误更正，只记录真实发生的变化，不为制造更新频率修改日期。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/changelog/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 969,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/clients/",
+   "type": "知识专题",
+   "title": "代理客户端怎么选：内核、界面与平台 - 机场猪猪",
+   "h1": "代理客户端入门：内核与图形界面的区别、各平台常见客户端与选择思路",
+   "description": "代理客户端由内核和图形界面两层组成。本页讲清 mihomo、Xray-core、sing-box 三个主流内核的分工，按 Windows、macOS、Android、iOS 整理常见客户端与原始获取渠道，并给出按设备和需求挑选的思路。",
+   "primaryKeyword": "代理客户端",
+   "keywords": [
+    "上网工具推荐",
+    "翻墙软件",
+    "科学上网工具",
+    "科学上网客户端",
+    "梯子客户端",
+    "代理客户端",
+    "代理客户端怎么选",
+    "代理内核",
+    "机场客户端",
+    "sing-box",
+    "Hiddify",
+    "Windows代理客户端"
+   ],
+   "clusters": [
+    "科学上网",
+    "魔法梯子",
+    "客户端"
+   ],
+   "canonical": "https://jichangzhuzhu.world/clients/",
+   "inSitemap": true,
+   "lastmod": "2026-12-13",
+   "contentChars": 1352,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/clients.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "CollectionPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage",
+    "ItemList"
+   ],
+   "plan": 21
+  },
+  {
+   "url": "/clients/clash/",
+   "type": "知识专题",
+   "title": "Clash节点是什么：配置结构与订阅导入 - 机场猪猪",
+   "h1": "Clash 节点到底指什么？生态现状、配置文件结构与订阅导入思路",
+   "description": "Clash节点指 Clash 配置文件 proxies 列表里的一条代理服务器记录。本页梳理原版停更后 mihomo、Clash Verge Rev 等项目的维护状态，讲清 proxies、proxy-groups、rules 三块的作用，并给出订阅导入的概念步骤与常见问题。",
+   "primaryKeyword": "Clash节点",
+   "keywords": [
+    "Clash节点",
+    "Clash",
+    "Clash客户端",
+    "Clash订阅",
+    "Clash配置文件",
+    "Clash代理组",
+    "Clash规则",
+    "Clash导入订阅",
+    "mihomo",
+    "Clash Meta",
+    "Clash Verge Rev",
+    "Clash for Windows停更",
+    "Clash内核",
+    "FlClash",
+    "Clash Party"
+   ],
+   "clusters": [
+    "客户端"
+   ],
+   "canonical": "https://jichangzhuzhu.world/clients/clash/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1742,
+   "inboundPages": 18,
+   "ogImage": "https://jichangzhuzhu.world/images/og/clients-clash.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 17
+  },
+  {
+   "url": "/clients/shadowrocket/",
+   "type": "知识专题",
+   "title": "Shadowrocket小火箭：获取渠道与订阅导入 - 机场猪猪",
+   "h1": "Shadowrocket（小火箭）是什么？App Store 获取、共享 Apple ID 风险与订阅规则",
+   "description": "Shadowrocket（小火箭）是 App Store 上的付费 iOS 代理客户端，开发者为 Shadow Launch Technology Limited。本页整理 2026-12-12 核对的上架信息与中国大陆区可获得性，提醒共享 Apple ID 的风险，并讲清订阅导入与规则分流的概念。",
+   "primaryKeyword": "Shadowrocket",
+   "keywords": [
+    "Shadowrocket",
+    "小火箭",
+    "小火箭怎么下载",
+    "小火箭订阅导入",
+    "小火箭国区",
+    "小火箭共享账号",
+    "iOS代理客户端",
+    "Stash",
+    "Quantumult X",
+    "Surge",
+    "Loon"
+   ],
+   "clusters": [
+    "客户端"
+   ],
+   "canonical": "https://jichangzhuzhu.world/clients/shadowrocket/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1640,
+   "inboundPages": 7,
+   "ogImage": "https://jichangzhuzhu.world/images/og/clients-shadowrocket.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 19
+  },
+  {
+   "url": "/clients/v2rayn/",
+   "type": "知识专题",
+   "title": "v2rayN是什么：订阅分组与常见问题 - 机场猪猪",
+   "h1": "v2rayN 是什么？支持的平台与内核、订阅分组更新与三类常见故障",
+   "description": "v2rayN 是 2dust 在 GitHub 维护的开源桌面代理客户端，许可证为 GPL-3.0。本页按仓库 README 与 wiki 整理它支持的平台和内核，解释订阅分组与更新的概念，并给出系统代理未生效、内核未找到、订阅解析失败的排查思路。",
+   "primaryKeyword": "v2rayN",
+   "keywords": [
+    "v2rayN",
+    "v2rayN订阅",
+    "v2rayN是什么",
+    "v2rayN下载渠道",
+    "v2rayN订阅分组",
+    "v2rayNG",
+    "Xray内核"
+   ],
+   "clusters": [
+    "客户端"
+   ],
+   "canonical": "https://jichangzhuzhu.world/clients/v2rayn/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1804,
+   "inboundPages": 10,
+   "ogImage": "https://jichangzhuzhu.world/images/og/clients-v2rayn.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 18
+  },
+  {
+   "url": "/contact/",
+   "type": "站点信息页",
+   "title": "联系与纠错：反馈错误与资料更新 - 机场猪猪",
+   "h1": "联系与纠错｜向机场猪猪反馈错误、过期资料与品牌信息变化",
+   "description": "联系机场猪猪：通过作者凯文的邮箱反馈文章错误、过期价格、品牌资料变化或商业合作问题，了解本站核实与更正的流程；本站不会索取账号、密码或订阅链接。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/contact/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 408,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/disclosure/",
+   "type": "站点信息页",
+   "title": "商业关系披露：推广链接与返利说明 - 机场猪猪",
+   "h1": "商业关系披露｜机场猪猪的推广链接、返利关系与评分独立性说明",
+   "description": "机场猪猪商业关系披露：说明本站哪些品牌链接带有返利参数、读者通过链接购买时本站可能获得返利，推广关系如何与资料记录、分维度评分和编辑推荐顺序分开处理。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/disclosure/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1075,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/editorial-policy/",
+   "type": "站点信息页",
+   "title": "编辑政策：资料核查、评分与更正规则 - 机场猪猪",
+   "h1": "编辑政策｜机场猪猪如何选题、核查资料、计算评分与更正错误",
+   "description": "机场猪猪编辑政策：说明原创文章的选题与写作规则、品牌资料与测速记录的核查标准、评分与编辑推荐的区别、禁用表述、风险记录的证据要求以及更正与更新时间的处理方式。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/editorial-policy/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 958,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/knowledge/",
+   "type": "知识专题",
+   "title": "网络知识百科：五个分区与新手阅读路线 - 机场猪猪",
+   "h1": "网络知识从哪里读起？本站百科的分区说明与推荐阅读顺序",
+   "description": "本站的网络知识百科把常见上网概念分成网络基础、节点与线路、客户端与订阅、AI 工具、网络安全五个分区。本页说明每个分区回答什么问题、对应哪些专题，并给新手一条从概念到排障、再到防骗的阅读路线。",
+   "primaryKeyword": "网络知识",
+   "keywords": [
+    "网络知识",
+    "网络知识百科",
+    "网络基础知识",
+    "机场知识百科",
+    "网络知识入门",
+    "科学上网新手"
+   ],
+   "clusters": [
+    "网络知识",
+    "科学上网"
+   ],
+   "canonical": "https://jichangzhuzhu.world/knowledge/",
+   "inSitemap": true,
+   "lastmod": "2026-12-13",
+   "contentChars": 1185,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/knowledge.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "CollectionPage",
+    "BreadcrumbList",
+    "Article",
+    "ItemList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/knowledge/dns/",
+   "type": "知识专题",
+   "title": "DNS 是什么：解析过程、污染与加密 DNS - 机场猪猪",
+   "h1": "DNS 解析怎样工作？从污染劫持、DoH/DoT 到 fake-ip 的概念与排障",
+   "description": "DNS 负责把域名翻译成 IP 地址，是每次上网的第一步。本页讲解 DNS 的解析过程、DNS 污染与劫持的含义、DoH 与 DoT 两种加密 DNS、代理客户端里 fake-ip 与 redir-host 的概念差别，以及 DNS 相关故障的排查顺序。",
+   "primaryKeyword": "DNS",
+   "keywords": [
+    "DNS是什么",
+    "DNS解析过程",
+    "DNS污染",
+    "DNS劫持",
+    "加密DNS",
+    "DoH是什么",
+    "DoT是什么",
+    "fake-ip模式",
+    "DNS泄露"
+   ],
+   "clusters": [
+    "网络知识"
+   ],
+   "canonical": "https://jichangzhuzhu.world/knowledge/dns/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2417,
+   "inboundPages": 9,
+   "ogImage": "https://jichangzhuzhu.world/images/og/knowledge-dns.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 5
+  },
+  {
+   "url": "/knowledge/internet/",
+   "type": "知识专题",
+   "title": "科学上网是什么：原理、方式与合规边界 - 机场猪猪",
+   "h1": "科学上网到底是怎么回事？代理、加密隧道与分流规则的概念讲解",
+   "description": "科学上网指借助代理服务器或加密隧道访问境外网络服务的做法。本页从概念层面讲清代理、加密隧道和规则分流如何配合，对比机场订阅、自建服务器与商业 VPN 三种方式的成本、上手难度、可控性与风险，并整理常见误区和合规提示。",
+   "primaryKeyword": "科学上网",
+   "keywords": [
+    "科学上网",
+    "科学上网是什么",
+    "科学上网原理",
+    "科学上网知识",
+    "机场VPN",
+    "科学上网合规",
+    "科学上网注意事项",
+    "科学上网风险",
+    "翻墙是什么意思",
+    "VPN和代理的区别",
+    "VPN服务",
+    "网络加速器",
+    "加速器和机场的区别",
+    "代理上网"
+   ],
+   "clusters": [
+    "科学上网"
+   ],
+   "canonical": "https://jichangzhuzhu.world/knowledge/internet/",
+   "inSitemap": true,
+   "lastmod": "2026-12-13",
+   "contentChars": 2043,
+   "inboundPages": 6,
+   "ogImage": "https://jichangzhuzhu.world/images/og/knowledge-internet.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 1
+  },
+  {
+   "url": "/knowledge/magic/",
+   "type": "知识专题",
+   "title": "魔法梯子是什么意思：上网俚语对照 - 机场猪猪",
+   "h1": "魔法梯子、机场、节点分别指什么？一张表理清俚语与营销话术",
+   "description": "魔法梯子是中文网络里对代理上网服务的俗称。本页用一张对照表讲清魔法、梯子、机场、节点、订阅、翻墙这些说法的含义和彼此关系，并教你识别“永久免费”“不限速不限量”等需要打问号的营销话术，最后附合规提示。",
+   "primaryKeyword": "魔法梯子",
+   "keywords": [
+    "魔法梯子",
+    "魔法梯子是什么",
+    "魔法梯子是什么意思",
+    "魔法上网",
+    "魔法上网是什么意思",
+    "梯子是什么意思",
+    "翻墙梯子",
+    "挂梯子是什么意思",
+    "开魔法是什么意思",
+    "梯子和机场的区别",
+    "机场梯子",
+    "上网俚语",
+    "机场黑话",
+    "科学上网俚语",
+    "魔法网络",
+    "魔法工具",
+    "魔法梯子合法吗",
+    "魔法梯子安全吗",
+    "梯子",
+    "上网梯子"
+   ],
+   "clusters": [
+    "魔法梯子"
+   ],
+   "canonical": "https://jichangzhuzhu.world/knowledge/magic/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1907,
+   "inboundPages": 6,
+   "ogImage": "https://jichangzhuzhu.world/images/og/knowledge-magic.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 2
+  },
+  {
+   "url": "/knowledge/network-quality/",
+   "type": "知识专题",
+   "title": "延迟丢包抖动是什么：四个网络质量指标 - 机场猪猪",
+   "h1": "网络延迟、丢包率、抖动和带宽怎么看？测量方法与使用场景对照",
+   "description": "延迟丢包抖动加上带宽，是判断一条网络线路好坏的四个基础指标。本页讲清它们的定义与单位，比较 ping、TCP 连接测试、客户端 URL 测试与 Speedtest、Cloudflare 测速各自测的是什么，并说明客户端里显示的延迟为什么不等于下载速度。",
+   "primaryKeyword": "延迟丢包抖动",
+   "keywords": [
+    "延迟是什么",
+    "丢包是什么",
+    "网络抖动是什么",
+    "带宽是什么",
+    "延迟和带宽的区别",
+    "丢包率",
+    "网络质量指标",
+    "ping值",
+    "网络延迟",
+    "RTT往返时间",
+    "测速结果怎么看"
+   ],
+   "clusters": [
+    "网络知识"
+   ],
+   "canonical": "https://jichangzhuzhu.world/knowledge/network-quality/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2393,
+   "inboundPages": 12,
+   "ogImage": "https://jichangzhuzhu.world/images/og/knowledge-network-quality.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 6
+  },
+  {
+   "url": "/knowledge/overseas/",
+   "type": "知识专题",
+   "title": "翻墙出海的场景需求：线路、IP 与合规 - 机场猪猪",
+   "h1": "翻墙出海按场景怎么看网络？跨境电商、远程办公、留学与社媒运营的不同要求",
+   "description": "翻墙出海泛指为跨境业务、远程办公、留学科研或海外社媒运营而访问境外网络。本页按四类场景拆解它们对线路稳定性、IP 类型与专线的不同要求，解释账号环境一致性的含义，并提醒遵守所在地法律法规与各平台条款。",
+   "primaryKeyword": "翻墙出海",
+   "keywords": [
+    "翻墙出海",
+    "出海网络",
+    "跨境电商网络",
+    "跨境电商用什么IP",
+    "外贸办公网络加速方案",
+    "远程办公用什么梯子",
+    "远程办公网络",
+    "海外办公网络",
+    "出海业务网络需求",
+    "外贸网络",
+    "海外资料查询",
+    "跨境网络合规",
+    "固定IP办公"
+   ],
+   "clusters": [
+    "科学上网"
+   ],
+   "canonical": "https://jichangzhuzhu.world/knowledge/overseas/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2127,
+   "inboundPages": 4,
+   "ogImage": "https://jichangzhuzhu.world/images/og/knowledge-overseas.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 3
+  },
+  {
+   "url": "/knowledge/proxy/",
+   "type": "知识专题",
+   "title": "代理协议入门：从 SOCKS5 到 Hysteria2 - 机场猪猪",
+   "h1": "代理协议有哪些？Shadowsocks、VMess、VLESS、Trojan 与 Hysteria2 对照",
+   "description": "代理协议决定客户端与节点之间怎样封装、认证和加密流量。本页先讲 HTTP、SOCKS5 代理与加密代理协议的区别，再用对照表梳理 Shadowsocks、VMess、VLESS、Trojan、Hysteria2、TUIC 的传输层、特点与常见内核支持，并解释协议为什么不等于速度。",
+   "primaryKeyword": "代理协议",
+   "keywords": [
+    "代理协议",
+    "代理协议有哪些",
+    "代理服务器是什么",
+    "SOCKS5是什么",
+    "HTTP代理",
+    "Shadowsocks是什么",
+    "VMess协议",
+    "VLESS协议",
+    "Trojan协议",
+    "Hysteria2协议",
+    "TUIC协议",
+    "代理协议区别"
+   ],
+   "clusters": [
+    "网络知识"
+   ],
+   "canonical": "https://jichangzhuzhu.world/knowledge/proxy/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2098,
+   "inboundPages": 12,
+   "ogImage": "https://jichangzhuzhu.world/images/og/knowledge-proxy.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 4
+  },
+  {
+   "url": "/network/dedicated-lines/",
+   "type": "知识专题",
+   "title": "IPLC 与 IEPL 是什么：跨境专线的区别与核对 - 机场猪猪",
+   "h1": "IPLC 和 IEPL 有什么区别？跨境专线、公网中转与直连的对照说明",
+   "description": "IPLC 与 IEPL 都是运营商出售的跨境专用电路。本页解释两者的定义与区别，对照公网直连、公网中转说明专线为什么成本更高，教你核对品牌页面上的专线说法，并统计 34 家品牌资料中线路描述含 IEPL、IPLC 的数量。",
+   "primaryKeyword": "IPLC IEPL",
+   "keywords": [
+    "IEPL专线机场",
+    "IPLC",
+    "IEPL",
+    "IPLC和IEPL的区别",
+    "IPLC专线",
+    "IEPL专线",
+    "专线机场",
+    "BGP线路",
+    "跨境专线",
+    "IPLC专线机场"
+   ],
+   "clusters": [
+    "稳定节点及线路"
+   ],
+   "canonical": "https://jichangzhuzhu.world/network/dedicated-lines/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2071,
+   "inboundPages": 47,
+   "ogImage": "https://jichangzhuzhu.world/images/og/network-dedicated-lines.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 10
+  },
+  {
+   "url": "/network/ip/",
+   "type": "知识专题",
+   "title": "原生IP是什么：住宅、广播与独享IP的区别 - 机场猪猪",
+   "h1": "原生 IP、广播 IP、住宅 IP 有什么不同？IP 类型与查询结果不一致的原因",
+   "description": "原生IP、广播 IP、住宅 IP、数据中心 IP 和独享 IP 分别指什么？本页拆开注册地、使用类型和共享方式三个维度，解释不同 IP 数据库查询结果为何不一致、AI 工具和流媒体为何在意 IP，以及怎样看待品牌资料里的 IP 宣称。",
+   "primaryKeyword": "原生IP",
+   "keywords": [
+    "原生IP",
+    "原生IP是什么",
+    "住宅IP",
+    "家宽IP",
+    "广播IP",
+    "独享IP",
+    "IP纯净度",
+    "IP检测",
+    "出口IP"
+   ],
+   "clusters": [
+    "稳定节点及线路"
+   ],
+   "canonical": "https://jichangzhuzhu.world/network/ip/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2039,
+   "inboundPages": 9,
+   "ogImage": "https://jichangzhuzhu.world/images/og/network-ip.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 11
+  },
+  {
+   "url": "/network/stable-nodes/",
+   "type": "知识专题",
+   "title": "稳定节点怎么判断：五项可观察指标 - 机场猪猪",
+   "h1": "稳定节点看什么？连接成功率、高峰延迟、丢包、抖动与掉线的观察方法",
+   "description": "稳定节点不是一张低延迟截图能证明的。本页把“稳定”拆成连接成功率、高峰时段延迟、丢包、抖动和掉线次数五项可观察指标，说明怎样跨时段、跨天用同一方法自己记录，并用品牌方提供的记录示范阅读方法。",
+   "primaryKeyword": "稳定节点",
+   "keywords": [
+    "科学上网节点",
+    "梯子节点",
+    "稳定节点",
+    "稳定节点怎么判断",
+    "节点稳定性",
+    "网络稳定性",
+    "节点掉线",
+    "节点超时",
+    "机场节点",
+    "机场测速"
+   ],
+   "clusters": [
+    "科学上网",
+    "魔法梯子",
+    "稳定节点及线路"
+   ],
+   "canonical": "https://jichangzhuzhu.world/network/stable-nodes/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2229,
+   "inboundPages": 14,
+   "ogImage": "https://jichangzhuzhu.world/images/og/network-stable-nodes.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 9
+  },
+  {
+   "url": "/pricing/",
+   "type": "选购方法页",
+   "title": "机场价格：34 家机场套餐价格与每GB成本对照 - 机场猪猪",
+   "h1": "机场价格｜34 家机场套餐价格、年付折月价与每 GB 成本对照表",
+   "description": "机场价格对照表逐套餐列出34家机场的月付、年付、年付折月价与每GB成本，周期套餐与一次性流量包分开计算，并说明计算公式、流量重置规则与优惠码条件，资料时间2026-12-14。",
+   "primaryKeyword": "机场价格",
+   "keywords": [
+    "机场价格",
+    "机场套餐价格",
+    "机场套餐",
+    "机场年付折月",
+    "机场每GB价格",
+    "机场流量包价格"
+   ],
+   "clusters": [
+    "套餐价格"
+   ],
+   "canonical": "https://jichangzhuzhu.world/pricing/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 3743,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/privacy/",
+   "type": "站点信息页",
+   "title": "隐私政策：本站收集哪些信息 - 机场猪猪",
+   "h1": "隐私政策｜机场猪猪收集哪些信息、如何使用以及你可以做什么",
+   "description": "机场猪猪隐私政策：本站是静态网站，不设账号与评论，不使用广告追踪或第三方统计脚本；说明托管服务的访问日志、站内搜索、外部链接与来信邮件的处理方式。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/privacy/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 466,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/",
+   "type": "品牌目录",
+   "title": "机场品牌大全：34 家机场资料档案 - 机场猪猪",
+   "h1": "机场品牌大全｜34 家机场品牌资料档案与价格速查",
+   "description": "机场品牌大全收录 34 家机场品牌的资料档案：成立时间、线路类型、节点与地区、套餐价格、每GB成本、客户端支持、退款政策与公开风险记录，资料时间2026-12-14，可按线路筛选。",
+   "primaryKeyword": "机场品牌大全",
+   "keywords": [
+    "机场品牌大全",
+    "机场品牌研究",
+    "机场资料库",
+    "机场成立时间"
+   ],
+   "clusters": [
+    "国内机场推荐"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 1438,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "CollectionPage",
+    "BreadcrumbList",
+    "ItemList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/bianyuan/",
+   "type": "品牌档案",
+   "title": "边缘节点机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "边缘节点资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "边缘节点机场资料档案（资料时间2026-12-14）：线路：IPLC · 50+ 个节点 · 12 个地区 · 月付 ¥15 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/bianyuan/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2329,
+   "inboundPages": 8,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/dalaoyun/",
+   "type": "品牌档案",
+   "title": "大佬云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "大佬云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "大佬云机场资料档案（资料时间2026-12-09）：线路：IEPL · 60 个节点 · 5 个地区 · 月付 ¥19.99 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "大佬云机场",
+   "keywords": [
+    "大佬云机场",
+    "大佬云怎么样"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/dalaoyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2353,
+   "inboundPages": 15,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/ermaoyun/",
+   "type": "品牌档案",
+   "title": "二猫云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "二猫云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "二猫云机场资料档案（资料时间2026-12-14）：线路：IEPL / IPLC · 50+ 个节点 · 5 个地区 · 月付 ¥20 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/ermaoyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2165,
+   "inboundPages": 13,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/feimaoyun/",
+   "type": "品牌档案",
+   "title": "飞猫云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "飞猫云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "飞猫云机场资料档案（资料时间2026-12-09）：线路：IPLC · 63 个节点 · 15 个地区 · 月付 ¥25 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "飞猫云机场",
+   "keywords": [
+    "飞猫云机场",
+    "飞猫云怎么样"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/feimaoyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2456,
+   "inboundPages": 20,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/firefly/",
+   "type": "品牌档案",
+   "title": "Firefly机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "Firefly资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "Firefly机场资料档案（资料时间2026-12-14）：线路：IPLC · 49 个节点 · 5 个地区 · 月付 ¥25 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "Firefly机场",
+   "keywords": [
+    "Firefly机场",
+    "Firefly机场怎么样"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/firefly/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2427,
+   "inboundPages": 16,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/flyv/",
+   "type": "品牌档案",
+   "title": "飞V机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "飞V（FLYV）资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "飞V机场资料档案（资料时间2026-12-09）：线路：IEPL / IPLC / BGP / 直连 · 60 个节点 · 5 个地区 · 月付 ¥25 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [
+    "FLYV机场",
+    "飞V机场怎么样"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/flyv/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2860,
+   "inboundPages": 22,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/guangnianti/",
+   "type": "品牌档案",
+   "title": "光年梯机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "光年梯资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "光年梯机场资料档案（资料时间2026-12-14）：线路：IEPL / IPLC · 50+ 个节点 · 6 个地区 · 月付 ¥18 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/guangnianti/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2079,
+   "inboundPages": 13,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/guangsuyun/",
+   "type": "品牌档案",
+   "title": "光速云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "光速云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "光速云机场资料档案（资料时间2026-12-14）：线路：IEPL / IPLC · 60+ 个节点 · 12 个地区 · 月付 ¥25 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "光速云机场",
+   "keywords": [
+    "光速云机场"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/guangsuyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2429,
+   "inboundPages": 18,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/huanqiuyun/",
+   "type": "品牌档案",
+   "title": "环球云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "环球云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "环球云机场资料档案（资料时间2026-12-14）：线路：IPLC · 60 个节点 · 5 个地区 · 月付 ¥12 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/huanqiuyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2331,
+   "inboundPages": 20,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/jilianyun/",
+   "type": "品牌档案",
+   "title": "极连云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "极连云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "极连云机场资料档案（资料时间2026-12-14）：线路：IPLC · 50+ 个节点 · 12 个地区 · 月付 ¥18 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "极连云机场",
+   "keywords": [
+    "极连云机场"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/jilianyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2373,
+   "inboundPages": 11,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/kexinyun/",
+   "type": "品牌档案",
+   "title": "可信云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "可信云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "可信云机场资料档案（资料时间2026-12-14）：线路：IEPL · 60+ 个节点 · 9 个地区 · 月付 ¥15 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/kexinyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2160,
+   "inboundPages": 14,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/kuaili/",
+   "type": "品牌档案",
+   "title": "快狸机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "快狸资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "快狸机场资料档案（资料时间2026-12-14）：线路：IEPL · 50+ 个节点 · 12 个地区 · 月付 ¥15 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/kuaili/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2166,
+   "inboundPages": 9,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/kuajieyun/",
+   "type": "品牌档案",
+   "title": "跨界云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "跨界云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "跨界云机场资料档案（资料时间2026-12-14）：线路：IPLC · 50 个节点 · 5 个地区 · 月付 ¥20 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "跨界云机场",
+   "keywords": [
+    "跨界云机场"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/kuajieyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2276,
+   "inboundPages": 12,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/langwang/",
+   "type": "品牌档案",
+   "title": "浪网机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "浪网资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "浪网机场资料档案（资料时间2026-12-09）：线路：IEPL · 60 个节点 · 5 个地区 · 月付 ¥30 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "浪网机场",
+   "keywords": [
+    "浪网机场",
+    "浪网怎么样"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/langwang/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2360,
+   "inboundPages": 14,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/lingdongyun/",
+   "type": "品牌档案",
+   "title": "灵动云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "灵动云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "灵动云机场资料档案（资料时间2026-12-14）：线路：IEPL / IPLC / BGP · 60 个节点 · 5 个地区 · 月付 ¥20 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "灵动云机场",
+   "keywords": [
+    "灵动云机场",
+    "灵动云怎么样"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/lingdongyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 3142,
+   "inboundPages": 24,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/lingmao/",
+   "type": "品牌档案",
+   "title": "灵猫网络机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "灵猫网络资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "灵猫网络机场资料档案（资料时间2026-12-14）：线路：IPLC · 50 个节点 · 5 个地区 · 月付 ¥25 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "灵猫网络机场",
+   "keywords": [
+    "灵猫网络机场"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/lingmao/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2233,
+   "inboundPages": 15,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/liulianyun/",
+   "type": "品牌档案",
+   "title": "榴莲云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "榴莲云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "榴莲云机场资料档案（资料时间2026-12-14）：线路：IEPL / IPLC · 60 个节点 · 5 个地区 · 月付 ¥24 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/liulianyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2131,
+   "inboundPages": 15,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/muguang/",
+   "type": "品牌档案",
+   "title": "暮光加速机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "暮光加速资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "暮光加速机场资料档案（资料时间2026-12-09）：线路：IPLC / BGP · 60 个节点 · 5 个地区 · 月付 ¥20 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "暮光加速机场",
+   "keywords": [
+    "暮光加速机场",
+    "暮光加速怎么样"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/muguang/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2460,
+   "inboundPages": 17,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/quanqiuyun/",
+   "type": "品牌档案",
+   "title": "全球云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "全球云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "全球云机场资料档案（资料时间2026-12-14）：线路：IPLC / BGP · 60 个节点 · 5 个地区 · 月付 ¥20 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "全球云机场",
+   "keywords": [
+    "全球云机场",
+    "全球云怎么样"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/quanqiuyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2257,
+   "inboundPages": 18,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/shandianyun/",
+   "type": "品牌档案",
+   "title": "闪电云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "闪电云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "闪电云机场资料档案（资料时间2026-12-14）：线路：IEPL / IPLC · 60 个节点 · 5 个地区 · 月付 ¥19.9 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/shandianyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2225,
+   "inboundPages": 16,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/shanyue/",
+   "type": "品牌档案",
+   "title": "闪跃机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "闪跃资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "闪跃机场资料档案（资料时间2026-12-09）：线路：IPLC · 50 个节点 · 5 个地区 · 月付 ¥24 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/shanyue/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2224,
+   "inboundPages": 14,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/shenxingyun/",
+   "type": "品牌档案",
+   "title": "神行云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "神行云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "神行云机场资料档案（资料时间2026-12-14）：线路：IPLC / BGP · 50+ 个节点 · 5 个地区 · 月付 ¥19.88 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/shenxingyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2346,
+   "inboundPages": 13,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/sogoyun/",
+   "type": "品牌档案",
+   "title": "Sogo云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "Sogo云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "Sogo云机场资料档案（资料时间2026-12-14）：线路：IEPL / BGP · 55 个节点 · 5 个地区 · 月付 ¥25 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/sogoyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2069,
+   "inboundPages": 12,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/sujie/",
+   "type": "品牌档案",
+   "title": "速界机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "速界资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "速界机场资料档案（资料时间2026-12-14）：线路：IPLC · 50+ 个节点 · 15 个地区 · 月付 ¥15 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/sujie/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2196,
+   "inboundPages": 15,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/tiziyun/",
+   "type": "品牌档案",
+   "title": "梯子云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "梯子云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "梯子云机场资料档案（资料时间2026-12-14）：线路：IEPL / BGP / 中转 · 60 个节点 · 5 个地区 · 月付 ¥25 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "梯子云机场",
+   "keywords": [
+    "梯子云机场",
+    "梯子云怎么样"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/tiziyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2736,
+   "inboundPages": 22,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/u1s1/",
+   "type": "品牌档案",
+   "title": "U1S1（有一说一）机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "U1S1（有一说一）资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "U1S1（有一说一）机场资料档案（资料时间2026-12-14）：线路：IEPL / BGP · 66 个节点 · 7 个地区 · 月付 ¥20 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/u1s1/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2377,
+   "inboundPages": 14,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/weifeng/",
+   "type": "品牌档案",
+   "title": "微风网络机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "微风网络资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "微风网络机场资料档案（资料时间2026-12-09）：线路：IPLC · 53 个节点 · 5 个地区 · 月付 ¥25 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "微风网络机场",
+   "keywords": [
+    "微风网络机场",
+    "微风网络怎么样"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/weifeng/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2462,
+   "inboundPages": 15,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/weituyun/",
+   "type": "品牌档案",
+   "title": "唯兔云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "唯兔云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "唯兔云机场资料档案（资料时间2026-12-09）：线路：IEPL / IPLC / 直连 · 65 个节点 · 7 个地区 · 月付 ¥14.9 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "唯兔云机场",
+   "keywords": [
+    "唯兔云机场"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/weituyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2510,
+   "inboundPages": 14,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/wuyou/",
+   "type": "品牌档案",
+   "title": "无忧连接机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "无忧连接资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "无忧连接机场资料档案（资料时间2026-12-14）：线路：IEPL / IPLC · 50 个节点 · 5 个地区 · 月付 ¥25 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "无忧连接机场",
+   "keywords": [
+    "无忧连接机场",
+    "无忧连接怎么样"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/wuyou/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2675,
+   "inboundPages": 17,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/xingdaomeng/",
+   "type": "品牌档案",
+   "title": "星岛梦机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "星岛梦资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "星岛梦机场资料档案（资料时间2026-12-14）：线路：IEPL / IPLC · 50+ 个节点 · 5 个地区 · 月付 ¥25 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/xingdaomeng/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2146,
+   "inboundPages": 13,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/yifanyun/",
+   "type": "品牌档案",
+   "title": "一翻云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "一翻云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "一翻云机场资料档案（资料时间2026-12-14）：线路：IEPL · 50+ 个节点 · 6 个地区 · 月付 ¥20 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/yifanyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2206,
+   "inboundPages": 12,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/yinxingren/",
+   "type": "品牌档案",
+   "title": "隐形人机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "隐形人资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "隐形人机场资料档案（资料时间2026-12-09）：线路：IEPL / BGP · 60 个节点 · 5 个地区 · 月付 ¥24 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "隐形人机场",
+   "keywords": [
+    "隐形人机场",
+    "隐形人机场怎么样"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/yinxingren/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2588,
+   "inboundPages": 18,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/yunjieyun/",
+   "type": "品牌档案",
+   "title": "云界云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "云界云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "云界云机场资料档案（资料时间2026-12-14）：线路：IPLC · 60 个节点 · 5 个地区 · 月付 ¥22 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/providers/yunjieyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2193,
+   "inboundPages": 13,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/providers/yuzhouyun/",
+   "type": "品牌档案",
+   "title": "宇宙云机场怎么样？资料档案与套餐价格 - 机场猪猪",
+   "h1": "宇宙云资料档案：套餐价格、线路节点、客户端与运营记录",
+   "description": "宇宙云机场资料档案（资料时间2026-12-14）：线路：IEPL · 50+ 个节点 · 15 个地区 · 月付 ¥25 起。整理套餐价格、年付折月价、每GB成本、客户端支持、退款与试用政策及公开风险记录，推广链接已披露。",
+   "primaryKeyword": "宇宙云机场",
+   "keywords": [
+    "宇宙云机场"
+   ],
+   "clusters": [
+    "品牌长尾"
+   ],
+   "canonical": "https://jichangzhuzhu.world/providers/yuzhouyun/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 2325,
+   "inboundPages": 12,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/recommend/",
+   "type": "国内机场推荐中心",
+   "title": "国内机场推荐｜2026–2027机场综合排行与选购指南 - 机场猪猪",
+   "h1": "国内机场推荐｜2026–2027年度主流机场综合评分、稳定节点与性价比选购指南",
+   "description": "机场猪猪国内机场推荐专题，围绕真实品牌资料、年度综合评价、稳定节点、套餐性价比、客户端兼容性及运营风险展开研究，为不同预算与网络需求的用户提供比较参考。",
+   "primaryKeyword": "国内机场推荐",
+   "keywords": [
+    "国内机场推荐",
+    "2026机场推荐",
+    "2027机场推荐",
+    "年度机场推荐",
+    "好用的机场推荐",
+    "稳定机场推荐",
+    "靠谱的机场推荐",
+    "机场排行榜",
+    "2026机场排行榜",
+    "年度机场排行榜",
+    "机场排名",
+    "机场综合排行",
+    "机场推荐榜单",
+    "机场编辑推荐",
+    "机场选购指南",
+    "机场怎么选",
+    "机场哪家好",
+    "哪个机场好用",
+    "翻墙机场推荐",
+    "科学上网机场推荐",
+    "梯子推荐",
+    "Clash机场推荐",
+    "IEPL专线机场推荐",
+    "IPLC专线机场推荐",
+    "原生IP机场推荐",
+    "独享IP机场推荐",
+    "晚高峰不卡的机场",
+    "稳定不掉线的机场推荐",
+    "适合长期使用的机场",
+    "长期稳定的老牌机场",
+    "iPhone机场推荐",
+    "安卓手机机场推荐",
+    "Windows电脑机场推荐",
+    "Mac机场推荐",
+    "多设备同时在线的机场",
+    "流媒体解锁机场推荐",
+    "看4K视频用什么机场",
+    "ChatGPT用什么机场",
+    "机场对比",
+    "机场客户端支持对比",
+    "机场退款政策对比",
+    "机场节点数量对比",
+    "机场稳定性对比",
+    "梯子怎么选",
+    "便宜好用的机场推荐",
+    "学生党平价机场推荐",
+    "月付机场推荐",
+    "按量付费机场推荐"
+   ],
+   "clusters": [
+    "国内机场推荐",
+    "魔法梯子",
+    "套餐价格"
+   ],
+   "canonical": "https://jichangzhuzhu.world/recommend/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 8791,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "CollectionPage",
+    "BreadcrumbList",
+    "ItemList",
+    "FAQPage"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/security/fake-websites/",
+   "type": "知识专题",
+   "title": "假机场官网怎么识别：仿冒形态与核对方法 - 机场猪猪",
+   "h1": "假机场官网有哪些样子？相似域名、搜索广告与仿冒频道的核对办法",
+   "description": "搜到的“官网”不一定是真的。本页整理假机场官网的常见形态：相似域名、搜索广告、仿冒公告频道、网盘客户端与二手订阅转卖，说明如何核对公告渠道与域名、为什么 HTTPS 只代表连接加密、付款页面该看哪些信息，并引用品牌资料中的官方渠道提醒。",
+   "primaryKeyword": "假机场官网",
+   "keywords": [
+    "科学上网安全",
+    "假机场官网",
+    "机场官网真假",
+    "仿冒官网",
+    "钓鱼网站识别",
+    "相似域名",
+    "网络安全知识",
+    "防欺骗",
+    "机场骗局"
+   ],
+   "clusters": [
+    "科学上网",
+    "网络安全"
+   ],
+   "canonical": "https://jichangzhuzhu.world/security/fake-websites/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1589,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/security-fake-websites.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 38
+  },
+  {
+   "url": "/security/free-nodes/",
+   "type": "知识专题",
+   "title": "永久免费节点靠谱吗：来源、风险与正规试用 - 机场猪猪",
+   "h1": "永久免费节点从哪里来？免费分享节点的常见风险，以及更稳妥的免费体验方式",
+   "description": "网上流传的永久免费节点，大多来自公开分享的订阅、来路不明的加速器 App 或引流帖。本页解释它们为什么不稳定，可能带来的流量被查看或篡改、恶意客户端、诱导下载、数据收集与共享订阅被滥用等风险，并对照 34 家品牌资料说明官方试用与短期套餐的实际情况。",
+   "primaryKeyword": "永久免费节点",
+   "keywords": [
+    "科学上网免费",
+    "免费梯子",
+    "永久免费节点",
+    "免费节点",
+    "免费机场",
+    "免费节点安全吗",
+    "免费节点风险",
+    "机场试用"
+   ],
+   "clusters": [
+    "科学上网",
+    "魔法梯子",
+    "网络安全"
+   ],
+   "canonical": "https://jichangzhuzhu.world/security/free-nodes/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 1703,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/security-free-nodes.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 37
+  },
+  {
+   "url": "/security/provider-risk/",
+   "type": "知识专题",
+   "title": "跑路机场怎么判断：停运、失联与临时故障 - 机场猪猪",
+   "h1": "跑路机场是怎么回事？分清临时故障、计划停运与长期失联，再决定怎么处理",
+   "description": "机场连不上就是跑路吗？本页把服务中断分为临时故障、计划停运、长期失联三种情况，列出能从公开信息观察到的运营风险信号，用有官方公告原文的记录说明“跑路机场”名单与公告表述的差别，以及停运后如何保存凭证、走官方与付款渠道处理。",
+   "primaryKeyword": "跑路机场",
+   "keywords": [
+    "梯子跑路",
+    "跑路机场",
+    "机场跑路",
+    "机场跑路怎么办",
+    "如何判断机场跑路",
+    "机场停运",
+    "机场失联",
+    "机场风险观察",
+    "机场临时维护",
+    "低价机场风险"
+   ],
+   "clusters": [
+    "魔法梯子",
+    "网络安全"
+   ],
+   "canonical": "https://jichangzhuzhu.world/security/provider-risk/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2189,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/security-provider-risk.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 36
+  },
+  {
+   "url": "/sources/",
+   "type": "站点信息页",
+   "title": "资料来源：品牌资料、测速记录与官方文档 - 机场猪猪",
+   "h1": "资料来源｜机场猪猪使用的品牌资料、测速记录、风险资料与官方文档清单",
+   "description": "机场猪猪资料来源清单：品牌资料库与资料时间、测速与延迟记录的来源和局限、风险记录的整理方法与证据等级，以及每个知识页面引用的RFC、官方文档与帮助中心链接。",
+   "primaryKeyword": null,
+   "keywords": [],
+   "clusters": [],
+   "canonical": "https://jichangzhuzhu.world/sources/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 2987,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList"
+   ],
+   "plan": null
+  },
+  {
+   "url": "/subscription/",
+   "type": "知识专题",
+   "title": "第三方订阅链接：格式、获取与保管 - 机场猪猪",
+   "h1": "第三方订阅链接是什么？三种常见格式、为什么要找客服获取与转换风险",
+   "description": "第三方订阅链接是客户端定时拉取节点配置的网址。本页解释 Clash YAML、Base64 编码的分享链接列表、sing-box JSON 三种常见格式，用品牌资料统计 34 家品牌获取订阅的方式，并说明在线订阅转换的隐私风险与保管方法。",
+   "primaryKeyword": "第三方订阅链接",
+   "keywords": [
+    "科学上网订阅",
+    "梯子订阅",
+    "第三方订阅链接",
+    "订阅链接",
+    "订阅链接格式",
+    "订阅转换",
+    "订阅链接怎么获取"
+   ],
+   "clusters": [
+    "科学上网",
+    "魔法梯子",
+    "客户端"
+   ],
+   "canonical": "https://jichangzhuzhu.world/subscription/",
+   "inSitemap": true,
+   "lastmod": "2026-12-12",
+   "contentChars": 1729,
+   "inboundPages": 47,
+   "ogImage": "https://jichangzhuzhu.world/images/og/subscription.jpg",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "Article",
+    "FAQPage"
+   ],
+   "plan": 20
+  },
+  {
+   "url": "/topics/value/",
+   "type": "选购方法页",
+   "title": "性价比机场怎么选：按流量档位比较每GB成本 - 机场猪猪",
+   "h1": "性价比机场怎么选｜按每月流量档位比较 34 家机场的年付每 GB 成本",
+   "description": "性价比机场专题按每月流量把34家机场的周期套餐分成五个档位，比较同档位的年付折月价与每GB成本，并说明按实际用量折算、流量包打平点与优惠码限制，资料时间2026-12-14。",
+   "primaryKeyword": "性价比机场",
+   "keywords": [
+    "便宜梯子",
+    "性价比机场",
+    "高性价比机场怎么选",
+    "大流量机场套餐推荐",
+    "便宜机场",
+    "高性价比机场",
+    "大流量机场"
+   ],
+   "clusters": [
+    "魔法梯子",
+    "套餐价格"
+   ],
+   "canonical": "https://jichangzhuzhu.world/topics/value/",
+   "inSitemap": true,
+   "lastmod": "2026-12-14",
+   "contentChars": 1444,
+   "inboundPages": 92,
+   "ogImage": "https://jichangzhuzhu.world/images/og/og-default.png",
+   "schemaTypes": [
+    "WebSite",
+    "Organization",
+    "WebPage",
+    "BreadcrumbList",
+    "FAQPage"
+   ],
+   "plan": null
+  }
+ ]
+}
